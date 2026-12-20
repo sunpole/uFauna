@@ -708,6 +708,25 @@
     return shuffleArr([correct, ...wrong]);
   }
 
+  // Картинка роли для варианта ответа: из /api/quiz (image) или по cardId+role (фолбэк).
+  function quizOptionImage(o) {
+    if (!o) return '';
+    const rel = o.image || (o.cardId && o.role
+      ? `assets/cards/${encodeURIComponent(o.cardId)}-${encodeURIComponent(o.role)}.svg`
+      : '');
+    return rel ? assetUrl(rel) : '';
+  }
+
+  // Картинки семьи (самец, самка, детёныш) для разбора после ответа.
+  function quizFamilyImages(q) {
+    const fam = q.family || {};
+    return ROLE_ORDER.map((role) => {
+      const rel = fam.images?.[role]
+        || (fam.cardId ? `assets/cards/${encodeURIComponent(fam.cardId)}-${encodeURIComponent(role)}.svg` : '');
+      return rel ? assetUrl(rel) : '';
+    }).filter(Boolean);
+  }
+
   function renderQuestion() {
     const s = qz.session;
     if (!s) return;
@@ -729,16 +748,20 @@
 
     s.currentOptions = optionsForSession(q, s);
     qel.options.classList.toggle('is-three', s.currentOptions.length === 3);
-    qel.options.innerHTML = s.currentOptions.map((o, idx) => `
+    qel.options.innerHTML = s.currentOptions.map((o, idx) => {
+      const img = quizOptionImage(o);
+      return `
       <div class="quiz-option-row">
         <button type="button" class="quiz-option" data-option="${idx}">
           <span class="opt-mark" aria-hidden="true"></span>
+          ${img ? `<span class="opt-art" aria-hidden="true"><img src="${esc(img)}" alt="" width="48" height="48" decoding="async"></span>` : ''}
           <span class="opt-word">${esc(o.word)}</span>
         </button>
         <button type="button" class="option-sound" data-sound="${idx}" aria-label="Прослушать вариант: ${esc(o.word)}" title="Прослушать слово">
           ${ICON_SOUND}
         </button>
-      </div>`).join('');
+      </div>`;
+    }).join('');
     setQuizAudioStatus('');
     playQuestionAudio(q);
   }
@@ -793,12 +816,17 @@
     const last = s.index === total - 1;
     const emoji = isCorrect ? ['🎉', '🌟', '👏'][Math.floor(Math.random() * 3)] : '🙂';
     const title = isCorrect ? ['Верно!', 'Молодец!', 'Точно!'][Math.floor(Math.random() * 3)] : `Правильный ответ: ${correctOpt.word}`;
+    const familyUrls = quizFamilyImages(q);
+    const familyHtml = familyUrls.length
+      ? `<div class="feedback-family" aria-hidden="true">${familyUrls.map((url) => `<img src="${esc(url)}" alt="" width="40" height="40" loading="lazy" decoding="async">`).join('')}</div>`
+      : '';
     qel.feedback.className = 'quiz-feedback' + (isCorrect ? '' : ' is-wrong');
     qel.feedback.innerHTML = `
       <div class="feedback-main">
         <span class="feedback-emoji" aria-hidden="true">${emoji}</span>
         <div class="feedback-text">
           <strong class="feedback-title">${esc(title)}</strong>
+          ${familyHtml}
           <p class="feedback-explanation">${esc(q.explanation)}</p>
         </div>
       </div>

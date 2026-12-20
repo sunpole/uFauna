@@ -68,6 +68,10 @@ function loadFromSqlite() {
       if (!aliasesByCard.has(a.card_id)) aliasesByCard.set(a.card_id, []);
       aliasesByCard.get(a.card_id).push({ role: a.role, word: a.word });
     }
+    // Картинки ролей из card_roles: используются и в карточках, и в квизе (варианты + семья после ответа).
+    const imageByRole = new Map();
+    for (const r of roleRows) imageByRole.set(`${r.card_id}:${r.role}`, r.image_file || null);
+    const roleImage = (cardId, role) => (cardId && role ? imageByRole.get(`${cardId}:${role}`) || null : null);
     // длительности клипов из audio_manifest.json (в SQLite лежит только роль; title длительность берём из манифеста)
     let manifest = {};
     try {
@@ -113,6 +117,7 @@ function loadFromSqlite() {
       if (!optsByQ.has(o.question_id)) optsByQ.set(o.question_id, []);
       optsByQ.get(o.question_id).push({
         word: o.word, role: o.role, audio: o.audio_file, correct: Boolean(o.correct), cardId: o.source_card_id,
+        image: roleImage(o.source_card_id, o.role),
       });
     }
     let quizManifest = {};
@@ -123,7 +128,15 @@ function loadFromSqlite() {
     const typeMetaById = new Map(qtypeRows.map((t) => [t.id, t]));
     const quizQuestions = qRows.map((q) => {
       quizTypeCounts[q.type_id] = (quizTypeCounts[q.type_id] || 0) + 1;
-      const options = optsByQ.get(q.id) || JSON.parse(q.options_json || '[]');
+      const options = optsByQ.get(q.id) || JSON.parse(q.options_json || '[]').map((o) => ({
+        ...o, image: roleImage(o.cardId, o.role),
+      }));
+      const family = JSON.parse(q.family_json || '{}');
+      family.images = {
+        male: roleImage(q.card_id, 'male'),
+        female: roleImage(q.card_id, 'female'),
+        young: roleImage(q.card_id, 'young'),
+      };
       return {
         id: q.id,
         type: q.type_id,
@@ -139,12 +152,12 @@ function loadFromSqlite() {
         answerRole: q.answer_role,
         answer: {
           word: q.answer_word, role: q.answer_role, roleTitle: { male: 'Самец', female: 'Самка', young: 'Детёныш' }[q.answer_role] || q.answer_role,
-          audio: q.answer_audio, cardId: q.card_id,
+          audio: q.answer_audio, cardId: q.card_id, image: roleImage(q.card_id, q.answer_role),
         },
         options,
         answerIndex: q.answer_index,
         explanation: q.explanation,
-        family: JSON.parse(q.family_json || '{}'),
+        family,
       };
     });
     const quizTypes = qtypeRows.map((t) => ({
@@ -217,12 +230,33 @@ function loadQuizFromJson() {
 function loadFromJson() {
   const j = readJson(EXPORT_JSON);
   const cards = j.cards.map((c) => ({ ...c }));
+  const quiz = loadQuizFromJson();
+  // В questions.json картинок нет — обогащаем ответы/варианты/семью путями из animals.json.
+  const cardById = new Map(cards.map((c) => [c.id, c]));
+  const roleImage = (cardId, role) => cardById.get(cardId)?.roles?.[role]?.image || null;
+  if (quiz?.questions) {
+    for (const q of quiz.questions) {
+      const answerRole = q.answerRole || q.answer?.role;
+      if (q.answer) q.answer.image = q.answer.image || roleImage(q.cardId, answerRole);
+      if (Array.isArray(q.options)) {
+        q.options = q.options.map((o) => ({ ...o, image: o.image || roleImage(o.cardId, o.role) }));
+      }
+      q.family = {
+        ...(q.family || {}),
+        images: {
+          male: roleImage(q.cardId, 'male'),
+          female: roleImage(q.cardId, 'female'),
+          young: roleImage(q.cardId, 'young'),
+        },
+      };
+    }
+  }
   return {
     meta: { ...j.meta, counts: j.meta.counts || { cards: cards.length }, sourceOfTruth: 'json:export/animals.json' },
     categories: j.meta.categories || [],
     groups: j.meta.groups || {},
     cards,
-    quiz: loadQuizFromJson(),
+    quiz,
   };
 }
 

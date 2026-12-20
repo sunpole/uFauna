@@ -50,6 +50,7 @@ examples/               # готовые примеры загрузки: Python
 - Размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для похожих видов (певчие птицы, куньи, олени, тюлени и т. п.) применены различия оттенка/направления/растяжения. Это **не фотографии и не строгая биологическая реконструкция**; для научной точности замените SVG-файлы, сохранив имена и пути.
 - Источник и лицензия: каждая карточка использует иконку Fluent Emoji Flat; источник — `imageSourceUrl` (`https://icon-sets.iconify.design/fluent-emoji-flat/<slug>/`), общий манифест — `images_manifest.json`; лицензия иконок — MIT (© Microsoft Corporation, см. `THIRD_PARTY_NOTICES.md`).
 - Как показывать в вебе: подставляйте базовый URL комплекта к относительному пути из `role.image` (или `image_file` в SQLite), например `new URL(card.roles.female.image, baseUrl).href`. В `examples/web/index.html` это уже сделано.
+- Картинки в квизе: в основном приложении uFauna картинка показывается у каждого варианта ответа и три картинки семьи (самец/самка/детёныш) — в разборе после ответа. В `questions.json` поля картинок не хранятся: картинку варианта можно получить по `option.cardId` + `option.role` → `assets/cards/<cardId>-<role>.svg` (так же для `answer.cardId` + `answer.role`), а семью — по `family.cardId` + роли `male`/`female`/`young`. HTTP API `/api/quiz` уже отдаёт готовые поля `option.image`, `answer.image` и `family.images = { male, female, young }`.
 
 ### 6 групп вопросов
 
@@ -141,7 +142,7 @@ roleImg.alt = card.roles.female.caption;
 
 ```text
 GET http://localhost:4173/api/cards          # все карточки (с image / imageSourceUrl у ролей)
-GET http://localhost:4173/api/quiz           # все 816 вопросов
+GET http://localhost:4173/api/quiz           # все 816 вопросов (у options и answer есть image, у family — images)
 GET http://localhost:4173/api/quiz/meta      # типы вопросов и возрастные режимы
 GET http://localhost:4173/api/cards/lev      # одна карточка по id
 GET http://localhost:4173/api/health         # проверка состояния и счётчики (imagesIncluded)
