@@ -36,6 +36,18 @@ function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf-8'));
 }
 
+// Какую роль-«якорь» показывать картинкой в вопросе (это НЕ ответ, а тот, о ком спрашивают):
+// «Кто мама/папа у телёнка?» → детёныш; «Кто самка у кролика?» → самец; «Кто самец у коровы?» → самка;
+// «Как зовут детёныша коровы?» → самка; «... быка?» → самец.
+const PROMPT_IMAGE_ROLE = {
+  mom_of_young: 'young', dad_of_young: 'young',
+  young_of_female: 'female', male_of_female: 'female',
+  young_of_male: 'male', female_of_male: 'male',
+};
+function promptImageRoleFor(typeId) {
+  return PROMPT_IMAGE_ROLE[typeId] || null;
+}
+
 function loadFromSqlite() {
   return import('node:sqlite').then(({ DatabaseSync }) => {
     const db = new DatabaseSync(DB_PATH, { readOnly: true });
@@ -137,6 +149,7 @@ function loadFromSqlite() {
         female: roleImage(q.card_id, 'female'),
         young: roleImage(q.card_id, 'young'),
       };
+      const promptImageRole = promptImageRoleFor(q.type_id);
       return {
         id: q.id,
         type: q.type_id,
@@ -146,6 +159,8 @@ function loadFromSqlite() {
         promptVariants: JSON.parse(q.prompt_variants_json || '[]'),
         promptAudio: q.prompt_audio,
         promptAudioDurationSec: quizManifest[q.id]?.durationSec ?? null,
+        promptImage: roleImage(q.card_id, promptImageRole),
+        promptImageRole,
         cardId: q.card_id,
         difficulty: q.difficulty,
         ageHint: q.age_hint,
@@ -237,6 +252,9 @@ function loadFromJson() {
   if (quiz?.questions) {
     for (const q of quiz.questions) {
       const answerRole = q.answerRole || q.answer?.role;
+      const promptImageRole = q.promptImageRole || promptImageRoleFor(q.type);
+      q.promptImageRole = promptImageRole;
+      q.promptImage = q.promptImage || roleImage(q.cardId, promptImageRole);
       if (q.answer) q.answer.image = q.answer.image || roleImage(q.cardId, answerRole);
       if (Array.isArray(q.options)) {
         q.options = q.options.map((o) => ({ ...o, image: o.image || roleImage(o.cardId, o.role) }));

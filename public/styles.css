@@ -583,6 +583,15 @@ svg { display: block; }
   font-size: 12.5px; font-weight: 800; letter-spacing: 0.02em;
 }
 .quiz-hint { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.quiz-question { display: flex; align-items: center; gap: 18px; min-width: 0; }
+.quiz-prompt-art {
+  flex: 0 0 132px; width: 132px; height: 132px;
+  border-radius: 24px; overflow: hidden; background: #fff;
+  box-shadow: 0 6px 16px rgba(64, 45, 20, 0.12);
+}
+.quiz-prompt-art[hidden] { display: none; }
+.quiz-prompt-art img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.quiz-prompt-body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .quiz-prompt { margin: 0; font-size: clamp(25px, 3.2vw, 38px); line-height: 1.16; letter-spacing: -0.018em; font-weight: 800; text-wrap: balance; }
 .quiz-prompt-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .quiz-audio-status { font-size: 13px; color: var(--muted); }
@@ -620,6 +629,10 @@ svg { display: block; }
 }
 .quiz-option .opt-art img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .quiz-option:hover:not(:disabled) .opt-art { transform: scale(1.04); }
+/* В «Малыше» на широких экранах 3 колонки: чуть компактнее, чтобы слова вроде «верблюдица» не рвались */
+.quiz-options.is-three .quiz-option { padding: 7px 10px 7px 8px; gap: 7px; font-size: 17.5px; }
+.quiz-options.is-three .quiz-option .opt-mark { flex-basis: 20px; width: 20px; height: 20px; font-size: 12px; }
+.quiz-options.is-three .quiz-option .opt-art { flex-basis: 40px; width: 40px; height: 40px; border-radius: 11px; }
 .quiz-option.is-correct { border-color: #2E7D32; background: #EAF7E4; color: #173D16; }
 .quiz-option.is-correct .opt-mark { background: #2E7D32; border-color: #2E7D32; color: #fff; }
 .quiz-option.is-wrong { border-color: #B23A26; background: #FFF0EB; color: #6E2214; }
@@ -702,7 +715,11 @@ svg { display: block; }
   .age-modes { grid-template-columns: 1fr; gap: 8px; }
   .age-mode { padding: 10px 12px; }
   .quiz-options, .quiz-options.is-three { grid-template-columns: 1fr; }
-  .quiz-prompt { font-size: 25px; }
+  .quiz-question { gap: 12px; }
+  .quiz-prompt-art { flex-basis: 96px; width: 96px; height: 96px; border-radius: 18px; }
+  .quiz-prompt-body { gap: 10px; }
+  .quiz-prompt { font-size: 24px; }
+  .btn-sound { height: 40px; padding: 0 13px; font-size: 13.5px; }
   .quiz-option { min-height: 56px; font-size: 18px; padding: 10px 12px; }
   .quiz-card { padding: 15px 13px 16px; border-radius: 17px; }
   .quiz-topbar { gap: 8px; flex-wrap: wrap; }
@@ -715,6 +732,11 @@ svg { display: block; }
   .quiz-type { padding: 8px 11px; font-size: 13px; }
 }
 @media (max-width: 380px) {
+  /* На узких телефонах картинка вопроса — сверху по центру, текст и кнопка — на всю ширину */
+  .quiz-question { flex-direction: column; align-items: center; gap: 10px; }
+  .quiz-prompt-art { flex-basis: 104px; width: 104px; height: 104px; border-radius: 20px; }
+  .quiz-prompt-body { width: 100%; align-items: flex-start; gap: 10px; }
+  .quiz-prompt { font-size: 23px; width: 100%; }
   .quiz-option { gap: 7px; padding: 8px 8px 8px 8px; }
   .quiz-option .opt-art { flex-basis: 42px; width: 42px; height: 42px; border-radius: 11px; }
   .feedback-family img { width: 36px; height: 36px; border-radius: 10px; }

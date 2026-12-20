@@ -476,6 +476,7 @@
     selectedTypesCount: $('#selectedTypesCount'), startBtn: $('#quizStartBtn'), startNote: $('#quizStartNote'),
     exitBtn: $('#quizExitBtn'), progressText: $('#quizProgressText'), progress: $('#quizProgress'), progressBar: $('#quizProgressBar'),
     score: $('#quizScore'), typeBadge: $('#quizTypeBadge'), cardHint: $('#quizCardHint'), prompt: $('#quizPrompt'),
+    promptArt: $('#quizPromptArt'), promptImg: $('#quizPromptImg'),
     repeatBtn: $('#quizRepeatBtn'), audioStatus: $('#quizAudioStatus'), options: $('#quizOptions'), feedback: $('#quizFeedback'),
     resultEmoji: $('#resultEmoji'), resultTitle: $('#resultTitle'), resultText: $('#resultText'), resultStars: $('#resultStars'),
     againBtn: $('#quizAgainBtn'), settingsBtn: $('#quizSettingsBtn'), toCardsBtn: $('#quizToCardsBtn'),
@@ -708,6 +709,25 @@
     return shuffleArr([correct, ...wrong]);
   }
 
+  // Картинка-«якорь» в вопросе (тот, о ком спрашивают, а не ответ):
+  // «Кто мама у телёнка?» → детёныш; «Кто самка у кролика?» → самец; «Кто самец у коровы?» → самка и т. д.
+  const PROMPT_IMAGE_ROLES = {
+    mom_of_young: 'young', dad_of_young: 'young',
+    young_of_female: 'female', male_of_female: 'female',
+    young_of_male: 'male', female_of_male: 'male',
+  };
+
+  function quizPromptImage(q) {
+    if (!q) return null;
+    const role = q.promptImageRole || PROMPT_IMAGE_ROLES[q.type] || '';
+    const rel = q.promptImage || (role && q.cardId
+      ? `assets/cards/${encodeURIComponent(q.cardId)}-${encodeURIComponent(role)}.svg`
+      : '');
+    if (!rel) return null;
+    const word = (q.family && q.family[role]) || '';
+    return { url: assetUrl(rel), alt: word ? `Картинка к вопросу: ${word}` : 'Картинка к вопросу' };
+  }
+
   // Картинка роли для варианта ответа: из /api/quiz (image) или по cardId+role (фолбэк).
   function quizOptionImage(o) {
     if (!o) return '';
@@ -745,6 +765,16 @@
     qel.typeBadge.textContent = q.typeShortTitle || q.typeTitle || 'Вопрос';
     qel.cardHint.textContent = q.ageHint ? `возраст ${q.ageHint}` : '';
     qel.prompt.textContent = q.prompt;
+    const promptArt = quizPromptImage(q);
+    if (promptArt) {
+      qel.promptImg.src = promptArt.url;
+      qel.promptImg.alt = promptArt.alt;
+      qel.promptArt.hidden = false;
+    } else {
+      qel.promptArt.hidden = true;
+      qel.promptImg.removeAttribute('src');
+      qel.promptImg.alt = '';
+    }
 
     s.currentOptions = optionsForSession(q, s);
     qel.options.classList.toggle('is-three', s.currentOptions.length === 3);

@@ -115,13 +115,20 @@
             <span id="quizTypeBadge" class="quiz-badge">Кто мама?</span>
             <span id="quizCardHint" class="quiz-hint"></span>
           </div>
-          <h2 id="quizPrompt" class="quiz-prompt"></h2>
-          <div class="quiz-prompt-actions">
-            <button id="quizRepeatBtn" class="btn btn-sound" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.2l4.3 3.6V5.9L7.2 9.5H4Z" fill="currentColor" stroke="none"></path><path d="M15 9a4.2 4.2 0 0 1 0 6"></path><path d="M17.8 6.5a7.8 7.8 0 0 1 0 11"></path></svg>
-              <span>Повторить вопрос</span>
-            </button>
-            <span id="quizAudioStatus" class="quiz-audio-status" aria-live="polite"></span>
+          <div class="quiz-question">
+            <div class="quiz-prompt-art" id="quizPromptArt" hidden>
+              <img id="quizPromptImg" alt="" width="132" height="132" decoding="async">
+            </div>
+            <div class="quiz-prompt-body">
+              <h2 id="quizPrompt" class="quiz-prompt"></h2>
+              <div class="quiz-prompt-actions">
+                <button id="quizRepeatBtn" class="btn btn-sound" type="button">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.2l4.3 3.6V5.9L7.2 9.5H4Z" fill="currentColor" stroke="none"></path><path d="M15 9a4.2 4.2 0 0 1 0 6"></path><path d="M17.8 6.5a7.8 7.8 0 0 1 0 11"></path></svg>
+                  <span>Повторить вопрос</span>
+                </button>
+                <span id="quizAudioStatus" class="quiz-audio-status" aria-live="polite"></span>
+              </div>
+            </div>
           </div>
           <div id="quizOptions" class="quiz-options" role="group" aria-label="Варианты ответа"></div>
           <div id="quizFeedback" class="quiz-feedback" hidden></div>
