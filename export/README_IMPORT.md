@@ -118,6 +118,20 @@ FROM question_types t JOIN questions q ON q.type_id = t.id
 GROUP BY t.id ORDER BY t.sort_order;
 ```
 
+## Как передать новые голоса (аудио-пак 2, `xenia`) в другие проекты, которые уже используют uFauna
+
+Имена всех MP3 не изменились (`<id>-<role>.mp3`, `quiz/<question-id>.mp3`, `feedback/<id>.mp3`), поэтому код, который ссылается на те же пути, менять не нужно — заменяются только файлы и манифесты.
+
+1. **Проект использует комплект uFauna (`export/` + `assets/audio/`):**
+   - распакуйте `dist/uFauna-audio-pack2-xenia.zip` (1367 MP3 + `manifests/` + `README_AUDIO_PACK2.md`) или обновите репозиторий uFauna (`git pull`);
+   - **полностью замените** старую папку `assets/audio/` (или её копию, например `public/fauna/audio/` в «Лётослове») на `assets/audio/` из пака 2 — не смешивайте файлы старого пака 1 (`kseniya`) и нового пака 2 (`xenia`);
+   - замените манифесты `audio_manifest.json`, `quiz_audio_manifest.json`, `feedback_audio_manifest.json`; если проект использует БД/JSON/CSV — обновите их из `uFauna-v2.1.0.zip` (`export/animals.db`, `export/animals.json`, `export/animals.csv`): в 171 роли исправлены `caption`/`audioText` без дубля «Самка: самка …»;
+   - если проект-получатель копирует файлы из uFauna импортёром (в «Лётослове» — `node scripts/import-fauna.mjs`), обновите uFauna и запустите импортёр заново;
+   - проверьте: 544 + 816 + 7 = 1367 MP3, `voice: "xenia"`, `pack: 2`, в текстах нет «самка: самка».
+2. **Проект ходит в uFauna по HTTP API:** обновите uFauna, перезапустите `node server.mjs`; пути `/assets/audio/...` те же, но отдаются новые файлы. `/api/health` → `voice: "xenia"`, `audioPack: 2`. В браузере сделайте `Ctrl+F5` или добавьте к аудио-URL `?pack=2` (в веб-интерфейсе uFauna уже добавлено для обхода старого кэша).
+3. **Проект берёт только звук:** скопируйте `assets/audio/` и `manifests/` из архива в корень своего комплекта; пути в манифестах относительные — `assets/audio/...`.
+4. **Атрибуция:** в проекте-получателе обновите уведомление — `Озвучка: Silero Models (snakers4/silero-models), голос xenia, CC BY-NC-SA 4.0` (некоммерческое использование с атрибуцией); полный текст — `THIRD_PARTY_NOTICES.md` из архива. Старый пак 1 (`kseniya`) остаётся в истории и `uFauna-v2.0.0.zip`.
+
 ## Как импортировать
 
 ### Вариант 1. Скопировать комплект целиком (проще всего)

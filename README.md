@@ -124,6 +124,20 @@ uFauna/
 - **Примеры:** `examples/load_quiz_and_cards.py`, `examples/load_quiz.mjs`, `examples/load_cards.mjs`, `examples/java/AnimalCards.java`, `examples/csharp/`, `examples/typescript/animal-cards.ts`, `examples/cpp/animal_cards.cpp`, `examples/web/index.html`.
 - Подробности, контракты, SQL-запросы и логика квиза — в [`export/README_IMPORT.md`](export/README_IMPORT.md).
 
+### Как передать новые голоса (аудио-пак 2, `xenia`) в другие проекты, которые уже используют uFauna
+
+Имена MP3 не изменились, поэтому код клиентов менять не нужно — заменяются только файлы и манифесты:
+
+1. **Проект использует комплект uFauna (`export/` + `assets/audio/`)** — например, «Семьи животных» в «Лётослове»:
+   - возьмите `dist/uFauna-audio-pack2-xenia.zip` (1367 MP3 + 3 манифеста + `README_AUDIO_PACK2.md`) или обновлённый репозиторий uFauna (`git pull`);
+   - **полностью замените** старую папку `assets/audio/` (в «Лётослове» — `public/fauna/audio/`) на `assets/audio/` из пака 2; не смешивайте файлы пака 1 (`kseniya`) и пака 2 (`xenia`);
+   - замените манифесты (`audio_manifest.json`, `quiz_audio_manifest.json`, `feedback_audio_manifest.json`), а если проект использует БД/JSON-экспорт — обновите `export/animals.db`, `export/animals.json`, `export/animals.csv` (в 171 роли исправлены подписи/`audioText` без дубля «Самка: самка …»; в meta — `voice: xenia`, `audioPack: 2`);
+   - если проект копирует файлы из uFauna своим импортёром (в «Лётослове» — `node scripts/import-fauna.mjs`), обновите uFauna и запустите импортёр заново;
+   - проверьте: 544 + 816 + 7 = 1367 MP3, в манифестах `voice: "xenia"`, `pack: 2`, `Самка носорога.` без дубля.
+2. **Проект использует HTTP API uFauna:** обновите uFauna и перезапустите `node server.mjs`; пути `/assets/audio/...` прежние, но файлы новые. `/api/health` должен показывать `voice: "xenia"`, `audioPack: 2`. В браузере — `Ctrl+F5` или параметр `?pack=2` у аудио-URL (в веб-интерфейсе uFauna уже добавлен, чтобы старый кэш не подмешивался).
+3. **Проект берёт только звук:** скопируйте `assets/audio/` и `manifests/` из `uFauna-audio-pack2-xenia.zip` в корень комплекта (пути в манифестах относительные: `assets/audio/...`).
+4. **Атрибуция:** обновите уведомление в проекте-получателе — `Озвучка: Silero Models (snakers4/silero-models), голос xenia, CC BY-NC-SA 4.0` (некоммерческое использование с атрибуцией); полный текст — `THIRD_PARTY_NOTICES.md` в архиве. Старый пак 1 (`kseniya`) остаётся в истории и `uFauna-v2.0.0.zip`.
+
 ## Проверки (20.12.2026)
 
 | Проверка | Результат |

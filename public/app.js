@@ -63,7 +63,10 @@
   let current = null; // { mode: 'role' | 'title' | 'card', cardId, role? }
 
   function assetUrl(rel) {
-    return new URL(rel, document.baseURI).href;
+    const u = new URL(rel, document.baseURI);
+    // Аудио-пак 2: одинаковые имена MP3, поэтому добавляем ?pack=2, чтобы браузер не взял старый кэш pack 1.
+    if (u.pathname.endsWith('.mp3')) u.searchParams.set('pack', '2');
+    return u.href;
   }
 
   function clearRoleHighlights() {
