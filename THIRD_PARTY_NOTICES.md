@@ -15,7 +15,7 @@
 
 - **Правообладатель:** Microsoft Corporation, https://github.com/microsoft/fluentui-emoji
 - **Лицензия:** MIT License, https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE
-- **Что использовано:** 408 SVG-карточек `assets/cards/<id>-<role>.svg` (136 животных × самец/самка/детёныш) и HTML-превью `assets/cards/preview.html`. В карточки встроены иконки набора **Fluent Emoji Flat** (получены через Iconify API, https://icon-sets.iconify.design/fluent-emoji-flat/; локальный кэш `scripts/.icon_cache/fluent-emoji-flat/`). Состав и источник каждой роли зафиксированы в `data/images_manifest.json` / `export/images_manifest.json` и в `card_roles.image_source_url`.
+- **Что использовано:** 408 SVG-карточек `assets/cards/<id>-<role>.svg` (136 животных × самец/самка/детёныш) и HTML-превью `assets/cards/preview.html`. В карточках для большинства видов используются **67 уникальных иконок Fluent Emoji Flat** (получены через Iconify API, https://icon-sets.iconify.design/fluent-emoji-flat/; локальный кэш `scripts/.icon_cache/fluent-emoji-flat/`). Для 20 видов, где Fluent Emoji Flat даёт только «мордочку» или вид спереди, используются авторские SVG-иконки uFauna (см. следующий раздел). Состав и источник каждой роли зафиксированы в `data/images_manifest.json` / `export/images_manifest.json` и в `card_roles.image_source_url`.
 - **Переработка:** иконки встроены в карточки 256×256 с цветовым оформлением роли, бейджем (♂ / ♀ / бутылочка) и масштабом (самец 100 %, самка 90 %, детёныш 62 %); размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для части видов применены CSS-фильтры оттенка/насыщенности, отражение и растяжение. Это **схематичные детские иллюстрации**, а не научные реконструкции и не фотографии; для строгой биологической точности замените файлы в `assets/cards/` на свои.
 - **Текст уведомления MIT:**
 
@@ -43,10 +43,19 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## Авторские SVG-иконки uFauna (полный рост, вид сбоку)
+
+- **Автор:** Anton Mahomedov (sunpole), проект uFauna — https://github.com/sunpole/uFauna
+- **Лицензия:** MIT License (та же лицензия проекта, что и на код; текст — в `LICENSE`, раздел 1).
+- **Где лежат:** `scripts/custom_icons.py` (исходник), встраиваются в карточки `assets/cards/*.svg` скриптом `scripts/generate_images.py`.
+- **Зачем:** в наборе Fluent Emoji Flat часть животных существует только как «мордочка» или вид спереди (волк, лиса, медведь, белый медведь, лев, коала, панда, хомяк, морская свинка, лягушка, жаба, сова, филин, пингвин, енот, гиена, шакал, песец), а морская звезда и морской конёк отсутствуют. Для них нарисованы 20 авторских плоских SVG-иконок в полный рост (вид сбоку; для морской звезды — полный радиальный силуэт), в детском стиле, согласованном с оформлением карточек.
+- **Список slug'ов:** `arctic-fox`, `bear`, `eagle-owl`, `fox`, `frog`, `guinea-pig`, `hamster`, `hyena`, `jackal`, `koala`, `lion`, `owl`, `panda`, `penguin`, `polar-bear`, `raccoon`, `seahorse`, `starfish`, `toad`, `wolf`.
+- **Источник в манифесте:** `uFauna:custom-<slug>` и `imageSourceUrl` = https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py. Внешние изображения для этих иконок не использовались.
+
 ## Программные зависимости
 
 - **Node.js** (22.5+, встроенные `node:sqlite`, `node:http`) — MIT-подобная лицензия Node.js; сторонние npm-пакеты не используются.
 - **Python 3** (стандартная библиотека: `sqlite3`, `json`, `csv`, `zipfile`, `wave`, `urllib`) — PSF License; для генерации аудио использовался `tts-kit` (`torch`, `silero`, `ffmpeg`) — их лицензии действуют отдельно; в комплект не входят.
 - **ffmpeg** (только во время генерации MP3, в репозиторий не входит).
 - **Шрифты:** системные шрифты (`Segoe UI`, `Trebuchet MS`, `Arial`); сторонние шрифты не заимствованы.
-- **Иконки и изображения:** 408 SVG-карточек в `assets/cards/` на основе Microsoft Fluent Emoji Flat (MIT, см. раздел выше); других сторонних изображений нет.
+- **Иконки и изображения:** 408 SVG-карточек в `assets/cards/` на основе Microsoft Fluent Emoji Flat (MIT, 67 иконок) и авторских SVG-иконок uFauna (MIT, 20 иконок, `scripts/custom_icons.py`); других сторонних изображений нет.

@@ -6,6 +6,29 @@
     "iconSetTitle": "Microsoft Fluent Emoji Flat",
     "iconLicense": "MIT",
     "iconSource": "https://icon-sets.iconify.design/fluent-emoji-flat/",
+    "customIconSet": "uFauna custom (scripts/custom_icons.py, MIT)",
+    "customIcons": [
+      "arctic-fox",
+      "bear",
+      "eagle-owl",
+      "fox",
+      "frog",
+      "guinea-pig",
+      "hamster",
+      "hyena",
+      "jackal",
+      "koala",
+      "lion",
+      "owl",
+      "panda",
+      "penguin",
+      "polar-bear",
+      "raccoon",
+      "seahorse",
+      "starfish",
+      "toad",
+      "wolf"
+    ],
     "canvas": "256x256 SVG",
     "roles": [
       "male",
@@ -16,7 +39,7 @@
       "cards": 136,
       "roles": 408
     },
-    "note": "Детские схематичные ролевые карточки: иконка вида в полный рост (вид сбоку) + отличия ролей у всех видов: самец — голубой фон, бейдж ♂ и 100 % размера; самка — розовый фон, бейдж ♀ и 90 %; детёныш — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы/звери больше, мелкие меньше). Не фотографии; для строгой биологической точности замените файлы в assets/cards/."
+    "note": "Детские схематичные ролевые карточки: иконка вида в полный рост (вид сбоку) + отличия ролей у всех видов: самец — голубой фон, бейдж ♂ и 100 % размера; самка — розовый фон, бейдж ♀ и 90 %; детёныш — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы/звери больше, мелкие меньше). Для видов, где Fluent Emoji Flat даёт только «мордочку»/вид спереди (волк, лиса, медведь, лев, коала, панда, хомяк, лягушка, сова, пингвин и др.), используются авторские SVG-иконки uFauna в полный рост сбоку (scripts/custom_icons.py, MIT). Не фотографии; для строгой биологической точности замените файлы в assets/cards/."
   },
   "cards": {
     "korova": {
@@ -403,18 +426,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/homyak-male.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "uFauna:custom-hamster",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/homyak-female.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "uFauna:custom-hamster",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/homyak-young.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "uFauna:custom-hamster",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -424,18 +447,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/morskaya_svinka-male.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "uFauna:custom-guinea-pig",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/morskaya_svinka-female.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "uFauna:custom-guinea-pig",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/morskaya_svinka-young.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "uFauna:custom-guinea-pig",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -487,18 +510,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/volk-male.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-wolf",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/volk-female.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-wolf",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/volk-young.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-wolf",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -508,18 +531,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/lisa-male.svg",
-          "icon": "fluent-emoji-flat:fox",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "icon": "uFauna:custom-fox",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/lisa-female.svg",
-          "icon": "fluent-emoji-flat:fox",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "icon": "uFauna:custom-fox",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/lisa-young.svg",
-          "icon": "fluent-emoji-flat:fox",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "icon": "uFauna:custom-fox",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -529,18 +552,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/medved-male.svg",
-          "icon": "fluent-emoji-flat:bear",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+          "icon": "uFauna:custom-bear",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/medved-female.svg",
-          "icon": "fluent-emoji-flat:bear",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+          "icon": "uFauna:custom-bear",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/medved-young.svg",
-          "icon": "fluent-emoji-flat:bear",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+          "icon": "uFauna:custom-bear",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -550,18 +573,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/belyy_medved-male.svg",
-          "icon": "fluent-emoji-flat:polar-bear",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+          "icon": "uFauna:custom-polar-bear",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/belyy_medved-female.svg",
-          "icon": "fluent-emoji-flat:polar-bear",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+          "icon": "uFauna:custom-polar-bear",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/belyy_medved-young.svg",
-          "icon": "fluent-emoji-flat:polar-bear",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+          "icon": "uFauna:custom-polar-bear",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -844,18 +867,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/pesets-male.svg",
-          "icon": "fluent-emoji-flat:fox",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "icon": "uFauna:custom-arctic-fox",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/pesets-female.svg",
-          "icon": "fluent-emoji-flat:fox",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "icon": "uFauna:custom-arctic-fox",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/pesets-young.svg",
-          "icon": "fluent-emoji-flat:fox",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "icon": "uFauna:custom-arctic-fox",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -865,18 +888,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/enot-male.svg",
-          "icon": "fluent-emoji-flat:raccoon",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+          "icon": "uFauna:custom-raccoon",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/enot-female.svg",
-          "icon": "fluent-emoji-flat:raccoon",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+          "icon": "uFauna:custom-raccoon",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/enot-young.svg",
-          "icon": "fluent-emoji-flat:raccoon",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+          "icon": "uFauna:custom-raccoon",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -928,18 +951,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/suslik-male.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "female": {
           "file": "assets/cards/suslik-female.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "young": {
           "file": "assets/cards/suslik-young.svg",
-          "icon": "fluent-emoji-flat:hamster",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         }
       }
     },
@@ -1012,18 +1035,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/lev-male.svg",
-          "icon": "fluent-emoji-flat:lion",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+          "icon": "uFauna:custom-lion",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/lev-female.svg",
-          "icon": "fluent-emoji-flat:lion",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+          "icon": "uFauna:custom-lion",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/lev-young.svg",
-          "icon": "fluent-emoji-flat:lion",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+          "icon": "uFauna:custom-lion",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1117,18 +1140,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/shakal-male.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-jackal",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/shakal-female.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-jackal",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/shakal-young.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-jackal",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1138,18 +1161,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/giena-male.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-hyena",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/giena-female.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-hyena",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/giena-young.svg",
-          "icon": "fluent-emoji-flat:wolf",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "icon": "uFauna:custom-hyena",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1285,18 +1308,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/koala-male.svg",
-          "icon": "fluent-emoji-flat:koala",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+          "icon": "uFauna:custom-koala",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/koala-female.svg",
-          "icon": "fluent-emoji-flat:koala",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+          "icon": "uFauna:custom-koala",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/koala-young.svg",
-          "icon": "fluent-emoji-flat:koala",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+          "icon": "uFauna:custom-koala",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1327,18 +1350,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/panda-male.svg",
-          "icon": "fluent-emoji-flat:panda",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+          "icon": "uFauna:custom-panda",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/panda-female.svg",
-          "icon": "fluent-emoji-flat:panda",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+          "icon": "uFauna:custom-panda",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/panda-young.svg",
-          "icon": "fluent-emoji-flat:panda",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+          "icon": "uFauna:custom-panda",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1726,18 +1749,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/filin-male.svg",
-          "icon": "fluent-emoji-flat:owl",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "icon": "uFauna:custom-eagle-owl",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/filin-female.svg",
-          "icon": "fluent-emoji-flat:owl",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "icon": "uFauna:custom-eagle-owl",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/filin-young.svg",
-          "icon": "fluent-emoji-flat:owl",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "icon": "uFauna:custom-eagle-owl",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1747,18 +1770,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/sova-male.svg",
-          "icon": "fluent-emoji-flat:owl",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "icon": "uFauna:custom-owl",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/sova-female.svg",
-          "icon": "fluent-emoji-flat:owl",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "icon": "uFauna:custom-owl",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/sova-young.svg",
-          "icon": "fluent-emoji-flat:owl",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "icon": "uFauna:custom-owl",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2209,18 +2232,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/pingvin-male.svg",
-          "icon": "fluent-emoji-flat:penguin",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+          "icon": "uFauna:custom-penguin",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/pingvin-female.svg",
-          "icon": "fluent-emoji-flat:penguin",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+          "icon": "uFauna:custom-penguin",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/pingvin-young.svg",
-          "icon": "fluent-emoji-flat:penguin",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+          "icon": "uFauna:custom-penguin",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2566,18 +2589,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/morskoy_konyok-male.svg",
-          "icon": "fluent-emoji-flat:tropical-fish",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+          "icon": "uFauna:custom-seahorse",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/morskoy_konyok-female.svg",
-          "icon": "fluent-emoji-flat:tropical-fish",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+          "icon": "uFauna:custom-seahorse",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/morskoy_konyok-young.svg",
-          "icon": "fluent-emoji-flat:tropical-fish",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+          "icon": "uFauna:custom-seahorse",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2713,18 +2736,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/morskaya_zvezda-male.svg",
-          "icon": "fluent-emoji-flat:star",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+          "icon": "uFauna:custom-starfish",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/morskaya_zvezda-female.svg",
-          "icon": "fluent-emoji-flat:star",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+          "icon": "uFauna:custom-starfish",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/morskaya_zvezda-young.svg",
-          "icon": "fluent-emoji-flat:star",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+          "icon": "uFauna:custom-starfish",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2818,18 +2841,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/lyagushka-male.svg",
-          "icon": "fluent-emoji-flat:frog",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "icon": "uFauna:custom-frog",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/lyagushka-female.svg",
-          "icon": "fluent-emoji-flat:frog",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "icon": "uFauna:custom-frog",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/lyagushka-young.svg",
-          "icon": "fluent-emoji-flat:frog",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "icon": "uFauna:custom-frog",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2839,18 +2862,18 @@
       "roles": {
         "male": {
           "file": "assets/cards/zhaba-male.svg",
-          "icon": "fluent-emoji-flat:frog",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "icon": "uFauna:custom-toad",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "file": "assets/cards/zhaba-female.svg",
-          "icon": "fluent-emoji-flat:frog",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "icon": "uFauna:custom-toad",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "file": "assets/cards/zhaba-young.svg",
-          "icon": "fluent-emoji-flat:frog",
-          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "icon": "uFauna:custom-toad",
+          "iconSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },

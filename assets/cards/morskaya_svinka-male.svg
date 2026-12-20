@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Морская свинка — самец: самец морской свинки">
   <title>Морская свинка — самец: самец морской свинки</title>
-  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=hamster -->
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=custom:guinea-pig -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#EAF3FF"/>
@@ -14,8 +14,27 @@
   <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
   <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
   <circle cx="128" cy="136" r="90" fill="none" stroke="#8BB7F2" stroke-opacity=".55" stroke-width="3"/>
-  <g transform="translate(128 136) scale(4.6575 4.6575) translate(-16 -16)" style="filter:hue-rotate(25deg) saturate(0.72) brightness(1.06)">
-    <g transform="translate(32.0 0) scale(-1 1)"><g fill="none"><path fill="#f3ad61" d="M13.36 10.66q.077-.46.078-.941a5.719 5.719 0 1 0-6.123 5.705c-1.97 2.42-3.284 5.165-3.284 7.092c0 4.484 4.063 7.422 7.063 7.422c2.257 0 3.27-.397 3.978-.675c.38-.149.672-.263 1.022-.263c.383 0 .683.138 1.054.307c.597.274 1.377.63 2.977.63c2.828 0 7.828-2.125 7.828-7.421c0-1.897-1.22-4.664-3.123-7.104a5.72 5.72 0 1 0-6.207-4.86a7.5 7.5 0 0 0-2.53-.458c-.904 0-1.824.205-2.733.566"/><path fill="#ff8687" d="M6.86 13.875a4.266 4.266 0 1 0 0-8.531a4.266 4.266 0 0 0 0 8.531m18.25 0a4.266 4.266 0 1 0 0-8.531a4.266 4.266 0 0 0 0 8.531"/><path fill="#1c1c1c" d="M12 17.969a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1m8 0a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1"/><path fill="#f70a8d" d="M17.586 22.64c0 .488-.93 1.704-1.578 1.704c-.694 0-1.594-1.11-1.594-1.703c0-.594.703-.649 1.594-.649c.89 0 1.578.04 1.578.649"/><path fill="#1c1c1c" d="M16 26.395c-.396.555-.95.828-1.535.787c-.832-.057-1.53-.77-1.462-1.733a.5.5 0 0 1 .997.07c-.028.398.24.645.534.666c.247.017.724-.141.957-1.072a.5.5 0 0 1 .509-.378a.5.5 0 0 1 .51.378c.231.93.707 1.083.952 1.064c.296-.022.566-.274.538-.673a.5.5 0 1 1 .997-.07c.068.96-.628 1.677-1.458 1.74c-.587.045-1.142-.226-1.539-.779"/></g></g>
+  <g transform="translate(128 136) scale(2.3288 2.3288) translate(-32 -32)">
+    <g transform="translate(64.0 0) scale(-1 1)"><defs><clipPath id="gpBody"><ellipse cx="35" cy="40.5" rx="19" ry="13.8"/></clipPath></defs>
+  <ellipse cx="30" cy="53" rx="5.6" ry="3" fill="#8B5A36"/>
+  <ellipse cx="45" cy="53" rx="6" ry="3.1" fill="#8B5A36"/>
+  <circle cx="27" cy="27.5" r="5.2" fill="#7C4F30"/>
+  <ellipse cx="35" cy="40.5" rx="19" ry="13.8" fill="#F5E6CE"/>
+  <g clip-path="url(#gpBody)">
+    <path d="M31 26 C41 25 52 30 55 41 C51 46 44 46 39 41 C35 36 32 31 31 26 Z" fill="#A96B3F"/>
+    <path d="M43 28 C50 30 55 36 55 44 L47 45 C45 39 43 33 43 28 Z" fill="#7C4F30"/>
+    <ellipse cx="34" cy="49.5" rx="13" ry="6" fill="#FFF7EA" opacity=".85"/>
+  </g>
+  <circle cx="21.5" cy="36.8" r="13.4" fill="#F5E6CE"/>
+  <path d="M20 27 C21.5 24 25 24 27.4 26.8 C28.8 29.4 27.4 32.6 24.4 33.4 C21.6 32.6 19.8 30 20 27 Z" fill="#A96B3F"/>
+  <ellipse cx="23.8" cy="29" rx="2.1" ry="2.8" fill="#E8A6A6" transform="rotate(22 23.8 29)"/>
+  <ellipse cx="16.2" cy="41.8" rx="8.4" ry="6.8" fill="#FFF7EA"/>
+  <ellipse cx="26.6" cy="47.4" rx="4.4" ry="5.4" fill="#F5E6CE" transform="rotate(-22 26.6 47.4)"/>
+  <ellipse cx="24.8" cy="51.4" rx="3.1" ry="2" fill="#E8A6A6" transform="rotate(-10 24.8 51.4)"/>
+  <circle cx="14.8" cy="33.6" r="1.9" fill="#2B2B2B"/>
+  <circle cx="15.4" cy="32.95" r=".6" fill="#fff"/>
+  <ellipse cx="8.6" cy="37.2" rx="1.8" ry="1.4" fill="#E58C8C"/>
+  <path d="M9.2 39.2 C10.6 40.4 12.4 40.6 13.8 39.8" stroke="#7A5238" stroke-width=".9" fill="none" stroke-linecap="round"/></g>
   </g>
   <g transform="rotate(7 211 48)">
     <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>

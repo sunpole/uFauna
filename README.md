@@ -4,7 +4,7 @@
 
 Веб-карточки и детская игра-квиз для занятий с детьми **4–10 лет**: 136 животных, в каждой карточке ровно **самец + самка + детёныш** (408 ролей), **408 ролевых SVG-картинок**, **6 групп вопросов** (816 вопросов с вариантами и ответами) и **озвучка голосом Ксении** (Silero v5.6, `kseniya`).
 
-**Что нового в 2.1.0 — картинки:** для каждой из 408 ролевых ячеек сгенерирована SVG-карточка 256×256 (`assets/cards/<id>-<role>.svg`): животное в **полный рост, вид сбоку**, без «мордочек»-эмодзи; детские схематичные иллюстрации на основе **Microsoft Fluent Emoji Flat (MIT)**. Роли отличаются у всех видов: **самец** — голубой фон, бейдж ♂ и 100 % размера иконки; **самка** — розовый фон, бейдж ♀ и 90 %; **детёныш** — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для похожих видов (певчие птицы, куньи, олени и т. п.) добавлены различия оттенка/направления/масштаба. Это не фотографии и не строгая биологическая реконструкция — для научной точности картинки можно заменить, сохранив имена файлов. Источник каждой роли зафиксирован в `data/images_manifest.json`, `export/images_manifest.json` и `card_roles.image_source_url`. Картинки показываются и в режиме «Карточки», и в квизе: **в самом вопросе** (картинка того, о ком спрашивают: детёныш в «Кто мама/папа у …?», самка в «Кто самец у …?» и «Как зовут детёныша …?», самец в «Кто самка у …?» и «Кто малыш у …?»), у каждого варианта ответа, а после ответа — три картинки семьи (самец — самка — детёныш) в разборе.
+**Что нового в 2.1.0 — картинки:** для каждой из 408 ролевых ячеек сгенерирована SVG-карточка 256×256 (`assets/cards/<id>-<role>.svg`): животное в **полный рост, вид сбоку**, без «мордочек»-эмодзи; детские схематичные иллюстрации на основе **Microsoft Fluent Emoji Flat (MIT)** и **20 авторских SVG-иконок uFauna** (`scripts/custom_icons.py`, MIT) для видов, у которых Fluent даёт только «мордочку» или вид спереди (волк, лиса, медведь, белый медведь, лев, коала, панда, хомяк, морская свинка, лягушка, жаба, сова, филин, пингвин, енот, гиена, шакал, песец, морская звезда, морской конёк). Роли отличаются у всех видов: **самец** — голубой фон, бейдж ♂ и 100 % размера иконки; **самка** — розовый фон, бейдж ♀ и 90 %; **детёныш** — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для похожих видов (певчие птицы, куньи, олени и т. п.) добавлены различия оттенка/направления/масштаба. Это не фотографии и не строгая биологическая реконструкция — для научной точности картинки можно заменить, сохранив имена файлов. Источник каждой роли зафиксирован в `data/images_manifest.json`, `export/images_manifest.json` и `card_roles.image_source_url`. Картинки показываются и в режиме «Карточки», и в квизе: **в самом вопросе** (картинка того, о ком спрашивают: детёныш в «Кто мама/папа у …?», самка в «Кто самец у …?» и «Как зовут детёныша …?», самец в «Кто самка у …?» и «Кто малыш у …?»), у каждого варианта ответа, а после ответа — три картинки семьи (самец — самка — детёныш) в разборе.
 
 ## Быстрый запуск
 
@@ -58,7 +58,7 @@ uFauna/
 │  ├─ lexicon.psv           # 136 строк: по 1 самцу/самке/детёнышу, ударения знаком +
 │  ├─ lexicon.json          # разобранный лексикон
 │  ├─ audio_manifest.json   # 544 аудиоклипа карточек
-│  ├─ images_manifest.json  # 408 SVG-карточек: файл, иконка Fluent Emoji Flat, URL источника
+│  ├─ images_manifest.json  # 408 SVG-карточек: файл, иконка (Fluent / авторская uFauna), URL источника
 │  ├─ quiz_audio_manifest.json   # 816 аудиоклипов вопросов
 │  ├─ feedback_audio_manifest.json # 7 клипов откликов
 │  ├─ quiz_manifest.json    # краткий манифест 816 вопросов
@@ -74,7 +74,8 @@ uFauna/
 │  ├─ <id>-young.svg        # 136 карточек детёныша (жёлтый фон, бутылочка)
 │  └─ preview.html          # превью всех 408 карточек одной страницей
 ├─ scripts/
-│  ├─ generate_images.py    # генерация 408 SVG-карточек из Fluent Emoji Flat (MIT)
+│  ├─ generate_images.py    # генерация 408 SVG-карточек (Fluent Emoji Flat + авторские uFauna)
+│  ├─ custom_icons.py       # 20 авторских SVG-иконок в полный рост/вид сбоку (волк, лиса, лев, коала, панда, сова, пингвин и др.)
 │  ├─ .icon_cache/          # кэш скачанных иконок Fluent Emoji Flat (для офлайн-пересборки)
 │  ├─ build_lexicon.py      # парсинг и строгая валидация lexicon.psv
 │  ├─ generate_audio.py     # синтез 544 клипов карточек (голос kseniya, tts-kit)
@@ -92,8 +93,8 @@ uFauna/
 │  ├─ animal-cards-audio-text-v1.zip  # прошлая версия (только карточки)
 │  ├─ uFauna-v2.0.0.zip     # предыдущий комплект: база + вопросы + аудио (без картинок)
 │  └─ uFauna-v2.1.0.zip     # актуальный комплект: база + вопросы + аудио + 408 SVG-картинок + примеры
-├─ LICENSE                  # MIT для кода; CC BY-NC-SA 4.0 для текстов/данных/аудио; иконки Fluent Emoji Flat — MIT
-├─ THIRD_PARTY_NOTICES.md   # атрибуция Silero Models и Microsoft Fluent Emoji Flat (MIT)
+├─ LICENSE                  # MIT для кода; CC BY-NC-SA 4.0 для текстов/данных/аудио; иконки Fluent Emoji Flat и авторские uFauna — MIT
+├─ THIRD_PARTY_NOTICES.md   # атрибуция Silero Models, Microsoft Fluent Emoji Flat (MIT) и авторских иконок uFauna
 ├─ AGENTS.md                # правила проекта для ИИ-агентов
 ├─ CONTINUE_HERE.md         # передача контекста следующему агенту
 └─ package.json, start.cmd
@@ -112,7 +113,7 @@ uFauna/
 - **JSON:** `animals.json` (карточки; у каждой роли `image` — путь `assets/cards/...svg` и `imageSourceUrl`) + `questions.json` (816 вопросов с `options`, `answer`, `answerIndex`, `promptAudio`, `explanation`; картинку варианта в статическом JSON можно взять по `option.cardId` + `option.role` → `assets/cards/<cardId>-<role>.svg`). HTTP API `/api/quiz` дополнительно отдаёт `promptImage` + `promptImageRole` (картинка в вопросе), `image` у вариантов и `answer`, а также `family.images` (самец/самка/детёныш).
 - **SQLite:** `animals.db` (таблицы `cards`, `card_roles` с `image_file`/`image_source_url`, `question_types`, `questions`, `question_options`, представления `v_cards_flat`, `v_question_options`) + `schema.sql`.
 - **CSV:** `animals.csv` (23 колонки: 20 прежних + `male_image`, `female_image`, `young_image`) и `questions.csv` (19 колонок), разделитель `;`, UTF-8 с BOM.
-- **Картинки:** `assets/cards/*.svg` — 408 файлов 256×256 (136 животных × 3 роли) + `images_manifest.json` с источниками (Fluent Emoji Flat, MIT) и превью `assets/cards/preview.html`.
+- **Картинки:** `assets/cards/*.svg` — 408 файлов 256×256 (136 животных × 3 роли) + `images_manifest.json` с источниками (Fluent Emoji Flat, MIT + авторские SVG uFauna, MIT) и превью `assets/cards/preview.html`.
 - **Шаблоны вопросов:** `quiz_templates.json` — 6 групп с формулировками и пояснением заполнителей.
 - **Примеры:** `examples/load_quiz_and_cards.py`, `examples/load_quiz.mjs`, `examples/load_cards.mjs`, `examples/java/AnimalCards.java`, `examples/csharp/`, `examples/typescript/animal-cards.ts`, `examples/cpp/animal_cards.cpp`, `examples/web/index.html`.
 - Подробности, контракты, SQL-запросы и логика квиза — в [`export/README_IMPORT.md`](export/README_IMPORT.md).
@@ -123,7 +124,7 @@ uFauna/
 |---|---|
 | `python scripts/build_lexicon.py` | PASS: 136 карточек, 408 ролей, по 136 male/female/young, ударения корректны, запрещённых слов 0 |
 | `python scripts/build_quiz.py` | PASS: 816 вопросов, 6 групп × 136, 4 варианта, 1 правильный, 816 уникальных формулировок, 0 дублей/неоднозначностей |
-| `python scripts/generate_images.py` | PASS: 408 SVG-карточек (136 × 3) в `assets/cards/`, 256×256, без «мордочек»; иконки Fluent Emoji Flat (MIT), 81 уникальная иконка + фильтры/отражение/масштаб; манифест и `preview.html` собраны |
+| `python scripts/generate_images.py` | PASS: 408 SVG-карточек (136 × 3) в `assets/cards/`, 256×256, все в полный рост/вид сбоку, без «мордочек»; 67 иконок Fluent Emoji Flat (MIT) + 20 авторских SVG uFauna (`scripts/custom_icons.py`, MIT; волк, лиса, медведь, лев, коала, панда, хомяк, морская свинка, лягушка, жаба, сова, филин, пингвин, енот, гиена, шакал, песец, белый медведь, морская звезда, морской конёк) + фильтры/отражение/масштаб; манифест и `preview.html` собраны |
 | `python scripts/build_db.py` | PASS: SQLite 136 карточек / 408 ролей / 816 вопросов / 3264 варианта; 544 + 816 аудио и **408 картинок** на месте (`imagesIncluded: true`); `ok: true` |
 | Аудио | PASS: 544 клипа карточек (9,03 МБ) + 816 вопросов (12,80 МБ) + 7 откликов; все 816 вопросных MP3 отдаются сервером (HTTP 200) |
 | Веб-карточки (Chrome headless/CDP) | PASS: 24 карточки и 72 картинки на странице (все загружаются, 0 битых), клик роли, озвучка, поиск, фильтры, перемешивание; 320 / 375 / 768 / 1280 px — без горизонтального переполнения; ошибок JS и CSP нет |
@@ -134,7 +135,7 @@ uFauna/
 ## Сборка и перегенерация
 
 ```powershell
-# 0. Перегенерировать 408 SVG-карточек (иконки Fluent Emoji Flat, MIT; кэш в scripts/.icon_cache,
+# 0. Перегенерировать 408 SVG-карточек (Fluent Emoji Flat + авторские uFauna, MIT; кэш в scripts/.icon_cache,
 #    интернет нужен только если иконки ещё не скачаны; --refresh — перекачать иконки)
 python scripts\generate_images.py
 
@@ -183,7 +184,7 @@ python scripts\package_export.py
 - **Код** — MIT License (см. `LICENSE`, раздел 1).
 - **Тексты, база данных и аудио** — CC BY-NC-SA 4.0 (см. `LICENSE`, раздел 2).
 - **Аудио:** Silero Models v5.6 (`v5_6_ru`, голос `kseniya`), © Silero Team, https://github.com/snakers4/silero-models, CC BY-NC-SA 4.0 — **некоммерческое использование с атрибуцией**; для коммерческого использования нужно отдельное разрешение Silero или переозвучка другим движком (см. `THIRD_PARTY_NOTICES.md`).
-- **Картинки:** 408 SVG-карточек `assets/cards/` на основе **Microsoft Fluent Emoji Flat** — лицензия **MIT** (© Microsoft Corporation, https://github.com/microsoft/fluentui-emoji); полный текст уведомления и состав — в `THIRD_PARTY_NOTICES.md`, источники по ролям — в `images_manifest.json`. Иконки схематичные (не фото); при замене картинок фиксируйте источник и лицензию каждого файла.
+- **Картинки:** 408 SVG-карточек `assets/cards/` на основе **Microsoft Fluent Emoji Flat** — лицензия **MIT** (© Microsoft Corporation, https://github.com/microsoft/fluentui-emoji; 67 иконок) и **20 авторских SVG-иконок uFauna** (`scripts/custom_icons.py`, MIT, © Anton Mahomedov / sunpole) для видов без подходящего эмодзи; полный текст уведомлений и состав — в `THIRD_PARTY_NOTICES.md`, источники по ролям — в `images_manifest.json`. Иконки схематичные (не фото); при замене картинок фиксируйте источник и лицензию каждого файла.
 
 ## Правила проекта
 

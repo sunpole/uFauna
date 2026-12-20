@@ -164,9 +164,9 @@
     },
     "imagesIncluded": true,
     "imagesCount": 408,
-    "imagesLicense": "Иконки: Microsoft Fluent Emoji Flat (MIT), см. THIRD_PARTY_NOTICES.md",
+    "imagesLicense": "Иконки: Microsoft Fluent Emoji Flat (MIT) + авторские SVG uFauna (scripts/custom_icons.py, MIT); см. THIRD_PARTY_NOTICES.md",
     "assetBase": "Пути к аудио и картинкам указаны относительно корня комплекта (папка, где лежат assets/).",
-    "generatedAtUtc": "2026-12-20T02:47:30+00:00",
+    "generatedAtUtc": "2026-12-20T03:18:29+00:00",
     "licenseNote": "Silero v5.6 — некоммерческая лицензия с атрибуцией (CC BY-NC-SA 4.0); проверяйте условия перед коммерческим использованием.",
     "categories": [
       {
@@ -984,7 +984,7 @@
           "audio": "assets/audio/morskaya_svinka-male.mp3",
           "audioDurationSec": 3.138,
           "image": "assets/cards/morskaya_svinka-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -996,7 +996,7 @@
           "audio": "assets/audio/morskaya_svinka-female.mp3",
           "audioDurationSec": 3.087,
           "image": "assets/cards/morskaya_svinka-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -1008,7 +1008,7 @@
           "audio": "assets/audio/morskaya_svinka-young.mp3",
           "audioDurationSec": 3.438,
           "image": "assets/cards/morskaya_svinka-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1136,7 +1136,7 @@
           "audio": "assets/audio/homyak-male.mp3",
           "audioDurationSec": 2.062,
           "image": "assets/cards/homyak-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -1148,7 +1148,7 @@
           "audio": "assets/audio/homyak-female.mp3",
           "audioDurationSec": 2.462,
           "image": "assets/cards/homyak-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -1160,7 +1160,7 @@
           "audio": "assets/audio/homyak-young.mp3",
           "audioDurationSec": 2.837,
           "image": "assets/cards/homyak-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1479,7 +1479,7 @@
           "audio": "assets/audio/belyy_medved-male.mp3",
           "audioDurationSec": 2.5,
           "image": "assets/cards/belyy_medved-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -1491,7 +1491,7 @@
           "audio": "assets/audio/belyy_medved-female.mp3",
           "audioDurationSec": 2.75,
           "image": "assets/cards/belyy_medved-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -1503,7 +1503,7 @@
           "audio": "assets/audio/belyy_medved-young.mp3",
           "audioDurationSec": 2.562,
           "image": "assets/cards/belyy_medved-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1626,7 +1626,7 @@
           "audio": "assets/audio/volk-male.mp3",
           "audioDurationSec": 2.05,
           "image": "assets/cards/volk-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -1638,7 +1638,7 @@
           "audio": "assets/audio/volk-female.mp3",
           "audioDurationSec": 2.25,
           "image": "assets/cards/volk-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -1650,7 +1650,7 @@
           "audio": "assets/audio/volk-young.mp3",
           "audioDurationSec": 2.462,
           "image": "assets/cards/volk-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -1773,7 +1773,7 @@
           "audio": "assets/audio/enot-male.mp3",
           "audioDurationSec": 2.05,
           "image": "assets/cards/enot-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -1785,7 +1785,7 @@
           "audio": "assets/audio/enot-female.mp3",
           "audioDurationSec": 2.475,
           "image": "assets/cards/enot-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -1797,7 +1797,7 @@
           "audio": "assets/audio/enot-young.mp3",
           "audioDurationSec": 2.925,
           "image": "assets/cards/enot-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2121,7 +2121,7 @@
           "audio": "assets/audio/lisa-male.mp3",
           "audioDurationSec": 2.0,
           "image": "assets/cards/lisa-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -2133,7 +2133,7 @@
           "audio": "assets/audio/lisa-female.mp3",
           "audioDurationSec": 1.962,
           "image": "assets/cards/lisa-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -2145,7 +2145,7 @@
           "audio": "assets/audio/lisa-young.mp3",
           "audioDurationSec": 2.45,
           "image": "assets/cards/lisa-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2219,7 +2219,7 @@
           "audio": "assets/audio/medved-male.mp3",
           "audioDurationSec": 2.2,
           "image": "assets/cards/medved-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -2231,7 +2231,7 @@
           "audio": "assets/audio/medved-female.mp3",
           "audioDurationSec": 2.425,
           "image": "assets/cards/medved-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -2243,7 +2243,7 @@
           "audio": "assets/audio/medved-young.mp3",
           "audioDurationSec": 2.562,
           "image": "assets/cards/medved-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2317,7 +2317,7 @@
           "audio": "assets/audio/pesets-male.mp3",
           "audioDurationSec": 2.075,
           "image": "assets/cards/pesets-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -2329,7 +2329,7 @@
           "audio": "assets/audio/pesets-female.mp3",
           "audioDurationSec": 2.4,
           "image": "assets/cards/pesets-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -2341,7 +2341,7 @@
           "audio": "assets/audio/pesets-young.mp3",
           "audioDurationSec": 2.788,
           "image": "assets/cards/pesets-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2513,7 +2513,7 @@
           "audio": "assets/audio/suslik-male.mp3",
           "audioDurationSec": 2.2,
           "image": "assets/cards/suslik-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "female": {
           "role": "female",
@@ -2525,7 +2525,7 @@
           "audio": "assets/audio/suslik-female.mp3",
           "audioDurationSec": 2.688,
           "image": "assets/cards/suslik-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "young": {
           "role": "young",
@@ -2537,7 +2537,7 @@
           "audio": "assets/audio/suslik-young.mp3",
           "audioDurationSec": 3.062,
           "image": "assets/cards/suslik-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         }
       }
     },
@@ -2714,7 +2714,7 @@
           "audio": "assets/audio/giena-male.mp3",
           "audioDurationSec": 2.7,
           "image": "assets/cards/giena-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -2726,7 +2726,7 @@
           "audio": "assets/audio/giena-female.mp3",
           "audioDurationSec": 2.612,
           "image": "assets/cards/giena-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -2738,7 +2738,7 @@
           "audio": "assets/audio/giena-young.mp3",
           "audioDurationSec": 2.987,
           "image": "assets/cards/giena-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -2959,7 +2959,7 @@
           "audio": "assets/audio/koala-male.mp3",
           "audioDurationSec": 2.612,
           "image": "assets/cards/koala-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -2971,7 +2971,7 @@
           "audio": "assets/audio/koala-female.mp3",
           "audioDurationSec": 2.562,
           "image": "assets/cards/koala-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -2983,7 +2983,7 @@
           "audio": "assets/audio/koala-young.mp3",
           "audioDurationSec": 2.925,
           "image": "assets/cards/koala-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -3008,7 +3008,7 @@
           "audio": "assets/audio/lev-male.mp3",
           "audioDurationSec": 2.0,
           "image": "assets/cards/lev-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -3020,7 +3020,7 @@
           "audio": "assets/audio/lev-female.mp3",
           "audioDurationSec": 2.087,
           "image": "assets/cards/lev-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -3032,7 +3032,7 @@
           "audio": "assets/audio/lev-young.mp3",
           "audioDurationSec": 2.3,
           "image": "assets/cards/lev-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -3209,7 +3209,7 @@
           "audio": "assets/audio/panda-male.mp3",
           "audioDurationSec": 2.587,
           "image": "assets/cards/panda-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -3221,7 +3221,7 @@
           "audio": "assets/audio/panda-female.mp3",
           "audioDurationSec": 2.475,
           "image": "assets/cards/panda-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -3233,7 +3233,7 @@
           "audio": "assets/audio/panda-young.mp3",
           "audioDurationSec": 2.913,
           "image": "assets/cards/panda-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -3454,7 +3454,7 @@
           "audio": "assets/audio/shakal-male.mp3",
           "audioDurationSec": 2.1,
           "image": "assets/cards/shakal-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -3466,7 +3466,7 @@
           "audio": "assets/audio/shakal-female.mp3",
           "audioDurationSec": 2.513,
           "image": "assets/cards/shakal-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -3478,7 +3478,7 @@
           "audio": "assets/audio/shakal-young.mp3",
           "audioDurationSec": 2.825,
           "image": "assets/cards/shakal-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -4939,7 +4939,7 @@
           "audio": "assets/audio/pingvin-male.mp3",
           "audioDurationSec": 2.188,
           "image": "assets/cards/pingvin-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -4951,7 +4951,7 @@
           "audio": "assets/audio/pingvin-female.mp3",
           "audioDurationSec": 2.712,
           "image": "assets/cards/pingvin-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -4963,7 +4963,7 @@
           "audio": "assets/audio/pingvin-young.mp3",
           "audioDurationSec": 2.6,
           "image": "assets/cards/pingvin-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -5140,7 +5140,7 @@
           "audio": "assets/audio/sova-male.mp3",
           "audioDurationSec": 2.438,
           "image": "assets/cards/sova-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -5152,7 +5152,7 @@
           "audio": "assets/audio/sova-female.mp3",
           "audioDurationSec": 2.413,
           "image": "assets/cards/sova-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -5164,7 +5164,7 @@
           "audio": "assets/audio/sova-young.mp3",
           "audioDurationSec": 2.35,
           "image": "assets/cards/sova-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -5385,7 +5385,7 @@
           "audio": "assets/audio/filin-male.mp3",
           "audioDurationSec": 2.112,
           "image": "assets/cards/filin-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -5397,7 +5397,7 @@
           "audio": "assets/audio/filin-female.mp3",
           "audioDurationSec": 2.6,
           "image": "assets/cards/filin-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -5409,7 +5409,7 @@
           "audio": "assets/audio/filin-young.mp3",
           "audioDurationSec": 2.513,
           "image": "assets/cards/filin-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -6130,7 +6130,7 @@
           "audio": "assets/audio/morskoy_konyok-male.mp3",
           "audioDurationSec": 2.987,
           "image": "assets/cards/morskoy_konyok-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -6142,7 +6142,7 @@
           "audio": "assets/audio/morskoy_konyok-female.mp3",
           "audioDurationSec": 2.938,
           "image": "assets/cards/morskoy_konyok-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -6154,7 +6154,7 @@
           "audio": "assets/audio/morskoy_konyok-young.mp3",
           "audioDurationSec": 2.212,
           "image": "assets/cards/morskoy_konyok-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -6424,7 +6424,7 @@
           "audio": "assets/audio/morskaya_zvezda-male.mp3",
           "audioDurationSec": 3.013,
           "image": "assets/cards/morskaya_zvezda-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -6436,7 +6436,7 @@
           "audio": "assets/audio/morskaya_zvezda-female.mp3",
           "audioDurationSec": 2.962,
           "image": "assets/cards/morskaya_zvezda-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -6448,7 +6448,7 @@
           "audio": "assets/audio/morskaya_zvezda-young.mp3",
           "audioDurationSec": 2.487,
           "image": "assets/cards/morskaya_zvezda-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -6625,7 +6625,7 @@
           "audio": "assets/audio/zhaba-male.mp3",
           "audioDurationSec": 2.513,
           "image": "assets/cards/zhaba-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -6637,7 +6637,7 @@
           "audio": "assets/audio/zhaba-female.mp3",
           "audioDurationSec": 2.45,
           "image": "assets/cards/zhaba-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -6649,7 +6649,7 @@
           "audio": "assets/audio/zhaba-young.mp3",
           "audioDurationSec": 2.55,
           "image": "assets/cards/zhaba-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },
@@ -6777,7 +6777,7 @@
           "audio": "assets/audio/lyagushka-male.mp3",
           "audioDurationSec": 2.775,
           "image": "assets/cards/lyagushka-male.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "female": {
           "role": "female",
@@ -6789,7 +6789,7 @@
           "audio": "assets/audio/lyagushka-female.mp3",
           "audioDurationSec": 2.638,
           "image": "assets/cards/lyagushka-female.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         },
         "young": {
           "role": "young",
@@ -6801,7 +6801,7 @@
           "audio": "assets/audio/lyagushka-young.mp3",
           "audioDurationSec": 2.55,
           "image": "assets/cards/lyagushka-young.svg",
-          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+          "imageSourceUrl": "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
         }
       }
     },

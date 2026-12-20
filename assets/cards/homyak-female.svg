@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Хомяк — самка: самка хомяка">
   <title>Хомяк — самка: самка хомяка</title>
-  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=hamster -->
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=custom:hamster -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFECF5"/>
@@ -14,8 +14,26 @@
   <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
   <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
   <circle cx="128" cy="136" r="90" fill="none" stroke="#F29BC6" stroke-opacity=".55" stroke-width="3"/>
-  <g transform="translate(128 136) scale(4.0095 4.0095) translate(-16 -16)">
-    <g fill="none"><path fill="#f3ad61" d="M13.36 10.66q.077-.46.078-.941a5.719 5.719 0 1 0-6.123 5.705c-1.97 2.42-3.284 5.165-3.284 7.092c0 4.484 4.063 7.422 7.063 7.422c2.257 0 3.27-.397 3.978-.675c.38-.149.672-.263 1.022-.263c.383 0 .683.138 1.054.307c.597.274 1.377.63 2.977.63c2.828 0 7.828-2.125 7.828-7.421c0-1.897-1.22-4.664-3.123-7.104a5.72 5.72 0 1 0-6.207-4.86a7.5 7.5 0 0 0-2.53-.458c-.904 0-1.824.205-2.733.566"/><path fill="#ff8687" d="M6.86 13.875a4.266 4.266 0 1 0 0-8.531a4.266 4.266 0 0 0 0 8.531m18.25 0a4.266 4.266 0 1 0 0-8.531a4.266 4.266 0 0 0 0 8.531"/><path fill="#1c1c1c" d="M12 17.969a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1m8 0a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1"/><path fill="#f70a8d" d="M17.586 22.64c0 .488-.93 1.704-1.578 1.704c-.694 0-1.594-1.11-1.594-1.703c0-.594.703-.649 1.594-.649c.89 0 1.578.04 1.578.649"/><path fill="#1c1c1c" d="M16 26.395c-.396.555-.95.828-1.535.787c-.832-.057-1.53-.77-1.462-1.733a.5.5 0 0 1 .997.07c-.028.398.24.645.534.666c.247.017.724-.141.957-1.072a.5.5 0 0 1 .509-.378a.5.5 0 0 1 .51.378c.231.93.707 1.083.952 1.064c.296-.022.566-.274.538-.673a.5.5 0 1 1 .997-.07c.068.96-.628 1.677-1.458 1.74c-.587.045-1.142-.226-1.539-.779"/></g>
+  <g transform="translate(128 136) scale(2.0048 2.0048) translate(-32 -32)">
+    <ellipse cx="52.2" cy="38.8" rx="2.4" ry="2.2" fill="#D8933A"/>
+  <ellipse cx="29.5" cy="52.6" rx="5.4" ry="3" fill="#D8933A"/>
+  <ellipse cx="44.5" cy="52.8" rx="5.8" ry="3.1" fill="#D8933A"/>
+  <ellipse cx="36" cy="40" rx="16.4" ry="13.2" fill="#F2B45C"/>
+  <ellipse cx="36.5" cy="44.8" rx="12.4" ry="7.4" fill="#FFF0D2"/>
+  <path d="M30 28.5 C38 25.5 47 27.5 51 33 C48 30.2 41 29 33 30.5 Z" fill="#D8933A" opacity=".55"/>
+  <circle cx="29.5" cy="25.6" r="4.7" fill="#D8933A"/>
+  <circle cx="22.2" cy="24.6" r="4.4" fill="#F2B45C"/>
+  <circle cx="22.2" cy="24.6" r="2.4" fill="#F7A8A8"/>
+  <circle cx="22" cy="35.2" r="13" fill="#F2B45C"/>
+  <ellipse cx="17.2" cy="40.4" rx="8.6" ry="7.2" fill="#FFF0D2"/>
+  <ellipse cx="25.4" cy="46" rx="4.2" ry="5.6" fill="#F2B45C" transform="rotate(-24 25.4 46)"/>
+  <ellipse cx="23.4" cy="50.2" rx="3.1" ry="2.1" fill="#F7C6A6" transform="rotate(-12 23.4 50.2)"/>
+  <ellipse cx="42.6" cy="51.4" rx="5.6" ry="3.1" fill="#F2B45C"/>
+  <ellipse cx="15.4" cy="32.6" rx="1.85" ry="1.95" fill="#2B2B2B"/>
+  <circle cx="15.95" cy="31.95" r=".6" fill="#fff"/>
+  <ellipse cx="9.3" cy="36.4" rx="1.75" ry="1.35" fill="#F08A8A"/>
+  <path d="M9.6 38.2 C10.8 39.5 12.6 39.7 14 39" stroke="#8A5A2B" stroke-width=".9" fill="none" stroke-linecap="round"/>
+  <path d="M27 36.5 L31 35.4 M27.2 38.4 L31.2 38.2" stroke="#C98B45" stroke-width=".7" stroke-linecap="round" opacity=".8"/>
   </g>
   <g transform="rotate(7 211 48)">
     <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>

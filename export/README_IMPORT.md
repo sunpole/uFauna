@@ -17,10 +17,10 @@ questions.json          # 816 вопросов с вариантами, отве
 questions.csv           # плоская таблица вопросов (разделитель ;)
 quiz_templates.json     # 6 групп вопросов и словесные шаблоны для своей генерации
 animals.csv             # плоская таблица карточек: 1 строка = 1 животное (23 колонки, включая пути к картинкам)
-images_manifest.json    # манифест 408 картинок: файл, иконка Fluent Emoji Flat, URL источника, лицензия MIT
+images_manifest.json    # манифест 408 картинок: файл, иконка (Fluent / авторская uFauna), URL источника, лицензия MIT
 schema.sql              # DDL SQLite + комментарии
 README_IMPORT.md        # этот файл
-LICENSE, THIRD_PARTY_NOTICES.md  # лицензии и атрибуция (Silero, Fluent Emoji Flat)
+LICENSE, THIRD_PARTY_NOTICES.md  # лицензии и атрибуция (Silero, Fluent Emoji Flat, авторские иконки uFauna)
 assets/audio/           # 544 MP3: 408 ролей + 136 названий карточек
 assets/audio/quiz/      # 816 MP3: озвучка всех вопросов
 assets/audio/feedback/  # 7 MP3: похвала/подсказки/финал для квиза
@@ -45,10 +45,10 @@ examples/               # готовые примеры загрузки: Python
 
 - Файлы: `assets/cards/<id>-<role>.svg`, где `id` — id животного (`lev`, `korova`, …), `role` — `male`, `female` или `young`. Например: `assets/cards/lev-male.svg`, `assets/cards/lev-female.svg`, `assets/cards/lev-young.svg`.
 - Формат: SVG 256×256 (вектор, масштабируется без потерь), в каждом файле есть `<title>` с подписью «Животное — роль: слово».
-- Вид: животное **в полный рост, вид сбоку**, детские схематичные иллюстрации (Microsoft Fluent Emoji Flat, MIT), без «мордочек»-эмодзи.
+- Вид: животное **в полный рост, вид сбоку**, детские схематичные иллюстрации, без «мордочек»-эмодзи. Иконки: Microsoft Fluent Emoji Flat (MIT, 67 иконок) + 20 авторских SVG-иконок uFauna (MIT, `scripts/custom_icons.py` в репозитории) для видов, где Fluent даёт только «мордочку» или вид спереди: волк, лиса, медведь, белый медведь, лев, коала, панда, хомяк, морская свинка, лягушка, жаба, сова, филин, пингвин, енот, гиена, шакал, песец, морская звезда, морской конёк.
 - Отличия ролей у всех 136 видов: **самец** — голубой фон, бейдж ♂, 100 % размера иконки; **самка** — розовый фон, бейдж ♀, 90 %; **детёныш** — жёлтый фон, бутылочка, 62 %.
 - Размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для похожих видов (певчие птицы, куньи, олени, тюлени и т. п.) применены различия оттенка/направления/растяжения. Это **не фотографии и не строгая биологическая реконструкция**; для научной точности замените SVG-файлы, сохранив имена и пути.
-- Источник и лицензия: каждая карточка использует иконку Fluent Emoji Flat; источник — `imageSourceUrl` (`https://icon-sets.iconify.design/fluent-emoji-flat/<slug>/`), общий манифест — `images_manifest.json`; лицензия иконок — MIT (© Microsoft Corporation, см. `THIRD_PARTY_NOTICES.md`).
+- Источник и лицензия: каждая карточка использует иконку Fluent Emoji Flat (`fluent-emoji-flat:<slug>`, `imageSourceUrl` → `https://icon-sets.iconify.design/fluent-emoji-flat/<slug>/`, MIT, © Microsoft Corporation) или авторскую иконку uFauna (`uFauna:custom-<slug>`, `imageSourceUrl` → `https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py`, MIT, © Anton Mahomedov / sunpole); общий манифест — `images_manifest.json`; полные уведомления — в `THIRD_PARTY_NOTICES.md`.
 - Как показывать в вебе: подставляйте базовый URL комплекта к относительному пути из `role.image` (или `image_file` в SQLite), например `new URL(card.roles.female.image, baseUrl).href`. В `examples/web/index.html` это уже сделано.
 - Картинки в квизе: в основном приложении uFauna картинка показывается **в самом вопросе** (предмет вопроса, не ответ), у каждого варианта ответа и три картинки семьи (самец/самка/детёныш) — в разборе после ответа. В `questions.json` поля картинок не хранятся: картинку варианта можно получить по `option.cardId` + `option.role` → `assets/cards/<cardId>-<role>.svg` (так же для `answer.cardId` + `answer.role`), семью — по `family.cardId` + роли `male`/`female`/`young`, а картинку вопроса — по `cardId` и роли из таблицы:
 
@@ -241,6 +241,6 @@ python -m http.server 8000
 ## Лицензии и ограничения
 
 - **Аудио:** Silero v5.6, голос `kseniya` — некоммерческая лицензия с атрибуцией (CC BY-NC-SA 4.0). Публичный репозиторий с аудио допустим для некоммерческого использования с указанием авторства и лицензии; для коммерческого проекта аудио нужно перегенерировать на движке с подходящей лицензией (скрипты `generate_audio.py`, `generate_quiz_audio.py` прилагаются).
-- **Картинки:** 408 SVG-карточек `assets/cards/` на основе **Microsoft Fluent Emoji Flat** — лицензия **MIT** (© Microsoft Corporation, https://github.com/microsoft/fluentui-emoji). Уведомление и состав — в `THIRD_PARTY_NOTICES.md` и `images_manifest.json`. Иллюстрации схематичные (не фотографии); при замене картинок фиксируйте источник и лицензию каждого файла.
+- **Картинки:** 408 SVG-карточек `assets/cards/` на основе **Microsoft Fluent Emoji Flat** — лицензия **MIT** (© Microsoft Corporation, https://github.com/microsoft/fluentui-emoji; 67 иконок) и **20 авторских SVG-иконок uFauna** — лицензия **MIT** (© Anton Mahomedov / sunpole, `scripts/custom_icons.py`; используются для видов, где Fluent даёт только «мордочку»/вид спереди). Уведомления и состав — в `THIRD_PARTY_NOTICES.md` и `images_manifest.json`. Иллюстрации схематичные (не фотографии); при замене картинок фиксируйте источник и лицензию каждого файла.
 - **Тексты и код** — авторские материалы владельца; для публичного репозитория см. `LICENSE` в корне проекта.
 - Грубые/бранные слова в базе отсутствуют; для собаки используются **пёс — собака — щенок**; проверка встроена в сборку.

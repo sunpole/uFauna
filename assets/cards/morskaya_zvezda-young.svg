@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Морская звезда — детёныш: личинка">
   <title>Морская звезда — детёныш: личинка</title>
-  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=star -->
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=custom:starfish -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFF7DC"/>
@@ -14,8 +14,17 @@
   <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
   <circle cx="128" cy="138" r="84" fill="#FFFFFF" opacity=".93"/>
   <circle cx="128" cy="138" r="84" fill="none" stroke="#F1C64B" stroke-opacity=".55" stroke-width="3"/>
-  <g transform="translate(128 138) scale(2.6365 2.6365) translate(-16 -16)">
-    <path fill="#fcd53f" d="m18.7 4.627l2.247 4.31a2.27 2.27 0 0 0 1.686 1.189l4.746.65c2.538.35 3.522 3.479 1.645 5.219l-3.25 2.999a2.23 2.23 0 0 0-.683 2.04l.793 4.398c.441 2.45-2.108 4.36-4.345 3.24l-4.536-2.25a2.28 2.28 0 0 0-2.006 0l-4.536 2.25c-2.238 1.11-4.786-.79-4.345-3.24l.793-4.399c.14-.75-.12-1.52-.682-2.04l-3.251-2.998c-1.877-1.73-.893-4.87 1.645-5.22l4.746-.65a2.23 2.23 0 0 0 1.686-1.189l2.248-4.309c1.144-2.17 4.264-2.17 5.398 0"/>
+  <g transform="translate(128 138) scale(1.3183 1.3183) translate(-32 -32)">
+    <defs>
+    <path id="star5" d="M32 5.6 L39.4 22.8 L58 24.8 L43.8 37.2 L47.8 55.4 L32 45.8 L16.2 55.4 L20.2 37.2 L6 24.8 L24.6 22.8 Z"/>
+  </defs>
+  <use href="#star5" fill="#E8663F" stroke="#E8663F" stroke-width="6.5" stroke-linejoin="round"/>
+  <use href="#star5" fill="#FF8A65" stroke="#FF8A65" stroke-width="3.4" stroke-linejoin="round" transform="translate(32 33.6) scale(.93) translate(-32 -33.6)"/>
+  <path d="M32 9.8 L37 22.8 L48 28.6 M32 9.8 L27 22.8 L16 28.6" stroke="#FFB199" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85"/>
+  <circle cx="32" cy="16.2" r="1.35" fill="#FFE08A"/><circle cx="47.5" cy="28.2" r="1.35" fill="#FFE08A"/>
+  <circle cx="41.4" cy="43.6" r="1.35" fill="#FFE08A"/><circle cx="22.6" cy="43.6" r="1.35" fill="#FFE08A"/>
+  <circle cx="16.5" cy="28.2" r="1.35" fill="#FFE08A"/><circle cx="32" cy="33.2" r="2.1" fill="#FFE08A"/>
+  <circle cx="27.8" cy="29.4" r="1" fill="#FFD27A"/><circle cx="36.2" cy="29.4" r="1" fill="#FFD27A"/>
   </g>
   <g transform="rotate(6 212 48)">
     <circle cx="212" cy="48" r="34" fill="#FFFFFF" stroke="#D9840B" stroke-width="4"/>

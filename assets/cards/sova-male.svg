@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Сова — самец: самец совы">
   <title>Сова — самец: самец совы</title>
-  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=owl -->
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=custom:owl -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#EAF3FF"/>
@@ -14,8 +14,24 @@
   <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
   <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
   <circle cx="128" cy="136" r="90" fill="none" stroke="#8BB7F2" stroke-opacity=".55" stroke-width="3"/>
-  <g transform="translate(128 136) scale(4.7588 4.7588) translate(-16 -16)">
-    <g fill="none"><path fill="#6d4534" d="M26.714 2a4.8 4.8 0 0 1-1.146 3.122A6.12 6.12 0 0 1 27 9.062c0 1.528-.307 2.727-.86 3.666c.554 1.314.86 2.757.86 4.272a11 11 0 0 1-5.933 9.766l.12 1.234l-5.228.53l-5.15-.53l.123-1.235A11 11 0 0 1 5 17c0-1.546.319-3.017.894-4.351c-.524-.927-.814-2.102-.814-3.588c0-1.5.543-2.877 1.432-3.939A4.8 4.8 0 0 1 5.366 2h5.649c1.077 0 1.987.357 2.768 1h4.504c.78-.643 1.634-1 2.71-1z"/><path fill="#ffdea7" d="M7.84 14.596C9.78 15.74 12.573 16 15.67 16h.74c3.061 0 5.828-.253 7.765-1.366c.295.858.455 1.779.455 2.736C24.63 22.064 20.77 28 16 28s-8.63-5.936-8.63-10.63c0-.97.165-1.904.47-2.774"/><path fill="#ff822d" d="M14.545 13h2.99a1.5 1.5 0 0 0-1.49-1.5c-.827 0-1.5.673-1.5 1.5M16 28c1.83 0 3.556-.447 5.074-1.238c.47.737.783 1.582.895 2.49c.05.41-.29.748-.704.748h-10.53c-.414 0-.755-.337-.704-.748a6 6 0 0 1 .897-2.488A10.95 10.95 0 0 0 16 28"/><path fill="#1c1c1c" d="M14 9a4 4 0 1 1-8 0a4 4 0 0 1 8 0m12 0a4 4 0 1 1-8 0a4 4 0 0 1 8 0"/><path fill="#fcd53f" d="M13.748 9.514a3.305 3.305 0 1 1-6.61 0a3.305 3.305 0 0 1 6.61 0m11.093 0a3.305 3.305 0 1 1-6.61 0a3.305 3.305 0 0 1 6.61 0"/><path fill="#533566" d="M12.479 9.514a2.035 2.035 0 1 1-4.071 0a2.035 2.035 0 0 1 4.07 0m11.094 0a2.035 2.035 0 1 1-4.07 0a2.035 2.035 0 0 1 4.07 0"/></g>
+  <g transform="translate(128 136) scale(2.3794 2.3794) translate(-32 -32)">
+    <path d="M41 43 C47 47 50.5 52 51.6 56.4 L42.6 54.2 Z" fill="#8A5A32"/>
+  <path d="M45 47.5 L48.4 54.2 M42 48.5 L44.4 53.2" stroke="#6E4525" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M26.6 52.4 L25 57 M30 52.6 L30 57 M33.4 52.4 L35.2 57" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M33 12 C43 12 49.5 22 49.5 35 C49.5 46 43.5 53.5 34 53.5 C25 53.5 19 46 19 35 C19 23 25.5 12 33 12 Z" fill="#B07A47"/>
+  <path d="M25 24.5 C31 21.5 37.5 25 39.6 34 C41.6 42.5 38.6 50.5 33.4 52.6 C26.4 52.4 21 46.2 20.2 37 C20.2 31.2 22.2 27 25 24.5 Z" fill="#F3D9A7"/>
+  <path d="M37 27.5 C44 29.5 48 37.5 46.2 46.5 C44.2 51.2 40 52 37 48 C34 43 33 34.5 37 27.5 Z" fill="#8A5A32"/>
+  <path d="M39 33.5 C41 37.5 41.2 42.5 40.2 46.5 M42.2 35.5 C43.4 39.5 43.4 43.5 42.4 46.5" stroke="#6E4525" stroke-width=".9" fill="none" stroke-linecap="round"/>
+  <path d="M24.2 16.5 L20.2 7.5 L29 12.6 Z" fill="#B07A47"/>
+  <path d="M38.6 12 L45.4 6.6 L44.8 17.6 Z" fill="#8A5A32"/>
+  <ellipse cx="25.8" cy="28" rx="9" ry="8.6" fill="#F8E6C2"/>
+  <circle cx="23.8" cy="27.2" r="4.7" fill="#FFF8E1"/>
+  <circle cx="23.2" cy="27.2" r="2.6" fill="#FDE68A"/>
+  <circle cx="22.6" cy="27.2" r="1.5" fill="#1F1B16"/>
+  <circle cx="23.4" cy="26.4" r=".6" fill="#fff"/>
+  <path d="M18.2 22.2 C21.6 20.4 26.8 20.8 30 23.8" stroke="#8A5A32" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+  <path d="M20.2 29.4 L12.4 33.6 L20.6 36.2 Z" fill="#F59E0B"/>
+  <path d="M12.6 33.6 C15 34.2 17.2 34.8 19.6 35.4" stroke="#D97706" stroke-width=".7" fill="none" stroke-linecap="round"/>
   </g>
   <g transform="rotate(7 211 48)">
     <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>

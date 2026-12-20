@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Лягушка — самка: самка лягушки">
   <title>Лягушка — самка: самка лягушки</title>
-  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=frog -->
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=custom:frog -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFECF5"/>
@@ -14,8 +14,24 @@
   <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
   <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
   <circle cx="128" cy="136" r="90" fill="none" stroke="#F29BC6" stroke-opacity=".55" stroke-width="3"/>
-  <g transform="translate(128 136) scale(4.1006 4.1006) translate(-16 -16)">
-    <g fill="none"><path fill="#00d26a" d="M28 8.441c.01.86-.18 1.67-.52 2.4c-.15.33-.1.71.13.99c1.49 1.82 2.39 4.14 2.39 6.67q-.002 1.055-.2 2.05c.01-.053-.416.055-.406 0l-1.824 1.256l-11.748 3.992L4.4 21.807l-1.982-1.233c.007.04-.233-.102-.226-.062A10.6 10.6 0 0 1 2 18.502c0-2.53.9-4.85 2.39-6.67c.23-.28.28-.67.13-1c-.34-.72-.53-1.54-.52-2.4c.04-2.95 2.43-5.36 5.38-5.43a5.49 5.49 0 0 1 5.56 4.73c.02.15.15.27.31.27h1.49c.16 0 .29-.12.31-.27a5.5 5.5 0 0 1 5.57-4.73c2.95.07 5.34 2.48 5.38 5.44"/><path fill="#fff478" d="M13 8.5a3.5 3.5 0 1 1-7 0a3.5 3.5 0 0 1 7 0m13 0a3.5 3.5 0 1 1-7 0a3.5 3.5 0 0 1 7 0"/><path fill="#1c1c1c" d="M12 8.5a2.5 2.5 0 1 1-5 0a2.5 2.5 0 0 1 5 0m13 .001a2.5 2.5 0 1 1-5 0a2.5 2.5 0 0 1 5 0m-7.5 5.5a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1m-2.5-.5a.5.5 0 1 1-1 0a.5.5 0 0 1 1 0"/><path fill="#fcd53f" d="M27.57 20.391c-1.18 0-2.27-.4-3.15-1.06a13.43 13.43 0 0 0-8.43-2.95c-3.22 0-6.17 1.12-8.49 3v-.01a5.2 5.2 0 0 1-3.1 1.02H2.17c.89 4.9 5.18 8.61 10.33 8.61h7c5.15 0 9.44-3.71 10.33-8.61z"/></g>
+  <g transform="translate(128 136) scale(2.0503 2.0503) translate(-32 -32)">
+    <ellipse cx="42.5" cy="43.4" rx="10.6" ry="8.2" fill="#4FAE38" transform="rotate(-18 42.5 43.4)"/>
+  <path d="M42 48 C48.5 47 55.5 50.2 57.6 54.2 C52.4 55.4 44 54.6 38 53.6 L29.5 52.6 C27.5 52 28.4 49.4 31.6 49.2 Z" fill="#6FCB4F"/>
+  <path d="M50.5 51.8 C53 52.6 55.2 53.8 56.6 55 M45.5 51.6 C47.2 52.8 48.4 54 49 55" stroke="#4FAE38" stroke-width=".8" fill="none" stroke-linecap="round"/>
+  <path d="M12 36 C12 30 19 26 28 26 C38 26 47 31 51 40 C53 45 50 49 44 50 L26 50 C18 50 12 44 12 36 Z" fill="#6FCB4F"/>
+  <path d="M24 27 C34 26 44 30 49 38 C43 33 34 30 25 30 Z" fill="#A4E67A" opacity=".85"/>
+  <path d="M13 40 C19 46 30 47 42 46 C39 50 32 51 25 50 C18 49 14 45 13 40 Z" fill="#F4EE9C"/>
+  <circle cx="36" cy="34" r="1.3" fill="#4FAE38" opacity=".6"/><circle cx="42.5" cy="37.5" r="1.5" fill="#4FAE38" opacity=".6"/>
+  <path d="M10 34 C10 28 16 24 24 25 C30 26 32 30 31 35 C29 39 22 41 16 40 C12 39 10 37 10 34 Z" fill="#6FCB4F"/>
+  <path d="M12 37.5 C15 39 19 39 22 37.5" stroke="#4FAE38" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <circle cx="25.5" cy="27.6" r="4.4" fill="#6FCB4F"/>
+  <circle cx="19.2" cy="27" r="5.1" fill="#FFFFFF"/>
+  <circle cx="18.2" cy="27.2" r="2.7" fill="#1E2420"/>
+  <circle cx="19" cy="26.3" r=".85" fill="#fff"/>
+  <path d="M14 25.6 C16.4 23.4 19.8 23.3 22.2 24.8" stroke="#4FAE38" stroke-width=".9" fill="none" stroke-linecap="round"/>
+  <circle cx="12.4" cy="33.2" r=".65" fill="#4FAE38"/>
+  <path d="M22 42 C24 45 23 49 20 52.2 L14.8 53.2 C12.8 53.2 12.8 51.2 14.8 50.2 L18 49.2 C19 46 19 44 20 42 Z" fill="#6FCB4F"/>
+  <path d="M22.2 42.6 C23.6 45.2 23 48.6 20.4 51.6" stroke="#4FAE38" stroke-width=".8" fill="none" stroke-linecap="round" opacity=".6"/>
   </g>
   <g transform="rotate(7 211 48)">
     <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>

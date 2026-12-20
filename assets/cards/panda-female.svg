@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Панда — самка: самка панды">
   <title>Панда — самка: самка панды</title>
-  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=panda -->
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=custom:panda -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFECF5"/>
@@ -14,8 +14,28 @@
   <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
   <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
   <circle cx="128" cy="136" r="90" fill="none" stroke="#F29BC6" stroke-opacity=".55" stroke-width="3"/>
-  <g transform="translate(128 136) scale(4.5563 4.5563) translate(-16 -16)">
-    <g fill="none"><path fill="#433b6b" d="M3.463 12.795a4.5 4.5 0 1 1 6.64-6.027A14.4 14.4 0 0 1 16.029 5.5c2.11 0 4.116.453 5.925 1.267a4.5 4.5 0 1 1 6.642 6.027a14.56 14.56 0 0 1 1.933 7.276c0 4.049-1.65 6.7-4.345 8.308c-2.651 1.581-6.261 2.122-10.155 2.122s-7.504-.54-10.155-2.122c-2.695-1.608-4.345-4.26-4.345-8.308c0-2.649.704-5.134 1.935-7.275"/><path fill="#f4f4f4" d="M2.528 20.07c0-7.495 6.048-13.57 13.5-13.57s13.5 6.066 13.5 13.57c0 3.721-1.485 6.034-3.858 7.45c-2.416 1.44-5.806 1.98-9.642 1.98s-7.226-.54-9.643-1.98c-2.372-1.416-3.857-3.729-3.857-7.45"/><path fill="#635994" d="M7.825 18.937a3.64 3.64 0 0 0 5.14 0a3.64 3.64 0 0 0 0-5.14c-1.418-1.418-3.086-.781-4.504.636s-2.054 3.086-.636 4.504m16.405 0c1.418-1.418.782-3.086-.636-4.504c-1.417-1.417-3.085-2.054-4.503-.636a3.64 3.64 0 0 0 0 5.14a3.64 3.64 0 0 0 5.14 0"/><path fill="#1c1c1c" d="M11.028 16a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0zm8 0a1 1 0 1 1 2 0v1a1 1 0 1 1-2 0zm-3.475 4.82l-1.013-.834a.714.714 0 0 1 .453-1.264h2.074a.713.713 0 0 1 .453 1.264l-1.014.833a.75.75 0 0 1-.953 0M16.028 22a.5.5 0 0 1 .487.389c.085.337.196.745.427 1.073c.213.302.527.538 1.086.538c.654 0 1-.534 1-1a.5.5 0 1 1 1 0c0 .868-.655 2-2 2c-.925 0-1.528-.43-1.903-.962a3 3 0 0 1-.097-.148q-.045.076-.097.148c-.375.532-.978.962-1.903.962c-1.346 0-2-1.132-2-2a.5.5 0 1 1 1 0c0 .466.345 1 1 1c.559 0 .873-.236 1.085-.538c.231-.328.343-.736.427-1.073a.5.5 0 0 1 .312-.357a.5.5 0 0 1 .176-.032"/></g>
+  <g transform="translate(128 136) scale(2.2781 2.2781) translate(-32 -32)">
+    <rect x="42" y="39" width="7.4" height="15.5" rx="3.6" fill="#2E3238"/>
+  <rect x="40.8" y="50.2" width="10" height="5.4" rx="2.7" fill="#2E3238"/>
+  <rect x="22.5" y="40" width="7.2" height="14.5" rx="3.5" fill="#2E3238"/>
+  <rect x="21.3" y="50.2" width="9.6" height="5.4" rx="2.7" fill="#2E3238"/>
+  <path d="M19.5 36 C19.5 29 24 25.5 31 25.5 C36 23.8 44 24.8 49 29 C53 32.5 54 38.5 51.5 43.5 C49.5 47 45 48 38 48 L27 48 C21.5 47.5 19.5 42 19.5 36 Z" fill="#F7F7F2" stroke="#C4CAC2" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M23 43.5 C30 47.5 42 47.8 50.5 43 C48.8 47.2 43.5 48.8 35 48.8 L27.5 48.8 C25 48 23.6 46 23 43.5 Z" fill="#D9DDD6"/>
+  <path d="M25.5 29.5 C31 26.6 38 27.2 40.4 32.6 C42.4 38 39.4 45 33.4 46.8 C27 46.4 23.4 40.8 23.6 35 C23.7 32.4 24.2 30.6 25.5 29.5 Z" fill="#2E3238"/>
+  <rect x="26" y="42" width="8" height="14.5" rx="4" fill="#2E3238"/>
+  <rect x="24.6" y="51.8" width="10.6" height="5.2" rx="2.6" fill="#2E3238"/>
+  <rect x="43.2" y="41" width="8.2" height="15.2" rx="4.1" fill="#2E3238"/>
+  <rect x="41.8" y="51.2" width="10.8" height="5.4" rx="2.7" fill="#2E3238"/>
+  <circle cx="25.5" cy="19.5" r="4.6" fill="#2E3238"/>
+  <ellipse cx="18.5" cy="30" rx="11.2" ry="10.2" fill="#F7F7F2" stroke="#C4CAC2" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M10.5 27.5 C7 28.2 3.6 30.2 3 33 C2.6 35.2 4.6 37 8 37.4 L15 37.4 C17 34.5 15.5 29.8 10.5 27.5 Z" fill="#F7F7F2" stroke="#C4CAC2" stroke-width="1" stroke-linejoin="round"/>
+  <ellipse cx="4.8" cy="32.8" rx="2.5" ry="2" fill="#2E3238"/>
+  <path d="M4.7 34.9 C6 36.3 8 36.6 9.8 35.7" stroke="#2E3238" stroke-width=".95" fill="none" stroke-linecap="round"/>
+  <ellipse cx="14.6" cy="28.6" rx="3.5" ry="4.6" fill="#2E3238" transform="rotate(-18 14.6 28.6)"/>
+  <circle cx="14.2" cy="28.2" r="1.25" fill="#fff"/>
+  <circle cx="13.8" cy="28.4" r=".8" fill="#1E2226"/>
+  <circle cx="21.2" cy="17.5" r="4.9" fill="#F7F7F2" stroke="#C4CAC2" stroke-width="1" stroke-linejoin="round"/>
+  <circle cx="21.2" cy="17.5" r="4.7" fill="#2E3238"/>
   </g>
   <g transform="rotate(7 211 48)">
     <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>

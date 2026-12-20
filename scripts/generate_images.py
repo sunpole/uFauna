@@ -22,6 +22,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from custom_icons import CUSTOM_ICONS
+
 ROOT = Path(__file__).resolve().parent.parent
 LEXICON = ROOT / "data" / "lexicon.psv"
 OUT_DIR = ROOT / "assets" / "cards"
@@ -57,10 +59,10 @@ SPECIES_ICONS: dict[str, str] = {
     "yak": "ox",
     "koshka": "cat",
     "krysa": "rat",
-    "morskaya_svinka": "hamster",
+    "morskaya_svinka": "custom:guinea-pig",
     "mysh": "mouse",
     "sobaka": "dog",
-    "homyak": "hamster",
+    "homyak": "custom:hamster",
     "horyok": "otter",
     "shinshilla": "mouse",
     "pchela": "honeybee",
@@ -68,47 +70,47 @@ SPECIES_ICONS: dict[str, str] = {
     "yozh": "hedgehog",
     "barsuk": "badger",
     "belka": "chipmunk",
-    "belyy_medved": "polar-bear",
+    "belyy_medved": "custom:polar-bear",
     "bobr": "beaver",
     "burunduk": "chipmunk",
-    "volk": "wolf",
+    "volk": "custom:wolf",
     "vydra": "otter",
     "dikobraz": "hedgehog",
-    "enot": "raccoon",
+    "enot": "custom:raccoon",
     "zayats": "rabbit",
     "kaban": "boar",
     "kosulya": "deer",
     "krot": "mouse",
     "kunica": "otter",
     "letuchaya_mysh": "bat",
-    "lisa": "fox",
+    "lisa": "custom:fox",
     "los": "moose",
-    "medved": "bear",
+    "medved": "custom:bear",
     "olen": "deer",
-    "pesets": "fox",
+    "pesets": "custom:arctic-fox",
     "rys": "cat",
     "sobol": "otter",
     "surok": "chipmunk",
-    "suslik": "hamster",
+    "suslik": "chipmunk",
     "begemot": "hippopotamus",
     "bizon": "bison",
     "gepard": "leopard",
-    "giena": "wolf",
+    "giena": "custom:hyena",
     "zhiraf": "giraffe",
     "zebra": "zebra",
     "zubr": "bison",
     "kenguru": "kangaroo",
-    "koala": "koala",
-    "lev": "lion",
+    "koala": "custom:koala",
+    "lev": "custom:lion",
     "leopard": "leopard",
     "nosorog": "rhinoceros",
     "obizyana": "monkey",
-    "panda": "panda",
+    "panda": "custom:panda",
     "puma": "black-cat",
     "saygak": "deer",
     "slon": "elephant",
     "tigr": "tiger",
-    "shakal": "wolf",
+    "shakal": "custom:jackal",
     # --- Птицы (45) ---
     "volnistyy_popugay": "parrot",
     "golub": "dove",
@@ -139,16 +141,16 @@ SPECIES_ICONS: dict[str, str] = {
     "lebed": "swan",
     "oryol": "eagle",
     "pelikan": "goose",
-    "pingvin": "penguin",
+    "pingvin": "custom:penguin",
     "sinica": "bird",
     "skvorec": "blackbird",
     "snegir": "bird",
-    "sova": "owl",
+    "sova": "custom:owl",
     "sokol": "eagle",
     "solovey": "bird",
     "soroka": "blackbird",
     "teterev": "turkey",
-    "filin": "owl",
+    "filin": "custom:eagle-owl",
     "flamingo": "flamingo",
     "tsaplya": "flamingo",
     "chayka": "dove",
@@ -164,20 +166,20 @@ SPECIES_ICONS: dict[str, str] = {
     "morskoy_kotik": "seal",
     "tyulen": "seal",
     "akula": "shark",
-    "morskoy_konyok": "tropical-fish",
+    "morskoy_konyok": "custom:seahorse",
     "som": "fish",
     "schuka": "fish",
     "krab": "crab",
     "krevetka": "shrimp",
     "meduza": "jellyfish",
-    "morskaya_zvezda": "star",
+    "morskaya_zvezda": "custom:starfish",
     "omar": "lobster",
     "osmynog": "octopus",
     "rak": "lobster",
-    "zhaba": "frog",
+    "zhaba": "custom:toad",
     "zmeya": "snake",
     "krokodil": "crocodile",
-    "lyagushka": "frog",
+    "lyagushka": "custom:frog",
     "triton": "lizard",
     "uzh": "snake",
     "cherepaha": "turtle",
@@ -265,7 +267,7 @@ STYLES: dict[str, dict] = {
     "gluhar": {"filter": "saturate(0.35) brightness(0.58)", "flip": True},               # глухарь: тёмный
     "teterev": {"filter": "hue-rotate(190deg) saturate(0.5) brightness(0.82)"},          # тетерев: чёрно-сизый
     "sova": {},                                                                           # сова: бурая
-    "filin": {"filter": "hue-rotate(25deg) saturate(0.62) brightness(0.8)", "flip": True},     # филин: тёмно-рыжий
+    "filin": {"flip": True},                                                              # филин: авторская иконка, вид сбоку
     "oryol": {},                                                                          # орёл: бурый
     "sokol": {"filter": "saturate(0.2) brightness(0.82)", "flip": True},                 # сокол: серый
     "yastreb": {"filter": "hue-rotate(15deg) saturate(0.78) brightness(1.08)", "flip": True},  # ястреб: светло-бурый
@@ -276,10 +278,10 @@ STYLES: dict[str, dict] = {
     "kosulya": {"filter": "hue-rotate(25deg) saturate(1.12) brightness(1.05)", "flip": True},
     "saygak": {"filter": "hue-rotate(40deg) saturate(0.55) brightness(1.1)"},
     "lisa": {},
-    "pesets": {"filter": "saturate(0.12) brightness(1.32)"},
+    "pesets": {"flip": True},
     "volk": {},
-    "giena": {"filter": "hue-rotate(35deg) saturate(0.85) brightness(0.95)", "flip": True},
-    "shakal": {"filter": "hue-rotate(20deg) saturate(0.55) brightness(1.14)"},
+    "giena": {"flip": True},
+    "shakal": {"flip": True},
     "koshka": {},
     "rys": {"filter": "saturate(0.3) brightness(0.92)", "flip": True},
     "leopard": {},
@@ -294,8 +296,8 @@ STYLES: dict[str, dict] = {
     "burunduk": {},
     "surok": {"filter": "hue-rotate(15deg) saturate(0.52) brightness(0.86)", "flip": True},
     "homyak": {},
-    "morskaya_svinka": {"filter": "hue-rotate(25deg) saturate(0.72) brightness(1.06)", "flip": True},
-    "suslik": {"filter": "hue-rotate(35deg) saturate(0.62) brightness(1.05)", "flip": True},
+    "morskaya_svinka": {"flip": True},
+    "suslik": {"filter": "saturate(0.72) brightness(1.08)", "flip": True},
     "mysh": {},
     "shinshilla": {"filter": "saturate(0.1) brightness(1.22)"},
     "krot": {"filter": "saturate(0.3) brightness(0.55)", "flip": True},
@@ -310,7 +312,7 @@ STYLES: dict[str, dict] = {
     "som": {"filter": "saturate(0.35) brightness(0.85)"},
     "schuka": {"filter": "hue-rotate(75deg) saturate(0.9) brightness(0.95)", "sx": 1.28, "sy": 0.8},
     "lyagushka": {},
-    "zhaba": {"filter": "hue-rotate(35deg) saturate(0.5) brightness(0.82)", "flip": True},
+    "zhaba": {"flip": True},
     "zmeya": {},
     "uzh": {"filter": "hue-rotate(35deg) saturate(0.6) brightness(0.9)", "flip": True},
     "omar": {},
@@ -491,7 +493,10 @@ def main() -> int:
     if missing_map:
         raise SystemExit(f"Нет иконок в SPECIES_ICONS для: {missing_map}")
 
-    # Собираем все нужные slug'и и качаем их один раз.
+    # Собираем все нужные slug'и: обычные иконки качаем из Fluent Emoji Flat один раз,
+    # авторские (custom:*) берём из scripts/custom_icons.py.
+    custom_prefix = "custom:"
+    custom_source_url = "https://github.com/sunpole/uFauna/blob/main/scripts/custom_icons.py"
     needed: set[str] = set()
     for cid in ids:
         needed.add(SPECIES_ICONS[cid])
@@ -499,15 +504,25 @@ def main() -> int:
             needed.add(ROLE_ICONS.get(cid, {}).get(r, SPECIES_ICONS[cid]))
     needed.update({"male-sign", "female-sign", "baby-bottle"})
 
+    fluent_needed = sorted(s for s in needed if not s.startswith(custom_prefix))
+    custom_needed = sorted(s.split(":", 1)[1] for s in needed if s.startswith(custom_prefix))
+    unknown_custom = [n for n in custom_needed if n not in CUSTOM_ICONS]
+    if unknown_custom:
+        print(f"Нет авторских иконок в scripts/custom_icons.py: {unknown_custom}", file=sys.stderr)
+        return 1
+
     try:
-        ensure_icons(sorted(needed), refresh=args.refresh)
+        ensure_icons(fluent_needed, refresh=args.refresh)
     except Exception as exc:  # noqa: BLE001
         print(f"Не удалось скачать иконки: {exc}", file=sys.stderr)
         return 1
 
     inners: dict[str, tuple[str, float, float]] = {}
-    for slug in sorted(needed):
+    for slug in fluent_needed:
         inners[slug] = parse_icon((CACHE_DIR / f"{slug}.svg").read_text(encoding="utf-8"), slug)
+    for name in custom_needed:
+        cw, ch, cbody = CUSTOM_ICONS[name]
+        inners[custom_prefix + name] = (cbody, float(cw), float(ch))
 
     MALE_INNER = inners["male-sign"][0]
     FEMALE_INNER = inners["female-sign"][0]
@@ -522,10 +537,12 @@ def main() -> int:
             "iconSetTitle": ICON_SET_TITLE,
             "iconLicense": ICON_LICENSE,
             "iconSource": "https://icon-sets.iconify.design/fluent-emoji-flat/",
+            "customIconSet": "uFauna custom (scripts/custom_icons.py, MIT)",
+            "customIcons": custom_needed,
             "canvas": "256x256 SVG",
             "roles": list(ROLES),
             "counts": {"cards": len(cards), "roles": len(cards) * len(ROLES)},
-            "note": "Детские схематичные ролевые карточки: иконка вида в полный рост (вид сбоку) + отличия ролей у всех видов: самец — голубой фон, бейдж ♂ и 100 % размера; самка — розовый фон, бейдж ♀ и 90 %; детёныш — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы/звери больше, мелкие меньше). Не фотографии; для строгой биологической точности замените файлы в assets/cards/.",
+            "note": "Детские схематичные ролевые карточки: иконка вида в полный рост (вид сбоку) + отличия ролей у всех видов: самец — голубой фон, бейдж ♂ и 100 % размера; самка — розовый фон, бейдж ♀ и 90 %; детёныш — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы/звери больше, мелкие меньше). Для видов, где Fluent Emoji Flat даёт только «мордочку»/вид спереди (волк, лиса, медведь, лев, коала, панда, хомяк, лягушка, сова, пингвин и др.), используются авторские SVG-иконки uFauna в полный рост сбоку (scripts/custom_icons.py, MIT). Не фотографии; для строгой биологической точности замените файлы в assets/cards/.",
         },
         "cards": {},
     }
@@ -540,10 +557,16 @@ def main() -> int:
             (ROOT / rel).parent.mkdir(parents=True, exist_ok=True)
             (ROOT / rel).write_text(svg, encoding="utf-8", newline="\n")
             written += 1
+            if slug.startswith(custom_prefix):
+                icon_id = f"uFauna:custom-{slug.split(':', 1)[1]}"
+                icon_src = custom_source_url
+            else:
+                icon_id = f"{ICON_SET}:{slug}"
+                icon_src = ICON_PAGE.format(slug=slug)
             card_entry["roles"][role] = {
                 "file": rel,
-                "icon": f"{ICON_SET}:{slug}",
-                "iconSourceUrl": ICON_PAGE.format(slug=slug),
+                "icon": icon_id,
+                "iconSourceUrl": icon_src,
             }
         manifest["cards"][cid] = card_entry
 
@@ -587,7 +610,7 @@ def main() -> int:
 </style></head>
 <body>
 <h1>Животные: самец, самка, детёныш — 408 карточек</h1>
-<p class="sub">136 видов × 3 роли. Иконки: Microsoft Fluent Emoji Flat (MIT). Сгенерировано scripts/generate_images.py.</p>
+<p class="sub">136 видов × 3 роли. Иконки: Microsoft Fluent Emoji Flat (MIT) + авторские SVG uFauna для видов без подходящего эмодзи (scripts/custom_icons.py, MIT). Сгенерировано scripts/generate_images.py.</p>
 <div class="grid">
 {''.join(rows_html)}
 </div>
@@ -604,8 +627,10 @@ def main() -> int:
     if missing or extra or empty:
         print(f"Проверка не пройдена: missing={missing[:5]} extra={extra[:5]} empty={empty[:5]}", file=sys.stderr)
         return 1
+    used_all = {v for v in SPECIES_ICONS.values()} | {s for d in ROLE_ICONS.values() for s in d.values()}
+    used_fluent = {s for s in used_all if not s.startswith(custom_prefix)}
     print(f"OK: {written} SVG-карточек ({len(cards)} видов × 3 роли) -> {OUT_DIR.relative_to(ROOT)}")
-    print(f"Уникальных иконок Fluent Emoji Flat использовано: {len({v for v in SPECIES_ICONS.values()} | {s for d in ROLE_ICONS.values() for s in d.values()})}")
+    print(f"Иконок использовано: Fluent Emoji Flat {len(used_fluent)}, авторских uFauna {len(custom_needed)} ({', '.join(custom_needed)})")
     print(f"Манифест: {MANIFEST.relative_to(ROOT)}; превью: {PREVIEW.relative_to(ROOT)}")
     return 0
 
