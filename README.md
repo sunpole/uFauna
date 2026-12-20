@@ -7,11 +7,12 @@
 ## Быстрый запуск
 
 ```powershell
+git clone https://github.com/sunpole/uFauna.git
 cd uFauna
 node server.mjs
 ```
 
-или двойной клик по `start.cmd` — запустит сервер и откроет браузер. Адрес: **http://localhost:4173**.
+Если проект уже скачан — просто перейди в его папку и выполни `node server.mjs`. Или двойной клик по `start.cmd` — запустит сервер и откроет браузер. Адрес: **http://localhost:4173**. Если порт занят: `$env:PORT=4180; node server.mjs`.
 
 Требования: Node.js 22.5+ (используется встроенный `node:sqlite`), внешние npm-зависимости не нужны. Если `node:sqlite` недоступен, сервер автоматически читает `export/animals.json` и `export/questions.json`.
 
@@ -83,6 +84,12 @@ uFauna/
 ```
 
 ## Интеграция в другие проекты
+
+**Три способа передать базу в другой проект:**
+
+1. **Архив или `git clone`:** скачайте `dist/uFauna-v2.0.0.zip` (20,38 МБ; внутри `export/` + все 1367 MP3) или клонируйте репозиторий и возьмите папку `export/` вместе с `assets/audio/`.
+2. **Нужный формат вручную:** из `export/` взять JSON / CSV / SQLite, а аудио — из `assets/audio/` корня проекта (в `export/` аудио не дублируется; пути в базах относительные — `assets/audio/...`).
+3. **HTTP API запущенного uFauna:** `GET /api/cards`, `/api/quiz`, `/api/quiz/meta`, `/api/cards/:id`, `/api/health`; звук — `http://localhost:4173/assets/audio/...`; CORS `*`. Подходит для сторонних веб-приложений и телефонов в той же сети (LAN-адрес печатает сервер при запуске).
 
 Всё, что нужно для переноса в веб / Python / JS / TS / Java / C# / C++ / другой язык — в папке **`export/`** и архиве **`dist/uFauna-v2.0.0.zip`**:
 

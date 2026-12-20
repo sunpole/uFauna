@@ -2,6 +2,12 @@
 
 Готовый переносимый набор **без картинок**: карточки «самец — самка — детёныш», детский банк вопросов и заранее сгенерированный звук голосом **Kseniya** (Silero v5.6). Подходит для веба, Python, C++, Java, JavaScript, TypeScript, C#, Unity, Godot и любых других проектов.
 
+## Три способа передать базу в другой проект
+
+1. **Архив или `git clone` (проще всего).** Скачайте `dist/uFauna-v2.0.0.zip` из корня репозитория https://github.com/sunpole/uFauna (или `git clone https://github.com/sunpole/uFauna.git`) и распакуйте в проект. В архиве уже лежат `export/` и `assets/audio/` — все 1367 MP3 и все базы.
+2. **Нужный формат вручную.** Скопируйте из `export/` только JSON / CSV / SQLite (`animals.json`, `questions.json`, `animals.db` и т. п.) и **отдельно** папку `assets/audio` из корня проекта: в `export/` аудио не дублируется, пути в базах относительные — `assets/audio/...`.
+3. **HTTP API запущенного uFauna.** Запустите `node server.mjs` в корне проекта (порт 4173) и забирайте данные по `/api/cards`, `/api/quiz`, `/api/quiz/meta`, `/api/cards/:id`, `/api/health`; звук — по `http://localhost:4173/assets/audio/...`. У `/api/*` CORS `*`, поэтому веб-приложение с другого адреса/порта сможет обращаться. Для телефона в той же Wi‑Fi сети используйте LAN-адрес, который сервер печатает при запуске.
+
 ## Состав комплекта
 
 ```
@@ -114,6 +120,34 @@ const wordAudio = new Audio(baseUrl + '/' + question.options[i].audio);
 ### Вариант 4. SQLite (Python, Node 22.5+, PHP, Go, Rust, Unity-плагины)
 
 Скопируй `animals.db`; схема — в `schema.sql`.
+
+### Вариант 5. HTTP API (если uFauna уже запущен)
+
+```text
+GET http://localhost:4173/api/cards          # все карточки
+GET http://localhost:4173/api/quiz           # все 816 вопросов
+GET http://localhost:4173/api/quiz/meta      # типы вопросов и возрастные режимы
+GET http://localhost:4173/api/cards/lev      # одна карточка по id
+GET http://localhost:4173/api/health         # проверка состояния и счётчики
+```
+
+Звук вопросов и слов:
+
+```text
+http://localhost:4173/assets/audio/quiz/mom_of_young--korova.mp3
+http://localhost:4173/assets/audio/lev-male.mp3
+```
+
+Пример для стороннего веб-приложения:
+
+```js
+const bank = await fetch('http://localhost:4173/api/quiz').then(r => r.json());
+const q = bank.questions.find(x => x.id === 'mom_of_young--korova');
+const audio = new Audio('http://localhost:4173/' + q.promptAudio);
+audio.play();
+```
+
+Сервер должен быть запущен на ПК (или в сети); для доступа с другого устройства замените `localhost` на IP компьютера из строки, которую печатает `node server.mjs`.
 
 ### Примеры в `examples/`
 
