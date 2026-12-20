@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Карточки и детская игра-квиз «Животные: самец, самка, детёныш» с озвучкой голосом Ксении. 136 животных, 6 групп вопросов, 816 вопросов для детей 4–10 лет.">
+  <meta name="theme-color" content="#FBF5EA">
+  <title>Животные: самец, самка, детёныш</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23F4B94F'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">🐾</div>
+        <div class="brand-text">
+          <h1>Животные: самец, самка, детёныш</h1>
+          <p class="subtitle" id="subtitle">Карточки и вопросы с озвучкой голосом Ксении</p>
+        </div>
+      </div>
+      <div class="header-stats" aria-hidden="true">
+        <div class="stat-chip"><strong id="statCards">—</strong><span>карточек</span></div>
+        <div class="stat-chip"><strong id="statRoles">—</strong><span>слов</span></div>
+        <div class="stat-chip"><strong id="statQuestions">—</strong><span>вопросов</span></div>
+      </div>
+    </div>
+    <div class="wrap mode-wrap">
+      <nav class="mode-switch" aria-label="Режим">
+        <button type="button" id="modeCards" class="mode-btn is-active" aria-pressed="true">
+          <span class="mode-icon" aria-hidden="true">📚</span><span>Карточки</span>
+        </button>
+        <button type="button" id="modeQuiz" class="mode-btn" aria-pressed="false">
+          <span class="mode-icon" aria-hidden="true">🎯</span><span>Играть</span><span class="mode-badge" id="quizModeBadge">816</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <!-- ===================== КАРТОЧКИ ===================== -->
+    <div id="cardsView">
+      <section class="controls" id="cardsControls" aria-label="Поиск и фильтры">
+        <div class="tabs" id="categoryTabs" role="tablist" aria-label="Категории"></div>
+        <div class="control-row">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+            <input id="searchInput" type="search" placeholder="Поиск: лев, львица, щенок…" autocomplete="off" spellcheck="false" aria-label="Поиск по животным и словам">
+            <button id="clearSearch" class="search-clear" type="button" aria-label="Очистить поиск" hidden>×</button>
+          </label>
+          <label class="group-select-wrap">
+            <span class="visually-hidden">Раздел</span>
+            <select id="groupSelect" class="group-select" aria-label="Раздел"></select>
+          </label>
+          <button id="shuffleBtn" class="btn btn-ghost" type="button" title="Перемешать карточки">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.5c4.5 0 4.5 10 9 10H20"></path><path d="M4 17h3.5c1.4 0 2.4-1 3.2-2.3"></path><path d="M14.3 8.8C15 7.7 15.8 7 17 7h3"></path><path d="m17 4 3 3-3 3"></path><path d="m17 14 3 3-3 3"></path></svg>
+            <span>Перемешать</span>
+          </button>
+        </div>
+        <div class="meta-line">
+          <span id="resultCount" aria-live="polite"></span>
+          <span id="nowPlaying" class="now-playing" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section id="cardsGrid" class="cards-grid" aria-label="Карточки животных"></section>
+      <p id="emptyState" class="empty" hidden>
+        <span class="empty-emoji" aria-hidden="true">🔎</span>
+        Ничего не нашлось. Попробуй другое слово или сбрось фильтры.
+      </p>
+      <div class="load-more-wrap">
+        <button id="loadMoreBtn" class="btn btn-primary" type="button" hidden>Показать ещё</button>
+      </div>
+    </div>
+
+    <!-- ===================== КВИЗ ===================== -->
+    <section id="quizView" class="quiz" hidden aria-label="Игра-квиз">
+      <!-- старт -->
+      <div id="quizStart" class="quiz-panel quiz-start">
+        <div class="quiz-hero">
+          <div class="quiz-hero-icon" aria-hidden="true">🦁</div>
+          <div>
+            <h2>Кто в семье кто?</h2>
+            <p>Выбери возраст и темы — Ксения прочитает вопрос, а ты выбери ответ. В игре 10 вопросов, без таймера и спешки. Можно слушать каждый вариант перед ответом.</p>
+          </div>
+        </div>
+
+        <h3 class="quiz-step-title">1. Возраст</h3>
+        <div id="ageModes" class="age-modes" role="group" aria-label="Возраст"></div>
+
+        <h3 class="quiz-step-title">2. Темы вопросов <span id="selectedTypesCount" class="quiz-muted"></span></h3>
+        <div id="quizTypes" class="quiz-types" role="group" aria-label="Группы вопросов"></div>
+        <div class="quiz-type-actions">
+          <button type="button" id="quizTypesAll" class="link-btn">Выбрать все темы</button>
+        </div>
+
+        <div class="quiz-actions">
+          <button id="quizStartBtn" class="btn btn-primary btn-big" type="button">Начать игру</button>
+          <p class="quiz-note" id="quizStartNote">Вопросы выбираются случайно, повторов в одной игре нет.</p>
+        </div>
+      </div>
+
+      <!-- игра -->
+      <div id="quizPlay" class="quiz-panel quiz-play" hidden>
+        <div class="quiz-topbar">
+          <button id="quizExitBtn" class="btn btn-ghost btn-small" type="button">← Выйти</button>
+          <div class="quiz-progress-info">
+            <span id="quizProgressText">Вопрос 1 из 10</span>
+            <div class="quiz-progress" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="quizProgress"><div id="quizProgressBar" class="quiz-progress-bar"></div></div>
+          </div>
+          <div class="quiz-score" aria-live="polite">⭐ <span id="quizScore">0</span></div>
+        </div>
+        <div class="quiz-card">
+          <div class="quiz-card-head">
+            <span id="quizTypeBadge" class="quiz-badge">Кто мама?</span>
+            <span id="quizCardHint" class="quiz-hint"></span>
+          </div>
+          <h2 id="quizPrompt" class="quiz-prompt"></h2>
+          <div class="quiz-prompt-actions">
+            <button id="quizRepeatBtn" class="btn btn-sound" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.2l4.3 3.6V5.9L7.2 9.5H4Z" fill="currentColor" stroke="none"></path><path d="M15 9a4.2 4.2 0 0 1 0 6"></path><path d="M17.8 6.5a7.8 7.8 0 0 1 0 11"></path></svg>
+              <span>Повторить вопрос</span>
+            </button>
+            <span id="quizAudioStatus" class="quiz-audio-status" aria-live="polite"></span>
+          </div>
+          <div id="quizOptions" class="quiz-options" role="group" aria-label="Варианты ответа"></div>
+          <div id="quizFeedback" class="quiz-feedback" hidden></div>
+        </div>
+      </div>
+
+      <!-- результат -->
+      <div id="quizResult" class="quiz-panel quiz-result" hidden>
+        <div class="result-emoji" id="resultEmoji" aria-hidden="true">🎉</div>
+        <h2 id="resultTitle">Отлично!</h2>
+        <p id="resultText" class="result-text"></p>
+        <div id="resultStars" class="result-stars" aria-hidden="true"></div>
+        <div class="quiz-actions quiz-actions--row">
+          <button id="quizAgainBtn" class="btn btn-primary" type="button">Ещё раз</button>
+          <button id="quizSettingsBtn" class="btn btn-ghost" type="button">Изменить настройки</button>
+          <button id="quizToCardsBtn" class="btn btn-ghost" type="button">К карточкам</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      Текстовая база без картинок · SQLite + JSON + CSV · 544 слова + 816 вопросов озвучены голосом Kseniya (Silero v5.6) · ручные ударения в словах
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="noscript">Для карточек, озвучки и игры включи JavaScript.</div>
+  </noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>

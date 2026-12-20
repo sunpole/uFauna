@@ -1,0 +1,51 @@
+# Лицензии uFauna
+
+Copyright © 2026 Anton Mahomedov (GitHub: sunpole)
+
+Проект состоит из кода и материалов двух типов — условия у них разные.
+
+## 1. Код — MIT License
+
+Распространяется на программный код: `server.mjs`, `public/app.js`, `public/styles.css`, `public/index.html` (разметка и стили), `scripts/*.py` (сгенерированные и вспомогательные скрипты), `package.json`, `start.cmd`, `export/examples/**` (примеры кода), `export/schema.sql`.
+
+```text
+MIT License
+
+Copyright (c) 2026 Anton Mahomedov (sunpole)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## 2. Тексты, база данных и аудио — CC BY-NC-SA 4.0
+
+Распространяется на:
+- аудио: `assets/audio/**` (озвучка карточек, вопросов и откликов; сгенерирована Silero v5.6, голос `kseniya`);
+- тексты и данные: `data/lexicon.psv`, `data/lexicon.json`, `data/audio_manifest.json`, `data/quiz_manifest.json`, `data/quiz_audio_manifest.json`, `data/feedback_audio_manifest.json`, `data/validation_report.json`, `data/animals.db`, `export/animals.db`, `export/animals.json`, `export/animals.csv`, `export/questions.json`, `export/questions.csv`, `export/quiz_templates.json`, `export/README_IMPORT.md`, `README.md`, `THIRD_PARTY_NOTICES.md`, `AGENTS.md`, `CONTINUE_HERE.md`, `LICENSE`.
+
+Условия: **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+- **Атрибуция:** «uFauna (animal-cards), автор Anton Mahomedov (sunpole); озвучка — Silero Models (snakers4/silero-models), голос kseniya, CC BY-NC-SA 4.0».
+- **Некоммерческое использование:** можно свободно использовать, копировать, изменять и распространять в некоммерческих целях (личные проекты, обучение, некоммерческие игры и занятия с детьми) с указанием авторства и лицензии.
+- **ShareAlike:** производные материалы на основе этих текстов/аудио/данных распространяются на тех же условиях CC BY-NC-SA 4.0.
+- **Коммерческое использование** аудио и производных от него материалов требует отдельного разрешения правообладателя Silero Models (см. `THIRD_PARTY_NOTICES.md`) либо замены озвучки на движок с подходящей лицензией (скрипты `scripts/generate_audio.py`, `scripts/generate_quiz_audio.py`).
+- **Картинок в комплекте нет.** При добавлении изображений фиксируйте источник и лицензию каждого файла.
+
+## 3. Сторонние компоненты
+
+См. `THIRD_PARTY_NOTICES.md`. Кратко: Silero Models v5.6 (`v5_6_ru`, голос `kseniya`) — CC BY-NC-SA 4.0, © Silero Team, https://github.com/snakers4/silero-models. Веса моделей в репозиторий не входят.

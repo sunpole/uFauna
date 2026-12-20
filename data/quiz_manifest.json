@@ -1,0 +1,5883 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "name": "Животные: вопросы для детей 4–10 лет",
+    "questionCount": 816,
+    "typeCount": 6,
+    "types": [
+      {
+        "id": "mom_of_young",
+        "shortTitle": "Кто мама?",
+        "title": "Кто мама у детёныша?",
+        "description": "Дан детёныш — нужно выбрать его маму (самку).",
+        "answerRole": "female",
+        "ageHint": "4–10 лет",
+        "template": "Кто мама у {youngGen}?",
+        "variants": [
+          "Кто мама у {youngGen}?",
+          "Как зовут маму {youngGen}?"
+        ],
+        "example": {
+          "prompt": "Кто мама у телёнка?",
+          "answer": "корова"
+        },
+        "count": 136
+      },
+      {
+        "id": "dad_of_young",
+        "shortTitle": "Кто папа?",
+        "title": "Кто папа у детёныша?",
+        "description": "Дан детёныш — нужно выбрать его папу (самца).",
+        "answerRole": "male",
+        "ageHint": "4–10 лет",
+        "template": "Кто папа у {youngGen}?",
+        "variants": [
+          "Кто папа у {youngGen}?",
+          "Как зовут папу {youngGen}?"
+        ],
+        "example": {
+          "prompt": "Кто папа у телёнка?",
+          "answer": "бык"
+        },
+        "count": 136
+      },
+      {
+        "id": "young_of_female",
+        "shortTitle": "Малыш у мамы",
+        "title": "Как зовут детёныша самки?",
+        "description": "Дана самка — нужно выбрать её детёныша.",
+        "answerRole": "young",
+        "ageHint": "4–10 лет",
+        "template": "Как зовут детёныша {femaleAnchorGen}?",
+        "variants": [
+          "Как зовут детёныша {femaleAnchorGen}?",
+          "Кто малыш у {femaleAnchorGen}?"
+        ],
+        "example": {
+          "prompt": "Как зовут детёныша коровы?",
+          "answer": "телёнок"
+        },
+        "count": 136
+      },
+      {
+        "id": "young_of_male",
+        "shortTitle": "Малыш у папы",
+        "title": "Как зовут детёныша самца?",
+        "description": "Дан самец — нужно выбрать его детёныша.",
+        "answerRole": "young",
+        "ageHint": "4–10 лет",
+        "template": "Как зовут детёныша {maleAnchorGen}?",
+        "variants": [
+          "Как зовут детёныша {maleAnchorGen}?",
+          "Кто малыш у {maleAnchorGen}?"
+        ],
+        "example": {
+          "prompt": "Как зовут детёныша быка?",
+          "answer": "телёнок"
+        },
+        "count": 136
+      },
+      {
+        "id": "male_of_female",
+        "shortTitle": "Самец для самки",
+        "title": "Кто самец у самки?",
+        "description": "Дана самка — нужно выбрать самца (папу).",
+        "answerRole": "male",
+        "ageHint": "5–10 лет",
+        "template": "Кто самец у {femaleAnchorGen}?",
+        "variants": [
+          "Кто самец у {femaleAnchorGen}?",
+          "Как называют самца {femaleAnchorGen}?"
+        ],
+        "example": {
+          "prompt": "Кто самец у коровы?",
+          "answer": "бык"
+        },
+        "count": 136
+      },
+      {
+        "id": "female_of_male",
+        "shortTitle": "Самка для самца",
+        "title": "Кто самка у самца?",
+        "description": "Дан самец — нужно выбрать самку (маму).",
+        "answerRole": "female",
+        "ageHint": "5–10 лет",
+        "template": "Кто самка у {maleAnchorGen}?",
+        "variants": [
+          "Кто самка у {maleAnchorGen}?",
+          "Как называют самку {maleAnchorGen}?"
+        ],
+        "example": {
+          "prompt": "Кто самка у быка?",
+          "answer": "корова"
+        },
+        "count": 136
+      }
+    ],
+    "counts": {
+      "byType": {
+        "mom_of_young": 136,
+        "dad_of_young": 136,
+        "young_of_female": 136,
+        "young_of_male": 136,
+        "male_of_female": 136,
+        "female_of_male": 136
+      },
+      "byDifficulty": {
+        "1": 174,
+        "2": 180,
+        "3": 462
+      },
+      "byAgeMode": {
+        "malysh_4_5": 174,
+        "znayka_6_7": 354,
+        "expert_8_10": 816
+      }
+    },
+    "ageModes": [
+      {
+        "id": "malysh",
+        "title": "Малыш",
+        "age": "4–5 лет",
+        "maxDifficulty": 1,
+        "optionCount": 3,
+        "hint": "3 варианта ответа, простые вопросы, звук обязателен"
+      },
+      {
+        "id": "znayka",
+        "title": "Знайка",
+        "age": "6–7 лет",
+        "maxDifficulty": 2,
+        "optionCount": 4,
+        "hint": "4 варианта ответа, вопросы посложнее"
+      },
+      {
+        "id": "expert",
+        "title": "Эксперт",
+        "age": "8–10 лет",
+        "maxDifficulty": 3,
+        "optionCount": 4,
+        "hint": "Все вопросы, включая редких животных и длинные названия"
+      }
+    ],
+    "contract": "6 групп вопросов × 136 карточек = 816 вопросов; в каждом 4 варианта и ровно один правильный ответ.",
+    "defaultOptionCount": 4,
+    "easyOptionCount": 3,
+    "note": "Для режима «Малыш» UI берёт правильный ответ и 2 любых неправильных варианта из options; для остальных режимов — все 4 варианта.",
+    "generatedAt": "2026-12-20"
+  },
+  "questions": {
+    "mom_of_young--korova": {
+      "prompt": "Кто мама у телёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--korova.mp3",
+      "type": "mom_of_young",
+      "cardId": "korova",
+      "difficulty": 1
+    },
+    "mom_of_young--loshad": {
+      "prompt": "Кто мама у жеребёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--loshad.mp3",
+      "type": "mom_of_young",
+      "cardId": "loshad",
+      "difficulty": 1
+    },
+    "mom_of_young--svinya": {
+      "prompt": "Кто мама у поросёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--svinya.mp3",
+      "type": "mom_of_young",
+      "cardId": "svinya",
+      "difficulty": 1
+    },
+    "mom_of_young--ovtsa": {
+      "prompt": "Кто мама у ягнёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--ovtsa.mp3",
+      "type": "mom_of_young",
+      "cardId": "ovtsa",
+      "difficulty": 1
+    },
+    "mom_of_young--koza": {
+      "prompt": "Кто мама у козлёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--koza.mp3",
+      "type": "mom_of_young",
+      "cardId": "koza",
+      "difficulty": 1
+    },
+    "mom_of_young--krolik": {
+      "prompt": "Кто мама у крольчонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--krolik.mp3",
+      "type": "mom_of_young",
+      "cardId": "krolik",
+      "difficulty": 1
+    },
+    "mom_of_young--osyol": {
+      "prompt": "Кто мама у ослёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--osyol.mp3",
+      "type": "mom_of_young",
+      "cardId": "osyol",
+      "difficulty": 1
+    },
+    "mom_of_young--verblyud": {
+      "prompt": "Кто мама у верблюжонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--verblyud.mp3",
+      "type": "mom_of_young",
+      "cardId": "verblyud",
+      "difficulty": 1
+    },
+    "mom_of_young--severnyy_olen": {
+      "prompt": "Кто мама у пыжика?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--severnyy_olen.mp3",
+      "type": "mom_of_young",
+      "cardId": "severnyy_olen",
+      "difficulty": 3
+    },
+    "mom_of_young--buyvol": {
+      "prompt": "Кто мама у буйволёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--buyvol.mp3",
+      "type": "mom_of_young",
+      "cardId": "buyvol",
+      "difficulty": 2
+    },
+    "mom_of_young--yak": {
+      "prompt": "Кто мама у ячонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--yak.mp3",
+      "type": "mom_of_young",
+      "cardId": "yak",
+      "difficulty": 2
+    },
+    "mom_of_young--lama": {
+      "prompt": "Кто мама у детёныша ламы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--lama.mp3",
+      "type": "mom_of_young",
+      "cardId": "lama",
+      "difficulty": 3
+    },
+    "mom_of_young--alpaka": {
+      "prompt": "Кто мама у детёныша альпака?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--alpaka.mp3",
+      "type": "mom_of_young",
+      "cardId": "alpaka",
+      "difficulty": 3
+    },
+    "mom_of_young--sobaka": {
+      "prompt": "Кто мама у щенка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--sobaka.mp3",
+      "type": "mom_of_young",
+      "cardId": "sobaka",
+      "difficulty": 1
+    },
+    "mom_of_young--koshka": {
+      "prompt": "Кто мама у котёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--koshka.mp3",
+      "type": "mom_of_young",
+      "cardId": "koshka",
+      "difficulty": 1
+    },
+    "mom_of_young--horyok": {
+      "prompt": "Кто мама у хорьчонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--horyok.mp3",
+      "type": "mom_of_young",
+      "cardId": "horyok",
+      "difficulty": 3
+    },
+    "mom_of_young--krysa": {
+      "prompt": "Кто мама у крысёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--krysa.mp3",
+      "type": "mom_of_young",
+      "cardId": "krysa",
+      "difficulty": 3
+    },
+    "mom_of_young--mysh": {
+      "prompt": "Кто мама у мышонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--mysh.mp3",
+      "type": "mom_of_young",
+      "cardId": "mysh",
+      "difficulty": 3
+    },
+    "mom_of_young--homyak": {
+      "prompt": "Кто мама у детёныша хомяка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--homyak.mp3",
+      "type": "mom_of_young",
+      "cardId": "homyak",
+      "difficulty": 3
+    },
+    "mom_of_young--morskaya_svinka": {
+      "prompt": "Кто мама у детёныша морской свинки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--morskaya_svinka.mp3",
+      "type": "mom_of_young",
+      "cardId": "morskaya_svinka",
+      "difficulty": 3
+    },
+    "mom_of_young--shinshilla": {
+      "prompt": "Кто мама у детёныша шиншиллы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--shinshilla.mp3",
+      "type": "mom_of_young",
+      "cardId": "shinshilla",
+      "difficulty": 3
+    },
+    "mom_of_young--pchela": {
+      "prompt": "Кто мама у личинки пчелы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--pchela.mp3",
+      "type": "mom_of_young",
+      "cardId": "pchela",
+      "difficulty": 3
+    },
+    "mom_of_young--volk": {
+      "prompt": "Кто мама у волчонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--volk.mp3",
+      "type": "mom_of_young",
+      "cardId": "volk",
+      "difficulty": 1
+    },
+    "mom_of_young--lisa": {
+      "prompt": "Кто мама у лисёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--lisa.mp3",
+      "type": "mom_of_young",
+      "cardId": "lisa",
+      "difficulty": 1
+    },
+    "mom_of_young--medved": {
+      "prompt": "Кто мама у медвежонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--medved.mp3",
+      "type": "mom_of_young",
+      "cardId": "medved",
+      "difficulty": 1
+    },
+    "mom_of_young--belyy_medved": {
+      "prompt": "Кто мама у белого медвежонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--belyy_medved.mp3",
+      "type": "mom_of_young",
+      "cardId": "belyy_medved",
+      "difficulty": 2
+    },
+    "mom_of_young--rys": {
+      "prompt": "Кто мама у рысёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--rys.mp3",
+      "type": "mom_of_young",
+      "cardId": "rys",
+      "difficulty": 3
+    },
+    "mom_of_young--zayats": {
+      "prompt": "Кто мама у зайчонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zayats.mp3",
+      "type": "mom_of_young",
+      "cardId": "zayats",
+      "difficulty": 1
+    },
+    "mom_of_young--yozh": {
+      "prompt": "Кто мама у ежонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--yozh.mp3",
+      "type": "mom_of_young",
+      "cardId": "yozh",
+      "difficulty": 1
+    },
+    "mom_of_young--belka": {
+      "prompt": "Кто мама у бельчонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--belka.mp3",
+      "type": "mom_of_young",
+      "cardId": "belka",
+      "difficulty": 1
+    },
+    "mom_of_young--los": {
+      "prompt": "Кто мама у лосёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--los.mp3",
+      "type": "mom_of_young",
+      "cardId": "los",
+      "difficulty": 1
+    },
+    "mom_of_young--olen": {
+      "prompt": "Кто мама у оленёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--olen.mp3",
+      "type": "mom_of_young",
+      "cardId": "olen",
+      "difficulty": 1
+    },
+    "mom_of_young--kosulya": {
+      "prompt": "Кто мама у козлёнка косули?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kosulya.mp3",
+      "type": "mom_of_young",
+      "cardId": "kosulya",
+      "difficulty": 3
+    },
+    "mom_of_young--kaban": {
+      "prompt": "Кто мама у поросёнка кабана?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kaban.mp3",
+      "type": "mom_of_young",
+      "cardId": "kaban",
+      "difficulty": 2
+    },
+    "mom_of_young--bobr": {
+      "prompt": "Кто мама у бобрёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--bobr.mp3",
+      "type": "mom_of_young",
+      "cardId": "bobr",
+      "difficulty": 2
+    },
+    "mom_of_young--barsuk": {
+      "prompt": "Кто мама у барсучонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--barsuk.mp3",
+      "type": "mom_of_young",
+      "cardId": "barsuk",
+      "difficulty": 2
+    },
+    "mom_of_young--sobol": {
+      "prompt": "Кто мама у соболёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--sobol.mp3",
+      "type": "mom_of_young",
+      "cardId": "sobol",
+      "difficulty": 3
+    },
+    "mom_of_young--kunica": {
+      "prompt": "Кто мама у детёныша куницы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kunica.mp3",
+      "type": "mom_of_young",
+      "cardId": "kunica",
+      "difficulty": 3
+    },
+    "mom_of_young--vydra": {
+      "prompt": "Кто мама у выдрёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--vydra.mp3",
+      "type": "mom_of_young",
+      "cardId": "vydra",
+      "difficulty": 3
+    },
+    "mom_of_young--pesets": {
+      "prompt": "Кто мама у детёныша песца?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--pesets.mp3",
+      "type": "mom_of_young",
+      "cardId": "pesets",
+      "difficulty": 3
+    },
+    "mom_of_young--enot": {
+      "prompt": "Кто мама у детёныша енота?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--enot.mp3",
+      "type": "mom_of_young",
+      "cardId": "enot",
+      "difficulty": 3
+    },
+    "mom_of_young--krot": {
+      "prompt": "Кто мама у детёныша крота?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--krot.mp3",
+      "type": "mom_of_young",
+      "cardId": "krot",
+      "difficulty": 3
+    },
+    "mom_of_young--surok": {
+      "prompt": "Кто мама у детёныша сурка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--surok.mp3",
+      "type": "mom_of_young",
+      "cardId": "surok",
+      "difficulty": 3
+    },
+    "mom_of_young--suslik": {
+      "prompt": "Кто мама у детёныша суслика?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--suslik.mp3",
+      "type": "mom_of_young",
+      "cardId": "suslik",
+      "difficulty": 3
+    },
+    "mom_of_young--burunduk": {
+      "prompt": "Кто мама у бурундучонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--burunduk.mp3",
+      "type": "mom_of_young",
+      "cardId": "burunduk",
+      "difficulty": 3
+    },
+    "mom_of_young--dikobraz": {
+      "prompt": "Кто мама у детёныша дикобраза?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--dikobraz.mp3",
+      "type": "mom_of_young",
+      "cardId": "dikobraz",
+      "difficulty": 3
+    },
+    "mom_of_young--letuchaya_mysh": {
+      "prompt": "Кто мама у детёныша летучей мыши?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--letuchaya_mysh.mp3",
+      "type": "mom_of_young",
+      "cardId": "letuchaya_mysh",
+      "difficulty": 3
+    },
+    "mom_of_young--lev": {
+      "prompt": "Кто мама у львёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--lev.mp3",
+      "type": "mom_of_young",
+      "cardId": "lev",
+      "difficulty": 1
+    },
+    "mom_of_young--tigr": {
+      "prompt": "Кто мама у тигрёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--tigr.mp3",
+      "type": "mom_of_young",
+      "cardId": "tigr",
+      "difficulty": 1
+    },
+    "mom_of_young--leopard": {
+      "prompt": "Кто мама у детёныша леопарда?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--leopard.mp3",
+      "type": "mom_of_young",
+      "cardId": "leopard",
+      "difficulty": 3
+    },
+    "mom_of_young--gepard": {
+      "prompt": "Кто мама у детёныша гепарда?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--gepard.mp3",
+      "type": "mom_of_young",
+      "cardId": "gepard",
+      "difficulty": 3
+    },
+    "mom_of_young--puma": {
+      "prompt": "Кто мама у детёныша пумы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--puma.mp3",
+      "type": "mom_of_young",
+      "cardId": "puma",
+      "difficulty": 3
+    },
+    "mom_of_young--shakal": {
+      "prompt": "Кто мама у детёныша шакала?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--shakal.mp3",
+      "type": "mom_of_young",
+      "cardId": "shakal",
+      "difficulty": 3
+    },
+    "mom_of_young--giena": {
+      "prompt": "Кто мама у детёныша гиены?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--giena.mp3",
+      "type": "mom_of_young",
+      "cardId": "giena",
+      "difficulty": 3
+    },
+    "mom_of_young--slon": {
+      "prompt": "Кто мама у слонёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--slon.mp3",
+      "type": "mom_of_young",
+      "cardId": "slon",
+      "difficulty": 1
+    },
+    "mom_of_young--nosorog": {
+      "prompt": "Кто мама у детёныша носорога?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--nosorog.mp3",
+      "type": "mom_of_young",
+      "cardId": "nosorog",
+      "difficulty": 3
+    },
+    "mom_of_young--begemot": {
+      "prompt": "Кто мама у детёныша бегемота?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--begemot.mp3",
+      "type": "mom_of_young",
+      "cardId": "begemot",
+      "difficulty": 3
+    },
+    "mom_of_young--zhiraf": {
+      "prompt": "Кто мама у жирафёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zhiraf.mp3",
+      "type": "mom_of_young",
+      "cardId": "zhiraf",
+      "difficulty": 2
+    },
+    "mom_of_young--zebra": {
+      "prompt": "Кто мама у жеребёнка зебры?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zebra.mp3",
+      "type": "mom_of_young",
+      "cardId": "zebra",
+      "difficulty": 3
+    },
+    "mom_of_young--kenguru": {
+      "prompt": "Кто мама у кенгурёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kenguru.mp3",
+      "type": "mom_of_young",
+      "cardId": "kenguru",
+      "difficulty": 2
+    },
+    "mom_of_young--koala": {
+      "prompt": "Кто мама у детёныша коалы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--koala.mp3",
+      "type": "mom_of_young",
+      "cardId": "koala",
+      "difficulty": 3
+    },
+    "mom_of_young--obizyana": {
+      "prompt": "Кто мама у детёныша обезьяны?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--obizyana.mp3",
+      "type": "mom_of_young",
+      "cardId": "obizyana",
+      "difficulty": 3
+    },
+    "mom_of_young--panda": {
+      "prompt": "Кто мама у детёныша панды?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--panda.mp3",
+      "type": "mom_of_young",
+      "cardId": "panda",
+      "difficulty": 3
+    },
+    "mom_of_young--saygak": {
+      "prompt": "Кто мама у сайгачонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--saygak.mp3",
+      "type": "mom_of_young",
+      "cardId": "saygak",
+      "difficulty": 2
+    },
+    "mom_of_young--zubr": {
+      "prompt": "Кто мама у детёныша зубра?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zubr.mp3",
+      "type": "mom_of_young",
+      "cardId": "zubr",
+      "difficulty": 3
+    },
+    "mom_of_young--bizon": {
+      "prompt": "Кто мама у детёныша бизона?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--bizon.mp3",
+      "type": "mom_of_young",
+      "cardId": "bizon",
+      "difficulty": 3
+    },
+    "mom_of_young--kurica": {
+      "prompt": "Кто мама у цыплёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kurica.mp3",
+      "type": "mom_of_young",
+      "cardId": "kurica",
+      "difficulty": 1
+    },
+    "mom_of_young--utka": {
+      "prompt": "Кто мама у утёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--utka.mp3",
+      "type": "mom_of_young",
+      "cardId": "utka",
+      "difficulty": 1
+    },
+    "mom_of_young--gus": {
+      "prompt": "Кто мама у гусёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--gus.mp3",
+      "type": "mom_of_young",
+      "cardId": "gus",
+      "difficulty": 1
+    },
+    "mom_of_young--indeyka": {
+      "prompt": "Кто мама у индюшонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--indeyka.mp3",
+      "type": "mom_of_young",
+      "cardId": "indeyka",
+      "difficulty": 1
+    },
+    "mom_of_young--perepyolka": {
+      "prompt": "Кто мама у птенца перепёлки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--perepyolka.mp3",
+      "type": "mom_of_young",
+      "cardId": "perepyolka",
+      "difficulty": 2
+    },
+    "mom_of_young--fazan": {
+      "prompt": "Кто мама у птенца фазана?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--fazan.mp3",
+      "type": "mom_of_young",
+      "cardId": "fazan",
+      "difficulty": 2
+    },
+    "mom_of_young--pavlin": {
+      "prompt": "Кто мама у птенца павлина?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--pavlin.mp3",
+      "type": "mom_of_young",
+      "cardId": "pavlin",
+      "difficulty": 2
+    },
+    "mom_of_young--golub": {
+      "prompt": "Кто мама у голубёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--golub.mp3",
+      "type": "mom_of_young",
+      "cardId": "golub",
+      "difficulty": 1
+    },
+    "mom_of_young--cesarka": {
+      "prompt": "Кто мама у птенца цесарки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--cesarka.mp3",
+      "type": "mom_of_young",
+      "cardId": "cesarka",
+      "difficulty": 3
+    },
+    "mom_of_young--kanareyka": {
+      "prompt": "Кто мама у птенца канарейки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kanareyka.mp3",
+      "type": "mom_of_young",
+      "cardId": "kanareyka",
+      "difficulty": 3
+    },
+    "mom_of_young--volnistyy_popugay": {
+      "prompt": "Кто мама у птенца попугая?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--volnistyy_popugay.mp3",
+      "type": "mom_of_young",
+      "cardId": "volnistyy_popugay",
+      "difficulty": 3
+    },
+    "mom_of_young--straus": {
+      "prompt": "Кто мама у страусёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--straus.mp3",
+      "type": "mom_of_young",
+      "cardId": "straus",
+      "difficulty": 2
+    },
+    "mom_of_young--oryol": {
+      "prompt": "Кто мама у орлёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--oryol.mp3",
+      "type": "mom_of_young",
+      "cardId": "oryol",
+      "difficulty": 1
+    },
+    "mom_of_young--sokol": {
+      "prompt": "Кто мама у соколёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--sokol.mp3",
+      "type": "mom_of_young",
+      "cardId": "sokol",
+      "difficulty": 2
+    },
+    "mom_of_young--yastreb": {
+      "prompt": "Кто мама у ястребёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--yastreb.mp3",
+      "type": "mom_of_young",
+      "cardId": "yastreb",
+      "difficulty": 2
+    },
+    "mom_of_young--filin": {
+      "prompt": "Кто мама у филинёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--filin.mp3",
+      "type": "mom_of_young",
+      "cardId": "filin",
+      "difficulty": 2
+    },
+    "mom_of_young--sova": {
+      "prompt": "Кто мама у совёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--sova.mp3",
+      "type": "mom_of_young",
+      "cardId": "sova",
+      "difficulty": 3
+    },
+    "mom_of_young--voron": {
+      "prompt": "Кто мама у птенца ворона?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--voron.mp3",
+      "type": "mom_of_young",
+      "cardId": "voron",
+      "difficulty": 2
+    },
+    "mom_of_young--vorona": {
+      "prompt": "Кто мама у птенца вороны?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--vorona.mp3",
+      "type": "mom_of_young",
+      "cardId": "vorona",
+      "difficulty": 3
+    },
+    "mom_of_young--soroka": {
+      "prompt": "Кто мама у птенца сороки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--soroka.mp3",
+      "type": "mom_of_young",
+      "cardId": "soroka",
+      "difficulty": 3
+    },
+    "mom_of_young--galka": {
+      "prompt": "Кто мама у галчонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--galka.mp3",
+      "type": "mom_of_young",
+      "cardId": "galka",
+      "difficulty": 3
+    },
+    "mom_of_young--grach": {
+      "prompt": "Кто мама у грачонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--grach.mp3",
+      "type": "mom_of_young",
+      "cardId": "grach",
+      "difficulty": 2
+    },
+    "mom_of_young--skvorec": {
+      "prompt": "Кто мама у птенца скворца?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--skvorec.mp3",
+      "type": "mom_of_young",
+      "cardId": "skvorec",
+      "difficulty": 3
+    },
+    "mom_of_young--vorobey": {
+      "prompt": "Кто мама у воробьёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--vorobey.mp3",
+      "type": "mom_of_young",
+      "cardId": "vorobey",
+      "difficulty": 2
+    },
+    "mom_of_young--sinica": {
+      "prompt": "Кто мама у птенца синицы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--sinica.mp3",
+      "type": "mom_of_young",
+      "cardId": "sinica",
+      "difficulty": 3
+    },
+    "mom_of_young--snegir": {
+      "prompt": "Кто мама у птенца снегиря?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--snegir.mp3",
+      "type": "mom_of_young",
+      "cardId": "snegir",
+      "difficulty": 3
+    },
+    "mom_of_young--dyatel": {
+      "prompt": "Кто мама у птенца дятла?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--dyatel.mp3",
+      "type": "mom_of_young",
+      "cardId": "dyatel",
+      "difficulty": 3
+    },
+    "mom_of_young--kukushka": {
+      "prompt": "Кто мама у кукушонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kukushka.mp3",
+      "type": "mom_of_young",
+      "cardId": "kukushka",
+      "difficulty": 3
+    },
+    "mom_of_young--solovey": {
+      "prompt": "Кто мама у соловьёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--solovey.mp3",
+      "type": "mom_of_young",
+      "cardId": "solovey",
+      "difficulty": 2
+    },
+    "mom_of_young--drozd": {
+      "prompt": "Кто мама у птенца дрозда?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--drozd.mp3",
+      "type": "mom_of_young",
+      "cardId": "drozd",
+      "difficulty": 3
+    },
+    "mom_of_young--chizh": {
+      "prompt": "Кто мама у чижонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--chizh.mp3",
+      "type": "mom_of_young",
+      "cardId": "chizh",
+      "difficulty": 2
+    },
+    "mom_of_young--schegol": {
+      "prompt": "Кто мама у щеглёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--schegol.mp3",
+      "type": "mom_of_young",
+      "cardId": "schegol",
+      "difficulty": 2
+    },
+    "mom_of_young--aist": {
+      "prompt": "Кто мама у аистёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--aist.mp3",
+      "type": "mom_of_young",
+      "cardId": "aist",
+      "difficulty": 2
+    },
+    "mom_of_young--tsaplya": {
+      "prompt": "Кто мама у птенца цапли?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--tsaplya.mp3",
+      "type": "mom_of_young",
+      "cardId": "tsaplya",
+      "difficulty": 3
+    },
+    "mom_of_young--zhuravl": {
+      "prompt": "Кто мама у журавлёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zhuravl.mp3",
+      "type": "mom_of_young",
+      "cardId": "zhuravl",
+      "difficulty": 2
+    },
+    "mom_of_young--lebed": {
+      "prompt": "Кто мама у лебедёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--lebed.mp3",
+      "type": "mom_of_young",
+      "cardId": "lebed",
+      "difficulty": 1
+    },
+    "mom_of_young--teterev": {
+      "prompt": "Кто мама у птенца тетерева?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--teterev.mp3",
+      "type": "mom_of_young",
+      "cardId": "teterev",
+      "difficulty": 3
+    },
+    "mom_of_young--gluhar": {
+      "prompt": "Кто мама у птенца глухаря?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--gluhar.mp3",
+      "type": "mom_of_young",
+      "cardId": "gluhar",
+      "difficulty": 3
+    },
+    "mom_of_young--pingvin": {
+      "prompt": "Кто мама у пингвинёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--pingvin.mp3",
+      "type": "mom_of_young",
+      "cardId": "pingvin",
+      "difficulty": 2
+    },
+    "mom_of_young--flamingo": {
+      "prompt": "Кто мама у птенца фламинго?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--flamingo.mp3",
+      "type": "mom_of_young",
+      "cardId": "flamingo",
+      "difficulty": 3
+    },
+    "mom_of_young--pelikan": {
+      "prompt": "Кто мама у птенца пеликана?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--pelikan.mp3",
+      "type": "mom_of_young",
+      "cardId": "pelikan",
+      "difficulty": 3
+    },
+    "mom_of_young--lastochka": {
+      "prompt": "Кто мама у птенца ласточки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--lastochka.mp3",
+      "type": "mom_of_young",
+      "cardId": "lastochka",
+      "difficulty": 3
+    },
+    "mom_of_young--zyablik": {
+      "prompt": "Кто мама у птенца зяблика?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zyablik.mp3",
+      "type": "mom_of_young",
+      "cardId": "zyablik",
+      "difficulty": 3
+    },
+    "mom_of_young--zhavoronok": {
+      "prompt": "Кто мама у птенца жаворонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zhavoronok.mp3",
+      "type": "mom_of_young",
+      "cardId": "zhavoronok",
+      "difficulty": 3
+    },
+    "mom_of_young--chayka": {
+      "prompt": "Кто мама у птенца чайки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--chayka.mp3",
+      "type": "mom_of_young",
+      "cardId": "chayka",
+      "difficulty": 3
+    },
+    "mom_of_young--kit": {
+      "prompt": "Кто мама у китёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kit.mp3",
+      "type": "mom_of_young",
+      "cardId": "kit",
+      "difficulty": 2
+    },
+    "mom_of_young--delfin": {
+      "prompt": "Кто мама у дельфинёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--delfin.mp3",
+      "type": "mom_of_young",
+      "cardId": "delfin",
+      "difficulty": 2
+    },
+    "mom_of_young--kosatka": {
+      "prompt": "Кто мама у детёныша косатки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kosatka.mp3",
+      "type": "mom_of_young",
+      "cardId": "kosatka",
+      "difficulty": 3
+    },
+    "mom_of_young--morzh": {
+      "prompt": "Кто мама у моржонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--morzh.mp3",
+      "type": "mom_of_young",
+      "cardId": "morzh",
+      "difficulty": 1
+    },
+    "mom_of_young--tyulen": {
+      "prompt": "Кто мама у тюленёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--tyulen.mp3",
+      "type": "mom_of_young",
+      "cardId": "tyulen",
+      "difficulty": 2
+    },
+    "mom_of_young--morskoy_kotik": {
+      "prompt": "Кто мама у детёныша морского котика?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--morskoy_kotik.mp3",
+      "type": "mom_of_young",
+      "cardId": "morskoy_kotik",
+      "difficulty": 3
+    },
+    "mom_of_young--kalan": {
+      "prompt": "Кто мама у детёныша калана?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--kalan.mp3",
+      "type": "mom_of_young",
+      "cardId": "kalan",
+      "difficulty": 3
+    },
+    "mom_of_young--schuka": {
+      "prompt": "Кто мама у щурёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--schuka.mp3",
+      "type": "mom_of_young",
+      "cardId": "schuka",
+      "difficulty": 3
+    },
+    "mom_of_young--som": {
+      "prompt": "Кто мама у малька сома?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--som.mp3",
+      "type": "mom_of_young",
+      "cardId": "som",
+      "difficulty": 3
+    },
+    "mom_of_young--akula": {
+      "prompt": "Кто мама у акулёнка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--akula.mp3",
+      "type": "mom_of_young",
+      "cardId": "akula",
+      "difficulty": 3
+    },
+    "mom_of_young--morskoy_konyok": {
+      "prompt": "Кто мама у малька морского конька?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--morskoy_konyok.mp3",
+      "type": "mom_of_young",
+      "cardId": "morskoy_konyok",
+      "difficulty": 3
+    },
+    "mom_of_young--krab": {
+      "prompt": "Кто мама у личинки краба?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--krab.mp3",
+      "type": "mom_of_young",
+      "cardId": "krab",
+      "difficulty": 3
+    },
+    "mom_of_young--rak": {
+      "prompt": "Кто мама у личинки рака?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--rak.mp3",
+      "type": "mom_of_young",
+      "cardId": "rak",
+      "difficulty": 3
+    },
+    "mom_of_young--krevetka": {
+      "prompt": "Кто мама у личинки креветки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--krevetka.mp3",
+      "type": "mom_of_young",
+      "cardId": "krevetka",
+      "difficulty": 3
+    },
+    "mom_of_young--omar": {
+      "prompt": "Кто мама у личинки омара?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--omar.mp3",
+      "type": "mom_of_young",
+      "cardId": "omar",
+      "difficulty": 3
+    },
+    "mom_of_young--osmynog": {
+      "prompt": "Кто мама у детёныша осьминога?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--osmynog.mp3",
+      "type": "mom_of_young",
+      "cardId": "osmynog",
+      "difficulty": 3
+    },
+    "mom_of_young--meduza": {
+      "prompt": "Кто мама у личинки медузы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--meduza.mp3",
+      "type": "mom_of_young",
+      "cardId": "meduza",
+      "difficulty": 3
+    },
+    "mom_of_young--morskaya_zvezda": {
+      "prompt": "Кто мама у личинки морской звезды?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--morskaya_zvezda.mp3",
+      "type": "mom_of_young",
+      "cardId": "morskaya_zvezda",
+      "difficulty": 3
+    },
+    "mom_of_young--krokodil": {
+      "prompt": "Кто мама у крокодильчика?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--krokodil.mp3",
+      "type": "mom_of_young",
+      "cardId": "krokodil",
+      "difficulty": 2
+    },
+    "mom_of_young--cherepaha": {
+      "prompt": "Кто мама у черепашонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--cherepaha.mp3",
+      "type": "mom_of_young",
+      "cardId": "cherepaha",
+      "difficulty": 3
+    },
+    "mom_of_young--uzh": {
+      "prompt": "Кто мама у ужонка?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--uzh.mp3",
+      "type": "mom_of_young",
+      "cardId": "uzh",
+      "difficulty": 2
+    },
+    "mom_of_young--zmeya": {
+      "prompt": "Кто мама у змеёныша?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zmeya.mp3",
+      "type": "mom_of_young",
+      "cardId": "zmeya",
+      "difficulty": 3
+    },
+    "mom_of_young--lyagushka": {
+      "prompt": "Кто мама у головастика лягушки?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--lyagushka.mp3",
+      "type": "mom_of_young",
+      "cardId": "lyagushka",
+      "difficulty": 3
+    },
+    "mom_of_young--zhaba": {
+      "prompt": "Кто мама у головастика жабы?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--zhaba.mp3",
+      "type": "mom_of_young",
+      "cardId": "zhaba",
+      "difficulty": 3
+    },
+    "mom_of_young--triton": {
+      "prompt": "Кто мама у личинки тритона?",
+      "promptAudio": "assets/audio/quiz/mom_of_young--triton.mp3",
+      "type": "mom_of_young",
+      "cardId": "triton",
+      "difficulty": 3
+    },
+    "dad_of_young--korova": {
+      "prompt": "Кто папа у телёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--korova.mp3",
+      "type": "dad_of_young",
+      "cardId": "korova",
+      "difficulty": 1
+    },
+    "dad_of_young--loshad": {
+      "prompt": "Кто папа у жеребёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--loshad.mp3",
+      "type": "dad_of_young",
+      "cardId": "loshad",
+      "difficulty": 1
+    },
+    "dad_of_young--svinya": {
+      "prompt": "Кто папа у поросёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--svinya.mp3",
+      "type": "dad_of_young",
+      "cardId": "svinya",
+      "difficulty": 1
+    },
+    "dad_of_young--ovtsa": {
+      "prompt": "Кто папа у ягнёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--ovtsa.mp3",
+      "type": "dad_of_young",
+      "cardId": "ovtsa",
+      "difficulty": 1
+    },
+    "dad_of_young--koza": {
+      "prompt": "Кто папа у козлёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--koza.mp3",
+      "type": "dad_of_young",
+      "cardId": "koza",
+      "difficulty": 1
+    },
+    "dad_of_young--krolik": {
+      "prompt": "Кто папа у крольчонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--krolik.mp3",
+      "type": "dad_of_young",
+      "cardId": "krolik",
+      "difficulty": 1
+    },
+    "dad_of_young--osyol": {
+      "prompt": "Кто папа у ослёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--osyol.mp3",
+      "type": "dad_of_young",
+      "cardId": "osyol",
+      "difficulty": 1
+    },
+    "dad_of_young--verblyud": {
+      "prompt": "Кто папа у верблюжонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--verblyud.mp3",
+      "type": "dad_of_young",
+      "cardId": "verblyud",
+      "difficulty": 1
+    },
+    "dad_of_young--severnyy_olen": {
+      "prompt": "Кто папа у пыжика?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--severnyy_olen.mp3",
+      "type": "dad_of_young",
+      "cardId": "severnyy_olen",
+      "difficulty": 3
+    },
+    "dad_of_young--buyvol": {
+      "prompt": "Кто папа у буйволёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--buyvol.mp3",
+      "type": "dad_of_young",
+      "cardId": "buyvol",
+      "difficulty": 2
+    },
+    "dad_of_young--yak": {
+      "prompt": "Кто папа у ячонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--yak.mp3",
+      "type": "dad_of_young",
+      "cardId": "yak",
+      "difficulty": 2
+    },
+    "dad_of_young--lama": {
+      "prompt": "Кто папа у детёныша ламы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--lama.mp3",
+      "type": "dad_of_young",
+      "cardId": "lama",
+      "difficulty": 3
+    },
+    "dad_of_young--alpaka": {
+      "prompt": "Кто папа у детёныша альпака?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--alpaka.mp3",
+      "type": "dad_of_young",
+      "cardId": "alpaka",
+      "difficulty": 3
+    },
+    "dad_of_young--sobaka": {
+      "prompt": "Кто папа у щенка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--sobaka.mp3",
+      "type": "dad_of_young",
+      "cardId": "sobaka",
+      "difficulty": 1
+    },
+    "dad_of_young--koshka": {
+      "prompt": "Кто папа у котёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--koshka.mp3",
+      "type": "dad_of_young",
+      "cardId": "koshka",
+      "difficulty": 1
+    },
+    "dad_of_young--horyok": {
+      "prompt": "Кто папа у хорьчонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--horyok.mp3",
+      "type": "dad_of_young",
+      "cardId": "horyok",
+      "difficulty": 3
+    },
+    "dad_of_young--krysa": {
+      "prompt": "Кто папа у крысёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--krysa.mp3",
+      "type": "dad_of_young",
+      "cardId": "krysa",
+      "difficulty": 3
+    },
+    "dad_of_young--mysh": {
+      "prompt": "Кто папа у мышонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--mysh.mp3",
+      "type": "dad_of_young",
+      "cardId": "mysh",
+      "difficulty": 3
+    },
+    "dad_of_young--homyak": {
+      "prompt": "Кто папа у детёныша хомяка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--homyak.mp3",
+      "type": "dad_of_young",
+      "cardId": "homyak",
+      "difficulty": 3
+    },
+    "dad_of_young--morskaya_svinka": {
+      "prompt": "Кто папа у детёныша морской свинки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--morskaya_svinka.mp3",
+      "type": "dad_of_young",
+      "cardId": "morskaya_svinka",
+      "difficulty": 3
+    },
+    "dad_of_young--shinshilla": {
+      "prompt": "Кто папа у детёныша шиншиллы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--shinshilla.mp3",
+      "type": "dad_of_young",
+      "cardId": "shinshilla",
+      "difficulty": 3
+    },
+    "dad_of_young--pchela": {
+      "prompt": "Кто папа у личинки пчелы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--pchela.mp3",
+      "type": "dad_of_young",
+      "cardId": "pchela",
+      "difficulty": 3
+    },
+    "dad_of_young--volk": {
+      "prompt": "Кто папа у волчонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--volk.mp3",
+      "type": "dad_of_young",
+      "cardId": "volk",
+      "difficulty": 1
+    },
+    "dad_of_young--lisa": {
+      "prompt": "Кто папа у лисёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--lisa.mp3",
+      "type": "dad_of_young",
+      "cardId": "lisa",
+      "difficulty": 1
+    },
+    "dad_of_young--medved": {
+      "prompt": "Кто папа у медвежонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--medved.mp3",
+      "type": "dad_of_young",
+      "cardId": "medved",
+      "difficulty": 1
+    },
+    "dad_of_young--belyy_medved": {
+      "prompt": "Кто папа у белого медвежонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--belyy_medved.mp3",
+      "type": "dad_of_young",
+      "cardId": "belyy_medved",
+      "difficulty": 2
+    },
+    "dad_of_young--rys": {
+      "prompt": "Кто папа у рысёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--rys.mp3",
+      "type": "dad_of_young",
+      "cardId": "rys",
+      "difficulty": 3
+    },
+    "dad_of_young--zayats": {
+      "prompt": "Кто папа у зайчонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zayats.mp3",
+      "type": "dad_of_young",
+      "cardId": "zayats",
+      "difficulty": 1
+    },
+    "dad_of_young--yozh": {
+      "prompt": "Кто папа у ежонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--yozh.mp3",
+      "type": "dad_of_young",
+      "cardId": "yozh",
+      "difficulty": 1
+    },
+    "dad_of_young--belka": {
+      "prompt": "Кто папа у бельчонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--belka.mp3",
+      "type": "dad_of_young",
+      "cardId": "belka",
+      "difficulty": 1
+    },
+    "dad_of_young--los": {
+      "prompt": "Кто папа у лосёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--los.mp3",
+      "type": "dad_of_young",
+      "cardId": "los",
+      "difficulty": 1
+    },
+    "dad_of_young--olen": {
+      "prompt": "Кто папа у оленёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--olen.mp3",
+      "type": "dad_of_young",
+      "cardId": "olen",
+      "difficulty": 1
+    },
+    "dad_of_young--kosulya": {
+      "prompt": "Кто папа у козлёнка косули?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kosulya.mp3",
+      "type": "dad_of_young",
+      "cardId": "kosulya",
+      "difficulty": 3
+    },
+    "dad_of_young--kaban": {
+      "prompt": "Кто папа у поросёнка кабана?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kaban.mp3",
+      "type": "dad_of_young",
+      "cardId": "kaban",
+      "difficulty": 2
+    },
+    "dad_of_young--bobr": {
+      "prompt": "Кто папа у бобрёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--bobr.mp3",
+      "type": "dad_of_young",
+      "cardId": "bobr",
+      "difficulty": 2
+    },
+    "dad_of_young--barsuk": {
+      "prompt": "Кто папа у барсучонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--barsuk.mp3",
+      "type": "dad_of_young",
+      "cardId": "barsuk",
+      "difficulty": 2
+    },
+    "dad_of_young--sobol": {
+      "prompt": "Кто папа у соболёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--sobol.mp3",
+      "type": "dad_of_young",
+      "cardId": "sobol",
+      "difficulty": 3
+    },
+    "dad_of_young--kunica": {
+      "prompt": "Кто папа у детёныша куницы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kunica.mp3",
+      "type": "dad_of_young",
+      "cardId": "kunica",
+      "difficulty": 3
+    },
+    "dad_of_young--vydra": {
+      "prompt": "Кто папа у выдрёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--vydra.mp3",
+      "type": "dad_of_young",
+      "cardId": "vydra",
+      "difficulty": 3
+    },
+    "dad_of_young--pesets": {
+      "prompt": "Кто папа у детёныша песца?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--pesets.mp3",
+      "type": "dad_of_young",
+      "cardId": "pesets",
+      "difficulty": 3
+    },
+    "dad_of_young--enot": {
+      "prompt": "Кто папа у детёныша енота?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--enot.mp3",
+      "type": "dad_of_young",
+      "cardId": "enot",
+      "difficulty": 3
+    },
+    "dad_of_young--krot": {
+      "prompt": "Кто папа у детёныша крота?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--krot.mp3",
+      "type": "dad_of_young",
+      "cardId": "krot",
+      "difficulty": 3
+    },
+    "dad_of_young--surok": {
+      "prompt": "Кто папа у детёныша сурка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--surok.mp3",
+      "type": "dad_of_young",
+      "cardId": "surok",
+      "difficulty": 3
+    },
+    "dad_of_young--suslik": {
+      "prompt": "Кто папа у детёныша суслика?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--suslik.mp3",
+      "type": "dad_of_young",
+      "cardId": "suslik",
+      "difficulty": 3
+    },
+    "dad_of_young--burunduk": {
+      "prompt": "Кто папа у бурундучонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--burunduk.mp3",
+      "type": "dad_of_young",
+      "cardId": "burunduk",
+      "difficulty": 3
+    },
+    "dad_of_young--dikobraz": {
+      "prompt": "Кто папа у детёныша дикобраза?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--dikobraz.mp3",
+      "type": "dad_of_young",
+      "cardId": "dikobraz",
+      "difficulty": 3
+    },
+    "dad_of_young--letuchaya_mysh": {
+      "prompt": "Кто папа у детёныша летучей мыши?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--letuchaya_mysh.mp3",
+      "type": "dad_of_young",
+      "cardId": "letuchaya_mysh",
+      "difficulty": 3
+    },
+    "dad_of_young--lev": {
+      "prompt": "Кто папа у львёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--lev.mp3",
+      "type": "dad_of_young",
+      "cardId": "lev",
+      "difficulty": 1
+    },
+    "dad_of_young--tigr": {
+      "prompt": "Кто папа у тигрёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--tigr.mp3",
+      "type": "dad_of_young",
+      "cardId": "tigr",
+      "difficulty": 1
+    },
+    "dad_of_young--leopard": {
+      "prompt": "Кто папа у детёныша леопарда?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--leopard.mp3",
+      "type": "dad_of_young",
+      "cardId": "leopard",
+      "difficulty": 3
+    },
+    "dad_of_young--gepard": {
+      "prompt": "Кто папа у детёныша гепарда?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--gepard.mp3",
+      "type": "dad_of_young",
+      "cardId": "gepard",
+      "difficulty": 3
+    },
+    "dad_of_young--puma": {
+      "prompt": "Кто папа у детёныша пумы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--puma.mp3",
+      "type": "dad_of_young",
+      "cardId": "puma",
+      "difficulty": 3
+    },
+    "dad_of_young--shakal": {
+      "prompt": "Кто папа у детёныша шакала?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--shakal.mp3",
+      "type": "dad_of_young",
+      "cardId": "shakal",
+      "difficulty": 3
+    },
+    "dad_of_young--giena": {
+      "prompt": "Кто папа у детёныша гиены?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--giena.mp3",
+      "type": "dad_of_young",
+      "cardId": "giena",
+      "difficulty": 3
+    },
+    "dad_of_young--slon": {
+      "prompt": "Кто папа у слонёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--slon.mp3",
+      "type": "dad_of_young",
+      "cardId": "slon",
+      "difficulty": 1
+    },
+    "dad_of_young--nosorog": {
+      "prompt": "Кто папа у детёныша носорога?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--nosorog.mp3",
+      "type": "dad_of_young",
+      "cardId": "nosorog",
+      "difficulty": 3
+    },
+    "dad_of_young--begemot": {
+      "prompt": "Кто папа у детёныша бегемота?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--begemot.mp3",
+      "type": "dad_of_young",
+      "cardId": "begemot",
+      "difficulty": 3
+    },
+    "dad_of_young--zhiraf": {
+      "prompt": "Кто папа у жирафёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zhiraf.mp3",
+      "type": "dad_of_young",
+      "cardId": "zhiraf",
+      "difficulty": 2
+    },
+    "dad_of_young--zebra": {
+      "prompt": "Кто папа у жеребёнка зебры?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zebra.mp3",
+      "type": "dad_of_young",
+      "cardId": "zebra",
+      "difficulty": 3
+    },
+    "dad_of_young--kenguru": {
+      "prompt": "Кто папа у кенгурёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kenguru.mp3",
+      "type": "dad_of_young",
+      "cardId": "kenguru",
+      "difficulty": 2
+    },
+    "dad_of_young--koala": {
+      "prompt": "Кто папа у детёныша коалы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--koala.mp3",
+      "type": "dad_of_young",
+      "cardId": "koala",
+      "difficulty": 3
+    },
+    "dad_of_young--obizyana": {
+      "prompt": "Кто папа у детёныша обезьяны?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--obizyana.mp3",
+      "type": "dad_of_young",
+      "cardId": "obizyana",
+      "difficulty": 3
+    },
+    "dad_of_young--panda": {
+      "prompt": "Кто папа у детёныша панды?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--panda.mp3",
+      "type": "dad_of_young",
+      "cardId": "panda",
+      "difficulty": 3
+    },
+    "dad_of_young--saygak": {
+      "prompt": "Кто папа у сайгачонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--saygak.mp3",
+      "type": "dad_of_young",
+      "cardId": "saygak",
+      "difficulty": 2
+    },
+    "dad_of_young--zubr": {
+      "prompt": "Кто папа у детёныша зубра?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zubr.mp3",
+      "type": "dad_of_young",
+      "cardId": "zubr",
+      "difficulty": 3
+    },
+    "dad_of_young--bizon": {
+      "prompt": "Кто папа у детёныша бизона?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--bizon.mp3",
+      "type": "dad_of_young",
+      "cardId": "bizon",
+      "difficulty": 3
+    },
+    "dad_of_young--kurica": {
+      "prompt": "Кто папа у цыплёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kurica.mp3",
+      "type": "dad_of_young",
+      "cardId": "kurica",
+      "difficulty": 1
+    },
+    "dad_of_young--utka": {
+      "prompt": "Кто папа у утёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--utka.mp3",
+      "type": "dad_of_young",
+      "cardId": "utka",
+      "difficulty": 1
+    },
+    "dad_of_young--gus": {
+      "prompt": "Кто папа у гусёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--gus.mp3",
+      "type": "dad_of_young",
+      "cardId": "gus",
+      "difficulty": 1
+    },
+    "dad_of_young--indeyka": {
+      "prompt": "Кто папа у индюшонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--indeyka.mp3",
+      "type": "dad_of_young",
+      "cardId": "indeyka",
+      "difficulty": 1
+    },
+    "dad_of_young--perepyolka": {
+      "prompt": "Кто папа у птенца перепёлки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--perepyolka.mp3",
+      "type": "dad_of_young",
+      "cardId": "perepyolka",
+      "difficulty": 2
+    },
+    "dad_of_young--fazan": {
+      "prompt": "Кто папа у птенца фазана?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--fazan.mp3",
+      "type": "dad_of_young",
+      "cardId": "fazan",
+      "difficulty": 2
+    },
+    "dad_of_young--pavlin": {
+      "prompt": "Кто папа у птенца павлина?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--pavlin.mp3",
+      "type": "dad_of_young",
+      "cardId": "pavlin",
+      "difficulty": 2
+    },
+    "dad_of_young--golub": {
+      "prompt": "Кто папа у голубёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--golub.mp3",
+      "type": "dad_of_young",
+      "cardId": "golub",
+      "difficulty": 1
+    },
+    "dad_of_young--cesarka": {
+      "prompt": "Кто папа у птенца цесарки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--cesarka.mp3",
+      "type": "dad_of_young",
+      "cardId": "cesarka",
+      "difficulty": 3
+    },
+    "dad_of_young--kanareyka": {
+      "prompt": "Кто папа у птенца канарейки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kanareyka.mp3",
+      "type": "dad_of_young",
+      "cardId": "kanareyka",
+      "difficulty": 3
+    },
+    "dad_of_young--volnistyy_popugay": {
+      "prompt": "Кто папа у птенца попугая?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--volnistyy_popugay.mp3",
+      "type": "dad_of_young",
+      "cardId": "volnistyy_popugay",
+      "difficulty": 3
+    },
+    "dad_of_young--straus": {
+      "prompt": "Кто папа у страусёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--straus.mp3",
+      "type": "dad_of_young",
+      "cardId": "straus",
+      "difficulty": 2
+    },
+    "dad_of_young--oryol": {
+      "prompt": "Кто папа у орлёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--oryol.mp3",
+      "type": "dad_of_young",
+      "cardId": "oryol",
+      "difficulty": 1
+    },
+    "dad_of_young--sokol": {
+      "prompt": "Кто папа у соколёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--sokol.mp3",
+      "type": "dad_of_young",
+      "cardId": "sokol",
+      "difficulty": 2
+    },
+    "dad_of_young--yastreb": {
+      "prompt": "Кто папа у ястребёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--yastreb.mp3",
+      "type": "dad_of_young",
+      "cardId": "yastreb",
+      "difficulty": 2
+    },
+    "dad_of_young--filin": {
+      "prompt": "Кто папа у филинёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--filin.mp3",
+      "type": "dad_of_young",
+      "cardId": "filin",
+      "difficulty": 2
+    },
+    "dad_of_young--sova": {
+      "prompt": "Кто папа у совёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--sova.mp3",
+      "type": "dad_of_young",
+      "cardId": "sova",
+      "difficulty": 3
+    },
+    "dad_of_young--voron": {
+      "prompt": "Кто папа у птенца ворона?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--voron.mp3",
+      "type": "dad_of_young",
+      "cardId": "voron",
+      "difficulty": 2
+    },
+    "dad_of_young--vorona": {
+      "prompt": "Кто папа у птенца вороны?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--vorona.mp3",
+      "type": "dad_of_young",
+      "cardId": "vorona",
+      "difficulty": 3
+    },
+    "dad_of_young--soroka": {
+      "prompt": "Кто папа у птенца сороки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--soroka.mp3",
+      "type": "dad_of_young",
+      "cardId": "soroka",
+      "difficulty": 3
+    },
+    "dad_of_young--galka": {
+      "prompt": "Кто папа у галчонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--galka.mp3",
+      "type": "dad_of_young",
+      "cardId": "galka",
+      "difficulty": 3
+    },
+    "dad_of_young--grach": {
+      "prompt": "Кто папа у грачонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--grach.mp3",
+      "type": "dad_of_young",
+      "cardId": "grach",
+      "difficulty": 2
+    },
+    "dad_of_young--skvorec": {
+      "prompt": "Кто папа у птенца скворца?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--skvorec.mp3",
+      "type": "dad_of_young",
+      "cardId": "skvorec",
+      "difficulty": 3
+    },
+    "dad_of_young--vorobey": {
+      "prompt": "Кто папа у воробьёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--vorobey.mp3",
+      "type": "dad_of_young",
+      "cardId": "vorobey",
+      "difficulty": 2
+    },
+    "dad_of_young--sinica": {
+      "prompt": "Кто папа у птенца синицы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--sinica.mp3",
+      "type": "dad_of_young",
+      "cardId": "sinica",
+      "difficulty": 3
+    },
+    "dad_of_young--snegir": {
+      "prompt": "Кто папа у птенца снегиря?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--snegir.mp3",
+      "type": "dad_of_young",
+      "cardId": "snegir",
+      "difficulty": 3
+    },
+    "dad_of_young--dyatel": {
+      "prompt": "Кто папа у птенца дятла?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--dyatel.mp3",
+      "type": "dad_of_young",
+      "cardId": "dyatel",
+      "difficulty": 3
+    },
+    "dad_of_young--kukushka": {
+      "prompt": "Кто папа у кукушонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kukushka.mp3",
+      "type": "dad_of_young",
+      "cardId": "kukushka",
+      "difficulty": 3
+    },
+    "dad_of_young--solovey": {
+      "prompt": "Кто папа у соловьёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--solovey.mp3",
+      "type": "dad_of_young",
+      "cardId": "solovey",
+      "difficulty": 2
+    },
+    "dad_of_young--drozd": {
+      "prompt": "Кто папа у птенца дрозда?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--drozd.mp3",
+      "type": "dad_of_young",
+      "cardId": "drozd",
+      "difficulty": 3
+    },
+    "dad_of_young--chizh": {
+      "prompt": "Кто папа у чижонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--chizh.mp3",
+      "type": "dad_of_young",
+      "cardId": "chizh",
+      "difficulty": 2
+    },
+    "dad_of_young--schegol": {
+      "prompt": "Кто папа у щеглёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--schegol.mp3",
+      "type": "dad_of_young",
+      "cardId": "schegol",
+      "difficulty": 2
+    },
+    "dad_of_young--aist": {
+      "prompt": "Кто папа у аистёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--aist.mp3",
+      "type": "dad_of_young",
+      "cardId": "aist",
+      "difficulty": 2
+    },
+    "dad_of_young--tsaplya": {
+      "prompt": "Кто папа у птенца цапли?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--tsaplya.mp3",
+      "type": "dad_of_young",
+      "cardId": "tsaplya",
+      "difficulty": 3
+    },
+    "dad_of_young--zhuravl": {
+      "prompt": "Кто папа у журавлёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zhuravl.mp3",
+      "type": "dad_of_young",
+      "cardId": "zhuravl",
+      "difficulty": 2
+    },
+    "dad_of_young--lebed": {
+      "prompt": "Кто папа у лебедёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--lebed.mp3",
+      "type": "dad_of_young",
+      "cardId": "lebed",
+      "difficulty": 1
+    },
+    "dad_of_young--teterev": {
+      "prompt": "Кто папа у птенца тетерева?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--teterev.mp3",
+      "type": "dad_of_young",
+      "cardId": "teterev",
+      "difficulty": 3
+    },
+    "dad_of_young--gluhar": {
+      "prompt": "Кто папа у птенца глухаря?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--gluhar.mp3",
+      "type": "dad_of_young",
+      "cardId": "gluhar",
+      "difficulty": 3
+    },
+    "dad_of_young--pingvin": {
+      "prompt": "Кто папа у пингвинёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--pingvin.mp3",
+      "type": "dad_of_young",
+      "cardId": "pingvin",
+      "difficulty": 2
+    },
+    "dad_of_young--flamingo": {
+      "prompt": "Кто папа у птенца фламинго?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--flamingo.mp3",
+      "type": "dad_of_young",
+      "cardId": "flamingo",
+      "difficulty": 3
+    },
+    "dad_of_young--pelikan": {
+      "prompt": "Кто папа у птенца пеликана?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--pelikan.mp3",
+      "type": "dad_of_young",
+      "cardId": "pelikan",
+      "difficulty": 3
+    },
+    "dad_of_young--lastochka": {
+      "prompt": "Кто папа у птенца ласточки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--lastochka.mp3",
+      "type": "dad_of_young",
+      "cardId": "lastochka",
+      "difficulty": 3
+    },
+    "dad_of_young--zyablik": {
+      "prompt": "Кто папа у птенца зяблика?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zyablik.mp3",
+      "type": "dad_of_young",
+      "cardId": "zyablik",
+      "difficulty": 3
+    },
+    "dad_of_young--zhavoronok": {
+      "prompt": "Кто папа у птенца жаворонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zhavoronok.mp3",
+      "type": "dad_of_young",
+      "cardId": "zhavoronok",
+      "difficulty": 3
+    },
+    "dad_of_young--chayka": {
+      "prompt": "Кто папа у птенца чайки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--chayka.mp3",
+      "type": "dad_of_young",
+      "cardId": "chayka",
+      "difficulty": 3
+    },
+    "dad_of_young--kit": {
+      "prompt": "Кто папа у китёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kit.mp3",
+      "type": "dad_of_young",
+      "cardId": "kit",
+      "difficulty": 2
+    },
+    "dad_of_young--delfin": {
+      "prompt": "Кто папа у дельфинёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--delfin.mp3",
+      "type": "dad_of_young",
+      "cardId": "delfin",
+      "difficulty": 2
+    },
+    "dad_of_young--kosatka": {
+      "prompt": "Кто папа у детёныша косатки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kosatka.mp3",
+      "type": "dad_of_young",
+      "cardId": "kosatka",
+      "difficulty": 3
+    },
+    "dad_of_young--morzh": {
+      "prompt": "Кто папа у моржонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--morzh.mp3",
+      "type": "dad_of_young",
+      "cardId": "morzh",
+      "difficulty": 1
+    },
+    "dad_of_young--tyulen": {
+      "prompt": "Кто папа у тюленёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--tyulen.mp3",
+      "type": "dad_of_young",
+      "cardId": "tyulen",
+      "difficulty": 2
+    },
+    "dad_of_young--morskoy_kotik": {
+      "prompt": "Кто папа у детёныша морского котика?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--morskoy_kotik.mp3",
+      "type": "dad_of_young",
+      "cardId": "morskoy_kotik",
+      "difficulty": 3
+    },
+    "dad_of_young--kalan": {
+      "prompt": "Кто папа у детёныша калана?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--kalan.mp3",
+      "type": "dad_of_young",
+      "cardId": "kalan",
+      "difficulty": 3
+    },
+    "dad_of_young--schuka": {
+      "prompt": "Кто папа у щурёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--schuka.mp3",
+      "type": "dad_of_young",
+      "cardId": "schuka",
+      "difficulty": 3
+    },
+    "dad_of_young--som": {
+      "prompt": "Кто папа у малька сома?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--som.mp3",
+      "type": "dad_of_young",
+      "cardId": "som",
+      "difficulty": 3
+    },
+    "dad_of_young--akula": {
+      "prompt": "Кто папа у акулёнка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--akula.mp3",
+      "type": "dad_of_young",
+      "cardId": "akula",
+      "difficulty": 3
+    },
+    "dad_of_young--morskoy_konyok": {
+      "prompt": "Кто папа у малька морского конька?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--morskoy_konyok.mp3",
+      "type": "dad_of_young",
+      "cardId": "morskoy_konyok",
+      "difficulty": 3
+    },
+    "dad_of_young--krab": {
+      "prompt": "Кто папа у личинки краба?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--krab.mp3",
+      "type": "dad_of_young",
+      "cardId": "krab",
+      "difficulty": 3
+    },
+    "dad_of_young--rak": {
+      "prompt": "Кто папа у личинки рака?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--rak.mp3",
+      "type": "dad_of_young",
+      "cardId": "rak",
+      "difficulty": 3
+    },
+    "dad_of_young--krevetka": {
+      "prompt": "Кто папа у личинки креветки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--krevetka.mp3",
+      "type": "dad_of_young",
+      "cardId": "krevetka",
+      "difficulty": 3
+    },
+    "dad_of_young--omar": {
+      "prompt": "Кто папа у личинки омара?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--omar.mp3",
+      "type": "dad_of_young",
+      "cardId": "omar",
+      "difficulty": 3
+    },
+    "dad_of_young--osmynog": {
+      "prompt": "Кто папа у детёныша осьминога?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--osmynog.mp3",
+      "type": "dad_of_young",
+      "cardId": "osmynog",
+      "difficulty": 3
+    },
+    "dad_of_young--meduza": {
+      "prompt": "Кто папа у личинки медузы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--meduza.mp3",
+      "type": "dad_of_young",
+      "cardId": "meduza",
+      "difficulty": 3
+    },
+    "dad_of_young--morskaya_zvezda": {
+      "prompt": "Кто папа у личинки морской звезды?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--morskaya_zvezda.mp3",
+      "type": "dad_of_young",
+      "cardId": "morskaya_zvezda",
+      "difficulty": 3
+    },
+    "dad_of_young--krokodil": {
+      "prompt": "Кто папа у крокодильчика?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--krokodil.mp3",
+      "type": "dad_of_young",
+      "cardId": "krokodil",
+      "difficulty": 2
+    },
+    "dad_of_young--cherepaha": {
+      "prompt": "Кто папа у черепашонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--cherepaha.mp3",
+      "type": "dad_of_young",
+      "cardId": "cherepaha",
+      "difficulty": 3
+    },
+    "dad_of_young--uzh": {
+      "prompt": "Кто папа у ужонка?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--uzh.mp3",
+      "type": "dad_of_young",
+      "cardId": "uzh",
+      "difficulty": 2
+    },
+    "dad_of_young--zmeya": {
+      "prompt": "Кто папа у змеёныша?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zmeya.mp3",
+      "type": "dad_of_young",
+      "cardId": "zmeya",
+      "difficulty": 3
+    },
+    "dad_of_young--lyagushka": {
+      "prompt": "Кто папа у головастика лягушки?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--lyagushka.mp3",
+      "type": "dad_of_young",
+      "cardId": "lyagushka",
+      "difficulty": 3
+    },
+    "dad_of_young--zhaba": {
+      "prompt": "Кто папа у головастика жабы?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--zhaba.mp3",
+      "type": "dad_of_young",
+      "cardId": "zhaba",
+      "difficulty": 3
+    },
+    "dad_of_young--triton": {
+      "prompt": "Кто папа у личинки тритона?",
+      "promptAudio": "assets/audio/quiz/dad_of_young--triton.mp3",
+      "type": "dad_of_young",
+      "cardId": "triton",
+      "difficulty": 3
+    },
+    "young_of_female--korova": {
+      "prompt": "Как зовут детёныша коровы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--korova.mp3",
+      "type": "young_of_female",
+      "cardId": "korova",
+      "difficulty": 1
+    },
+    "young_of_female--loshad": {
+      "prompt": "Как зовут детёныша кобылы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--loshad.mp3",
+      "type": "young_of_female",
+      "cardId": "loshad",
+      "difficulty": 1
+    },
+    "young_of_female--svinya": {
+      "prompt": "Как зовут детёныша свиньи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--svinya.mp3",
+      "type": "young_of_female",
+      "cardId": "svinya",
+      "difficulty": 1
+    },
+    "young_of_female--ovtsa": {
+      "prompt": "Как зовут детёныша овцы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--ovtsa.mp3",
+      "type": "young_of_female",
+      "cardId": "ovtsa",
+      "difficulty": 1
+    },
+    "young_of_female--koza": {
+      "prompt": "Как зовут детёныша козы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--koza.mp3",
+      "type": "young_of_female",
+      "cardId": "koza",
+      "difficulty": 1
+    },
+    "young_of_female--krolik": {
+      "prompt": "Как зовут детёныша крольчихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--krolik.mp3",
+      "type": "young_of_female",
+      "cardId": "krolik",
+      "difficulty": 1
+    },
+    "young_of_female--osyol": {
+      "prompt": "Как зовут детёныша ослицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--osyol.mp3",
+      "type": "young_of_female",
+      "cardId": "osyol",
+      "difficulty": 1
+    },
+    "young_of_female--verblyud": {
+      "prompt": "Как зовут детёныша верблюдицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--verblyud.mp3",
+      "type": "young_of_female",
+      "cardId": "verblyud",
+      "difficulty": 1
+    },
+    "young_of_female--severnyy_olen": {
+      "prompt": "Как зовут детёныша важенки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--severnyy_olen.mp3",
+      "type": "young_of_female",
+      "cardId": "severnyy_olen",
+      "difficulty": 3
+    },
+    "young_of_female--buyvol": {
+      "prompt": "Как зовут детёныша буйволицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--buyvol.mp3",
+      "type": "young_of_female",
+      "cardId": "buyvol",
+      "difficulty": 2
+    },
+    "young_of_female--yak": {
+      "prompt": "Как зовут детёныша яка?",
+      "promptAudio": "assets/audio/quiz/young_of_female--yak.mp3",
+      "type": "young_of_female",
+      "cardId": "yak",
+      "difficulty": 2
+    },
+    "young_of_female--lama": {
+      "prompt": "Как зовут детёныша ламы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--lama.mp3",
+      "type": "young_of_female",
+      "cardId": "lama",
+      "difficulty": 3
+    },
+    "young_of_female--alpaka": {
+      "prompt": "Как зовут детёныша альпака?",
+      "promptAudio": "assets/audio/quiz/young_of_female--alpaka.mp3",
+      "type": "young_of_female",
+      "cardId": "alpaka",
+      "difficulty": 3
+    },
+    "young_of_female--sobaka": {
+      "prompt": "Как зовут детёныша собаки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--sobaka.mp3",
+      "type": "young_of_female",
+      "cardId": "sobaka",
+      "difficulty": 1
+    },
+    "young_of_female--koshka": {
+      "prompt": "Как зовут детёныша кошки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--koshka.mp3",
+      "type": "young_of_female",
+      "cardId": "koshka",
+      "difficulty": 1
+    },
+    "young_of_female--horyok": {
+      "prompt": "Как зовут детёныша хорька?",
+      "promptAudio": "assets/audio/quiz/young_of_female--horyok.mp3",
+      "type": "young_of_female",
+      "cardId": "horyok",
+      "difficulty": 3
+    },
+    "young_of_female--krysa": {
+      "prompt": "Как зовут детёныша крысы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--krysa.mp3",
+      "type": "young_of_female",
+      "cardId": "krysa",
+      "difficulty": 3
+    },
+    "young_of_female--mysh": {
+      "prompt": "Как зовут детёныша мыши?",
+      "promptAudio": "assets/audio/quiz/young_of_female--mysh.mp3",
+      "type": "young_of_female",
+      "cardId": "mysh",
+      "difficulty": 3
+    },
+    "young_of_female--homyak": {
+      "prompt": "Как зовут детёныша хомяка?",
+      "promptAudio": "assets/audio/quiz/young_of_female--homyak.mp3",
+      "type": "young_of_female",
+      "cardId": "homyak",
+      "difficulty": 3
+    },
+    "young_of_female--morskaya_svinka": {
+      "prompt": "Как зовут детёныша морской свинки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--morskaya_svinka.mp3",
+      "type": "young_of_female",
+      "cardId": "morskaya_svinka",
+      "difficulty": 3
+    },
+    "young_of_female--shinshilla": {
+      "prompt": "Как зовут детёныша шиншиллы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--shinshilla.mp3",
+      "type": "young_of_female",
+      "cardId": "shinshilla",
+      "difficulty": 3
+    },
+    "young_of_female--pchela": {
+      "prompt": "Как зовут детёныша матки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--pchela.mp3",
+      "type": "young_of_female",
+      "cardId": "pchela",
+      "difficulty": 3
+    },
+    "young_of_female--volk": {
+      "prompt": "Как зовут детёныша волчицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--volk.mp3",
+      "type": "young_of_female",
+      "cardId": "volk",
+      "difficulty": 1
+    },
+    "young_of_female--lisa": {
+      "prompt": "Как зовут детёныша лисы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--lisa.mp3",
+      "type": "young_of_female",
+      "cardId": "lisa",
+      "difficulty": 1
+    },
+    "young_of_female--medved": {
+      "prompt": "Как зовут детёныша медведицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--medved.mp3",
+      "type": "young_of_female",
+      "cardId": "medved",
+      "difficulty": 1
+    },
+    "young_of_female--belyy_medved": {
+      "prompt": "Как зовут детёныша белой медведицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--belyy_medved.mp3",
+      "type": "young_of_female",
+      "cardId": "belyy_medved",
+      "difficulty": 2
+    },
+    "young_of_female--rys": {
+      "prompt": "Как зовут детёныша рыси?",
+      "promptAudio": "assets/audio/quiz/young_of_female--rys.mp3",
+      "type": "young_of_female",
+      "cardId": "rys",
+      "difficulty": 3
+    },
+    "young_of_female--zayats": {
+      "prompt": "Как зовут детёныша зайчихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zayats.mp3",
+      "type": "young_of_female",
+      "cardId": "zayats",
+      "difficulty": 1
+    },
+    "young_of_female--yozh": {
+      "prompt": "Как зовут детёныша ежихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--yozh.mp3",
+      "type": "young_of_female",
+      "cardId": "yozh",
+      "difficulty": 1
+    },
+    "young_of_female--belka": {
+      "prompt": "Как зовут детёныша белки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--belka.mp3",
+      "type": "young_of_female",
+      "cardId": "belka",
+      "difficulty": 1
+    },
+    "young_of_female--los": {
+      "prompt": "Как зовут детёныша лосихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--los.mp3",
+      "type": "young_of_female",
+      "cardId": "los",
+      "difficulty": 1
+    },
+    "young_of_female--olen": {
+      "prompt": "Как зовут детёныша оленихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--olen.mp3",
+      "type": "young_of_female",
+      "cardId": "olen",
+      "difficulty": 1
+    },
+    "young_of_female--kosulya": {
+      "prompt": "Как зовут детёныша косули?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kosulya.mp3",
+      "type": "young_of_female",
+      "cardId": "kosulya",
+      "difficulty": 3
+    },
+    "young_of_female--kaban": {
+      "prompt": "Как зовут детёныша кабана?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kaban.mp3",
+      "type": "young_of_female",
+      "cardId": "kaban",
+      "difficulty": 2
+    },
+    "young_of_female--bobr": {
+      "prompt": "Как зовут детёныша бобра?",
+      "promptAudio": "assets/audio/quiz/young_of_female--bobr.mp3",
+      "type": "young_of_female",
+      "cardId": "bobr",
+      "difficulty": 2
+    },
+    "young_of_female--barsuk": {
+      "prompt": "Как зовут детёныша барсука?",
+      "promptAudio": "assets/audio/quiz/young_of_female--barsuk.mp3",
+      "type": "young_of_female",
+      "cardId": "barsuk",
+      "difficulty": 2
+    },
+    "young_of_female--sobol": {
+      "prompt": "Как зовут детёныша соболя?",
+      "promptAudio": "assets/audio/quiz/young_of_female--sobol.mp3",
+      "type": "young_of_female",
+      "cardId": "sobol",
+      "difficulty": 3
+    },
+    "young_of_female--kunica": {
+      "prompt": "Как зовут детёныша куницы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kunica.mp3",
+      "type": "young_of_female",
+      "cardId": "kunica",
+      "difficulty": 3
+    },
+    "young_of_female--vydra": {
+      "prompt": "Как зовут детёныша выдры?",
+      "promptAudio": "assets/audio/quiz/young_of_female--vydra.mp3",
+      "type": "young_of_female",
+      "cardId": "vydra",
+      "difficulty": 3
+    },
+    "young_of_female--pesets": {
+      "prompt": "Как зовут детёныша песца?",
+      "promptAudio": "assets/audio/quiz/young_of_female--pesets.mp3",
+      "type": "young_of_female",
+      "cardId": "pesets",
+      "difficulty": 3
+    },
+    "young_of_female--enot": {
+      "prompt": "Как зовут детёныша енота?",
+      "promptAudio": "assets/audio/quiz/young_of_female--enot.mp3",
+      "type": "young_of_female",
+      "cardId": "enot",
+      "difficulty": 3
+    },
+    "young_of_female--krot": {
+      "prompt": "Как зовут детёныша крота?",
+      "promptAudio": "assets/audio/quiz/young_of_female--krot.mp3",
+      "type": "young_of_female",
+      "cardId": "krot",
+      "difficulty": 3
+    },
+    "young_of_female--surok": {
+      "prompt": "Как зовут детёныша сурка?",
+      "promptAudio": "assets/audio/quiz/young_of_female--surok.mp3",
+      "type": "young_of_female",
+      "cardId": "surok",
+      "difficulty": 3
+    },
+    "young_of_female--suslik": {
+      "prompt": "Как зовут детёныша суслика?",
+      "promptAudio": "assets/audio/quiz/young_of_female--suslik.mp3",
+      "type": "young_of_female",
+      "cardId": "suslik",
+      "difficulty": 3
+    },
+    "young_of_female--burunduk": {
+      "prompt": "Как зовут детёныша бурундука?",
+      "promptAudio": "assets/audio/quiz/young_of_female--burunduk.mp3",
+      "type": "young_of_female",
+      "cardId": "burunduk",
+      "difficulty": 3
+    },
+    "young_of_female--dikobraz": {
+      "prompt": "Как зовут детёныша дикобраза?",
+      "promptAudio": "assets/audio/quiz/young_of_female--dikobraz.mp3",
+      "type": "young_of_female",
+      "cardId": "dikobraz",
+      "difficulty": 3
+    },
+    "young_of_female--letuchaya_mysh": {
+      "prompt": "Как зовут детёныша летучей мыши?",
+      "promptAudio": "assets/audio/quiz/young_of_female--letuchaya_mysh.mp3",
+      "type": "young_of_female",
+      "cardId": "letuchaya_mysh",
+      "difficulty": 3
+    },
+    "young_of_female--lev": {
+      "prompt": "Как зовут детёныша львицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--lev.mp3",
+      "type": "young_of_female",
+      "cardId": "lev",
+      "difficulty": 1
+    },
+    "young_of_female--tigr": {
+      "prompt": "Как зовут детёныша тигрицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--tigr.mp3",
+      "type": "young_of_female",
+      "cardId": "tigr",
+      "difficulty": 1
+    },
+    "young_of_female--leopard": {
+      "prompt": "Как зовут детёныша леопарда?",
+      "promptAudio": "assets/audio/quiz/young_of_female--leopard.mp3",
+      "type": "young_of_female",
+      "cardId": "leopard",
+      "difficulty": 3
+    },
+    "young_of_female--gepard": {
+      "prompt": "Как зовут детёныша гепарда?",
+      "promptAudio": "assets/audio/quiz/young_of_female--gepard.mp3",
+      "type": "young_of_female",
+      "cardId": "gepard",
+      "difficulty": 3
+    },
+    "young_of_female--puma": {
+      "prompt": "Как зовут детёныша пумы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--puma.mp3",
+      "type": "young_of_female",
+      "cardId": "puma",
+      "difficulty": 3
+    },
+    "young_of_female--shakal": {
+      "prompt": "Как зовут детёныша шакала?",
+      "promptAudio": "assets/audio/quiz/young_of_female--shakal.mp3",
+      "type": "young_of_female",
+      "cardId": "shakal",
+      "difficulty": 3
+    },
+    "young_of_female--giena": {
+      "prompt": "Как зовут детёныша гиены?",
+      "promptAudio": "assets/audio/quiz/young_of_female--giena.mp3",
+      "type": "young_of_female",
+      "cardId": "giena",
+      "difficulty": 3
+    },
+    "young_of_female--slon": {
+      "prompt": "Как зовут детёныша слонихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--slon.mp3",
+      "type": "young_of_female",
+      "cardId": "slon",
+      "difficulty": 1
+    },
+    "young_of_female--nosorog": {
+      "prompt": "Как зовут детёныша носорога?",
+      "promptAudio": "assets/audio/quiz/young_of_female--nosorog.mp3",
+      "type": "young_of_female",
+      "cardId": "nosorog",
+      "difficulty": 3
+    },
+    "young_of_female--begemot": {
+      "prompt": "Как зовут детёныша бегемота?",
+      "promptAudio": "assets/audio/quiz/young_of_female--begemot.mp3",
+      "type": "young_of_female",
+      "cardId": "begemot",
+      "difficulty": 3
+    },
+    "young_of_female--zhiraf": {
+      "prompt": "Как зовут детёныша жирафа?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zhiraf.mp3",
+      "type": "young_of_female",
+      "cardId": "zhiraf",
+      "difficulty": 2
+    },
+    "young_of_female--zebra": {
+      "prompt": "Как зовут детёныша зебры?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zebra.mp3",
+      "type": "young_of_female",
+      "cardId": "zebra",
+      "difficulty": 3
+    },
+    "young_of_female--kenguru": {
+      "prompt": "Как зовут детёныша кенгуру?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kenguru.mp3",
+      "type": "young_of_female",
+      "cardId": "kenguru",
+      "difficulty": 2
+    },
+    "young_of_female--koala": {
+      "prompt": "Как зовут детёныша коалы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--koala.mp3",
+      "type": "young_of_female",
+      "cardId": "koala",
+      "difficulty": 3
+    },
+    "young_of_female--obizyana": {
+      "prompt": "Как зовут детёныша обезьяны?",
+      "promptAudio": "assets/audio/quiz/young_of_female--obizyana.mp3",
+      "type": "young_of_female",
+      "cardId": "obizyana",
+      "difficulty": 3
+    },
+    "young_of_female--panda": {
+      "prompt": "Как зовут детёныша панды?",
+      "promptAudio": "assets/audio/quiz/young_of_female--panda.mp3",
+      "type": "young_of_female",
+      "cardId": "panda",
+      "difficulty": 3
+    },
+    "young_of_female--saygak": {
+      "prompt": "Как зовут детёныша сайгака?",
+      "promptAudio": "assets/audio/quiz/young_of_female--saygak.mp3",
+      "type": "young_of_female",
+      "cardId": "saygak",
+      "difficulty": 2
+    },
+    "young_of_female--zubr": {
+      "prompt": "Как зовут детёныша зубра?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zubr.mp3",
+      "type": "young_of_female",
+      "cardId": "zubr",
+      "difficulty": 3
+    },
+    "young_of_female--bizon": {
+      "prompt": "Как зовут детёныша бизона?",
+      "promptAudio": "assets/audio/quiz/young_of_female--bizon.mp3",
+      "type": "young_of_female",
+      "cardId": "bizon",
+      "difficulty": 3
+    },
+    "young_of_female--kurica": {
+      "prompt": "Как зовут детёныша курицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kurica.mp3",
+      "type": "young_of_female",
+      "cardId": "kurica",
+      "difficulty": 1
+    },
+    "young_of_female--utka": {
+      "prompt": "Как зовут детёныша утки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--utka.mp3",
+      "type": "young_of_female",
+      "cardId": "utka",
+      "difficulty": 1
+    },
+    "young_of_female--gus": {
+      "prompt": "Как зовут детёныша гусыни?",
+      "promptAudio": "assets/audio/quiz/young_of_female--gus.mp3",
+      "type": "young_of_female",
+      "cardId": "gus",
+      "difficulty": 1
+    },
+    "young_of_female--indeyka": {
+      "prompt": "Как зовут детёныша индейки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--indeyka.mp3",
+      "type": "young_of_female",
+      "cardId": "indeyka",
+      "difficulty": 1
+    },
+    "young_of_female--perepyolka": {
+      "prompt": "Как зовут детёныша перепёлки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--perepyolka.mp3",
+      "type": "young_of_female",
+      "cardId": "perepyolka",
+      "difficulty": 2
+    },
+    "young_of_female--fazan": {
+      "prompt": "Как зовут детёныша фазанки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--fazan.mp3",
+      "type": "young_of_female",
+      "cardId": "fazan",
+      "difficulty": 2
+    },
+    "young_of_female--pavlin": {
+      "prompt": "Как зовут детёныша павы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--pavlin.mp3",
+      "type": "young_of_female",
+      "cardId": "pavlin",
+      "difficulty": 2
+    },
+    "young_of_female--golub": {
+      "prompt": "Как зовут детёныша голубки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--golub.mp3",
+      "type": "young_of_female",
+      "cardId": "golub",
+      "difficulty": 1
+    },
+    "young_of_female--cesarka": {
+      "prompt": "Как зовут детёныша цесарки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--cesarka.mp3",
+      "type": "young_of_female",
+      "cardId": "cesarka",
+      "difficulty": 3
+    },
+    "young_of_female--kanareyka": {
+      "prompt": "Как зовут детёныша канарейки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kanareyka.mp3",
+      "type": "young_of_female",
+      "cardId": "kanareyka",
+      "difficulty": 3
+    },
+    "young_of_female--volnistyy_popugay": {
+      "prompt": "Как зовут детёныша попугая?",
+      "promptAudio": "assets/audio/quiz/young_of_female--volnistyy_popugay.mp3",
+      "type": "young_of_female",
+      "cardId": "volnistyy_popugay",
+      "difficulty": 3
+    },
+    "young_of_female--straus": {
+      "prompt": "Как зовут детёныша страуса?",
+      "promptAudio": "assets/audio/quiz/young_of_female--straus.mp3",
+      "type": "young_of_female",
+      "cardId": "straus",
+      "difficulty": 2
+    },
+    "young_of_female--oryol": {
+      "prompt": "Как зовут детёныша орлицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--oryol.mp3",
+      "type": "young_of_female",
+      "cardId": "oryol",
+      "difficulty": 1
+    },
+    "young_of_female--sokol": {
+      "prompt": "Как зовут детёныша сокола?",
+      "promptAudio": "assets/audio/quiz/young_of_female--sokol.mp3",
+      "type": "young_of_female",
+      "cardId": "sokol",
+      "difficulty": 2
+    },
+    "young_of_female--yastreb": {
+      "prompt": "Как зовут детёныша ястреба?",
+      "promptAudio": "assets/audio/quiz/young_of_female--yastreb.mp3",
+      "type": "young_of_female",
+      "cardId": "yastreb",
+      "difficulty": 2
+    },
+    "young_of_female--filin": {
+      "prompt": "Как зовут детёныша филина?",
+      "promptAudio": "assets/audio/quiz/young_of_female--filin.mp3",
+      "type": "young_of_female",
+      "cardId": "filin",
+      "difficulty": 2
+    },
+    "young_of_female--sova": {
+      "prompt": "Как зовут детёныша совы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--sova.mp3",
+      "type": "young_of_female",
+      "cardId": "sova",
+      "difficulty": 3
+    },
+    "young_of_female--voron": {
+      "prompt": "Как зовут детёныша ворона?",
+      "promptAudio": "assets/audio/quiz/young_of_female--voron.mp3",
+      "type": "young_of_female",
+      "cardId": "voron",
+      "difficulty": 2
+    },
+    "young_of_female--vorona": {
+      "prompt": "Как зовут детёныша вороны?",
+      "promptAudio": "assets/audio/quiz/young_of_female--vorona.mp3",
+      "type": "young_of_female",
+      "cardId": "vorona",
+      "difficulty": 3
+    },
+    "young_of_female--soroka": {
+      "prompt": "Как зовут детёныша сороки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--soroka.mp3",
+      "type": "young_of_female",
+      "cardId": "soroka",
+      "difficulty": 3
+    },
+    "young_of_female--galka": {
+      "prompt": "Как зовут детёныша галки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--galka.mp3",
+      "type": "young_of_female",
+      "cardId": "galka",
+      "difficulty": 3
+    },
+    "young_of_female--grach": {
+      "prompt": "Как зовут детёныша грача?",
+      "promptAudio": "assets/audio/quiz/young_of_female--grach.mp3",
+      "type": "young_of_female",
+      "cardId": "grach",
+      "difficulty": 2
+    },
+    "young_of_female--skvorec": {
+      "prompt": "Как зовут детёныша скворца?",
+      "promptAudio": "assets/audio/quiz/young_of_female--skvorec.mp3",
+      "type": "young_of_female",
+      "cardId": "skvorec",
+      "difficulty": 3
+    },
+    "young_of_female--vorobey": {
+      "prompt": "Как зовут детёныша воробья?",
+      "promptAudio": "assets/audio/quiz/young_of_female--vorobey.mp3",
+      "type": "young_of_female",
+      "cardId": "vorobey",
+      "difficulty": 2
+    },
+    "young_of_female--sinica": {
+      "prompt": "Как зовут детёныша синицы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--sinica.mp3",
+      "type": "young_of_female",
+      "cardId": "sinica",
+      "difficulty": 3
+    },
+    "young_of_female--snegir": {
+      "prompt": "Как зовут детёныша снегиря?",
+      "promptAudio": "assets/audio/quiz/young_of_female--snegir.mp3",
+      "type": "young_of_female",
+      "cardId": "snegir",
+      "difficulty": 3
+    },
+    "young_of_female--dyatel": {
+      "prompt": "Как зовут детёныша дятла?",
+      "promptAudio": "assets/audio/quiz/young_of_female--dyatel.mp3",
+      "type": "young_of_female",
+      "cardId": "dyatel",
+      "difficulty": 3
+    },
+    "young_of_female--kukushka": {
+      "prompt": "Как зовут детёныша кукушки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kukushka.mp3",
+      "type": "young_of_female",
+      "cardId": "kukushka",
+      "difficulty": 3
+    },
+    "young_of_female--solovey": {
+      "prompt": "Как зовут детёныша соловья?",
+      "promptAudio": "assets/audio/quiz/young_of_female--solovey.mp3",
+      "type": "young_of_female",
+      "cardId": "solovey",
+      "difficulty": 2
+    },
+    "young_of_female--drozd": {
+      "prompt": "Как зовут детёныша дрозда?",
+      "promptAudio": "assets/audio/quiz/young_of_female--drozd.mp3",
+      "type": "young_of_female",
+      "cardId": "drozd",
+      "difficulty": 3
+    },
+    "young_of_female--chizh": {
+      "prompt": "Как зовут детёныша чижа?",
+      "promptAudio": "assets/audio/quiz/young_of_female--chizh.mp3",
+      "type": "young_of_female",
+      "cardId": "chizh",
+      "difficulty": 2
+    },
+    "young_of_female--schegol": {
+      "prompt": "Как зовут детёныша щегла?",
+      "promptAudio": "assets/audio/quiz/young_of_female--schegol.mp3",
+      "type": "young_of_female",
+      "cardId": "schegol",
+      "difficulty": 2
+    },
+    "young_of_female--aist": {
+      "prompt": "Как зовут детёныша аиста?",
+      "promptAudio": "assets/audio/quiz/young_of_female--aist.mp3",
+      "type": "young_of_female",
+      "cardId": "aist",
+      "difficulty": 2
+    },
+    "young_of_female--tsaplya": {
+      "prompt": "Как зовут детёныша цапли?",
+      "promptAudio": "assets/audio/quiz/young_of_female--tsaplya.mp3",
+      "type": "young_of_female",
+      "cardId": "tsaplya",
+      "difficulty": 3
+    },
+    "young_of_female--zhuravl": {
+      "prompt": "Как зовут детёныша журавля?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zhuravl.mp3",
+      "type": "young_of_female",
+      "cardId": "zhuravl",
+      "difficulty": 2
+    },
+    "young_of_female--lebed": {
+      "prompt": "Как зовут детёныша лебёдки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--lebed.mp3",
+      "type": "young_of_female",
+      "cardId": "lebed",
+      "difficulty": 1
+    },
+    "young_of_female--teterev": {
+      "prompt": "Как зовут детёныша тетёрки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--teterev.mp3",
+      "type": "young_of_female",
+      "cardId": "teterev",
+      "difficulty": 3
+    },
+    "young_of_female--gluhar": {
+      "prompt": "Как зовут детёныша глухарки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--gluhar.mp3",
+      "type": "young_of_female",
+      "cardId": "gluhar",
+      "difficulty": 3
+    },
+    "young_of_female--pingvin": {
+      "prompt": "Как зовут детёныша пингвина?",
+      "promptAudio": "assets/audio/quiz/young_of_female--pingvin.mp3",
+      "type": "young_of_female",
+      "cardId": "pingvin",
+      "difficulty": 2
+    },
+    "young_of_female--flamingo": {
+      "prompt": "Как зовут детёныша фламинго?",
+      "promptAudio": "assets/audio/quiz/young_of_female--flamingo.mp3",
+      "type": "young_of_female",
+      "cardId": "flamingo",
+      "difficulty": 3
+    },
+    "young_of_female--pelikan": {
+      "prompt": "Как зовут детёныша пеликана?",
+      "promptAudio": "assets/audio/quiz/young_of_female--pelikan.mp3",
+      "type": "young_of_female",
+      "cardId": "pelikan",
+      "difficulty": 3
+    },
+    "young_of_female--lastochka": {
+      "prompt": "Как зовут детёныша ласточки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--lastochka.mp3",
+      "type": "young_of_female",
+      "cardId": "lastochka",
+      "difficulty": 3
+    },
+    "young_of_female--zyablik": {
+      "prompt": "Как зовут детёныша зяблика?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zyablik.mp3",
+      "type": "young_of_female",
+      "cardId": "zyablik",
+      "difficulty": 3
+    },
+    "young_of_female--zhavoronok": {
+      "prompt": "Как зовут детёныша жаворонка?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zhavoronok.mp3",
+      "type": "young_of_female",
+      "cardId": "zhavoronok",
+      "difficulty": 3
+    },
+    "young_of_female--chayka": {
+      "prompt": "Как зовут детёныша чайки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--chayka.mp3",
+      "type": "young_of_female",
+      "cardId": "chayka",
+      "difficulty": 3
+    },
+    "young_of_female--kit": {
+      "prompt": "Как зовут детёныша кита?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kit.mp3",
+      "type": "young_of_female",
+      "cardId": "kit",
+      "difficulty": 2
+    },
+    "young_of_female--delfin": {
+      "prompt": "Как зовут детёныша дельфина?",
+      "promptAudio": "assets/audio/quiz/young_of_female--delfin.mp3",
+      "type": "young_of_female",
+      "cardId": "delfin",
+      "difficulty": 2
+    },
+    "young_of_female--kosatka": {
+      "prompt": "Как зовут детёныша косатки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kosatka.mp3",
+      "type": "young_of_female",
+      "cardId": "kosatka",
+      "difficulty": 3
+    },
+    "young_of_female--morzh": {
+      "prompt": "Как зовут детёныша моржихи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--morzh.mp3",
+      "type": "young_of_female",
+      "cardId": "morzh",
+      "difficulty": 1
+    },
+    "young_of_female--tyulen": {
+      "prompt": "Как зовут детёныша тюленя?",
+      "promptAudio": "assets/audio/quiz/young_of_female--tyulen.mp3",
+      "type": "young_of_female",
+      "cardId": "tyulen",
+      "difficulty": 2
+    },
+    "young_of_female--morskoy_kotik": {
+      "prompt": "Как зовут детёныша морского котика?",
+      "promptAudio": "assets/audio/quiz/young_of_female--morskoy_kotik.mp3",
+      "type": "young_of_female",
+      "cardId": "morskoy_kotik",
+      "difficulty": 3
+    },
+    "young_of_female--kalan": {
+      "prompt": "Как зовут детёныша калана?",
+      "promptAudio": "assets/audio/quiz/young_of_female--kalan.mp3",
+      "type": "young_of_female",
+      "cardId": "kalan",
+      "difficulty": 3
+    },
+    "young_of_female--schuka": {
+      "prompt": "Как зовут детёныша щуки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--schuka.mp3",
+      "type": "young_of_female",
+      "cardId": "schuka",
+      "difficulty": 3
+    },
+    "young_of_female--som": {
+      "prompt": "Как зовут детёныша сома?",
+      "promptAudio": "assets/audio/quiz/young_of_female--som.mp3",
+      "type": "young_of_female",
+      "cardId": "som",
+      "difficulty": 3
+    },
+    "young_of_female--akula": {
+      "prompt": "Как зовут детёныша акулы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--akula.mp3",
+      "type": "young_of_female",
+      "cardId": "akula",
+      "difficulty": 3
+    },
+    "young_of_female--morskoy_konyok": {
+      "prompt": "Как зовут детёныша морского конька?",
+      "promptAudio": "assets/audio/quiz/young_of_female--morskoy_konyok.mp3",
+      "type": "young_of_female",
+      "cardId": "morskoy_konyok",
+      "difficulty": 3
+    },
+    "young_of_female--krab": {
+      "prompt": "Как зовут детёныша краба?",
+      "promptAudio": "assets/audio/quiz/young_of_female--krab.mp3",
+      "type": "young_of_female",
+      "cardId": "krab",
+      "difficulty": 3
+    },
+    "young_of_female--rak": {
+      "prompt": "Как зовут детёныша рака?",
+      "promptAudio": "assets/audio/quiz/young_of_female--rak.mp3",
+      "type": "young_of_female",
+      "cardId": "rak",
+      "difficulty": 3
+    },
+    "young_of_female--krevetka": {
+      "prompt": "Как зовут детёныша креветки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--krevetka.mp3",
+      "type": "young_of_female",
+      "cardId": "krevetka",
+      "difficulty": 3
+    },
+    "young_of_female--omar": {
+      "prompt": "Как зовут детёныша омара?",
+      "promptAudio": "assets/audio/quiz/young_of_female--omar.mp3",
+      "type": "young_of_female",
+      "cardId": "omar",
+      "difficulty": 3
+    },
+    "young_of_female--osmynog": {
+      "prompt": "Как зовут детёныша осьминога?",
+      "promptAudio": "assets/audio/quiz/young_of_female--osmynog.mp3",
+      "type": "young_of_female",
+      "cardId": "osmynog",
+      "difficulty": 3
+    },
+    "young_of_female--meduza": {
+      "prompt": "Как зовут детёныша медузы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--meduza.mp3",
+      "type": "young_of_female",
+      "cardId": "meduza",
+      "difficulty": 3
+    },
+    "young_of_female--morskaya_zvezda": {
+      "prompt": "Как зовут детёныша морской звезды?",
+      "promptAudio": "assets/audio/quiz/young_of_female--morskaya_zvezda.mp3",
+      "type": "young_of_female",
+      "cardId": "morskaya_zvezda",
+      "difficulty": 3
+    },
+    "young_of_female--krokodil": {
+      "prompt": "Как зовут детёныша крокодила?",
+      "promptAudio": "assets/audio/quiz/young_of_female--krokodil.mp3",
+      "type": "young_of_female",
+      "cardId": "krokodil",
+      "difficulty": 2
+    },
+    "young_of_female--cherepaha": {
+      "prompt": "Как зовут детёныша черепахи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--cherepaha.mp3",
+      "type": "young_of_female",
+      "cardId": "cherepaha",
+      "difficulty": 3
+    },
+    "young_of_female--uzh": {
+      "prompt": "Как зовут детёныша ужа?",
+      "promptAudio": "assets/audio/quiz/young_of_female--uzh.mp3",
+      "type": "young_of_female",
+      "cardId": "uzh",
+      "difficulty": 2
+    },
+    "young_of_female--zmeya": {
+      "prompt": "Как зовут детёныша змеи?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zmeya.mp3",
+      "type": "young_of_female",
+      "cardId": "zmeya",
+      "difficulty": 3
+    },
+    "young_of_female--lyagushka": {
+      "prompt": "Как зовут детёныша лягушки?",
+      "promptAudio": "assets/audio/quiz/young_of_female--lyagushka.mp3",
+      "type": "young_of_female",
+      "cardId": "lyagushka",
+      "difficulty": 3
+    },
+    "young_of_female--zhaba": {
+      "prompt": "Как зовут детёныша жабы?",
+      "promptAudio": "assets/audio/quiz/young_of_female--zhaba.mp3",
+      "type": "young_of_female",
+      "cardId": "zhaba",
+      "difficulty": 3
+    },
+    "young_of_female--triton": {
+      "prompt": "Как зовут детёныша тритона?",
+      "promptAudio": "assets/audio/quiz/young_of_female--triton.mp3",
+      "type": "young_of_female",
+      "cardId": "triton",
+      "difficulty": 3
+    },
+    "young_of_male--korova": {
+      "prompt": "Как зовут детёныша быка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--korova.mp3",
+      "type": "young_of_male",
+      "cardId": "korova",
+      "difficulty": 1
+    },
+    "young_of_male--loshad": {
+      "prompt": "Как зовут детёныша жеребца?",
+      "promptAudio": "assets/audio/quiz/young_of_male--loshad.mp3",
+      "type": "young_of_male",
+      "cardId": "loshad",
+      "difficulty": 1
+    },
+    "young_of_male--svinya": {
+      "prompt": "Как зовут детёныша хряка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--svinya.mp3",
+      "type": "young_of_male",
+      "cardId": "svinya",
+      "difficulty": 1
+    },
+    "young_of_male--ovtsa": {
+      "prompt": "Как зовут детёныша барана?",
+      "promptAudio": "assets/audio/quiz/young_of_male--ovtsa.mp3",
+      "type": "young_of_male",
+      "cardId": "ovtsa",
+      "difficulty": 1
+    },
+    "young_of_male--koza": {
+      "prompt": "Как зовут детёныша козла?",
+      "promptAudio": "assets/audio/quiz/young_of_male--koza.mp3",
+      "type": "young_of_male",
+      "cardId": "koza",
+      "difficulty": 1
+    },
+    "young_of_male--krolik": {
+      "prompt": "Как зовут детёныша кролика?",
+      "promptAudio": "assets/audio/quiz/young_of_male--krolik.mp3",
+      "type": "young_of_male",
+      "cardId": "krolik",
+      "difficulty": 1
+    },
+    "young_of_male--osyol": {
+      "prompt": "Как зовут детёныша осла?",
+      "promptAudio": "assets/audio/quiz/young_of_male--osyol.mp3",
+      "type": "young_of_male",
+      "cardId": "osyol",
+      "difficulty": 1
+    },
+    "young_of_male--verblyud": {
+      "prompt": "Как зовут детёныша верблюда?",
+      "promptAudio": "assets/audio/quiz/young_of_male--verblyud.mp3",
+      "type": "young_of_male",
+      "cardId": "verblyud",
+      "difficulty": 1
+    },
+    "young_of_male--severnyy_olen": {
+      "prompt": "Как зовут детёныша северного оленя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--severnyy_olen.mp3",
+      "type": "young_of_male",
+      "cardId": "severnyy_olen",
+      "difficulty": 3
+    },
+    "young_of_male--buyvol": {
+      "prompt": "Как зовут детёныша буйвола?",
+      "promptAudio": "assets/audio/quiz/young_of_male--buyvol.mp3",
+      "type": "young_of_male",
+      "cardId": "buyvol",
+      "difficulty": 2
+    },
+    "young_of_male--yak": {
+      "prompt": "Кто малыш у яка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--yak.mp3",
+      "type": "young_of_male",
+      "cardId": "yak",
+      "difficulty": 2
+    },
+    "young_of_male--lama": {
+      "prompt": "Кто малыш у ламы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--lama.mp3",
+      "type": "young_of_male",
+      "cardId": "lama",
+      "difficulty": 3
+    },
+    "young_of_male--alpaka": {
+      "prompt": "Кто малыш у альпака?",
+      "promptAudio": "assets/audio/quiz/young_of_male--alpaka.mp3",
+      "type": "young_of_male",
+      "cardId": "alpaka",
+      "difficulty": 3
+    },
+    "young_of_male--sobaka": {
+      "prompt": "Как зовут детёныша пса?",
+      "promptAudio": "assets/audio/quiz/young_of_male--sobaka.mp3",
+      "type": "young_of_male",
+      "cardId": "sobaka",
+      "difficulty": 1
+    },
+    "young_of_male--koshka": {
+      "prompt": "Как зовут детёныша кота?",
+      "promptAudio": "assets/audio/quiz/young_of_male--koshka.mp3",
+      "type": "young_of_male",
+      "cardId": "koshka",
+      "difficulty": 1
+    },
+    "young_of_male--horyok": {
+      "prompt": "Кто малыш у хорька?",
+      "promptAudio": "assets/audio/quiz/young_of_male--horyok.mp3",
+      "type": "young_of_male",
+      "cardId": "horyok",
+      "difficulty": 3
+    },
+    "young_of_male--krysa": {
+      "prompt": "Кто малыш у крысы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--krysa.mp3",
+      "type": "young_of_male",
+      "cardId": "krysa",
+      "difficulty": 3
+    },
+    "young_of_male--mysh": {
+      "prompt": "Кто малыш у мыши?",
+      "promptAudio": "assets/audio/quiz/young_of_male--mysh.mp3",
+      "type": "young_of_male",
+      "cardId": "mysh",
+      "difficulty": 3
+    },
+    "young_of_male--homyak": {
+      "prompt": "Кто малыш у хомяка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--homyak.mp3",
+      "type": "young_of_male",
+      "cardId": "homyak",
+      "difficulty": 3
+    },
+    "young_of_male--morskaya_svinka": {
+      "prompt": "Кто малыш у морской свинки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--morskaya_svinka.mp3",
+      "type": "young_of_male",
+      "cardId": "morskaya_svinka",
+      "difficulty": 3
+    },
+    "young_of_male--shinshilla": {
+      "prompt": "Кто малыш у шиншиллы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--shinshilla.mp3",
+      "type": "young_of_male",
+      "cardId": "shinshilla",
+      "difficulty": 3
+    },
+    "young_of_male--pchela": {
+      "prompt": "Как зовут детёныша трутня?",
+      "promptAudio": "assets/audio/quiz/young_of_male--pchela.mp3",
+      "type": "young_of_male",
+      "cardId": "pchela",
+      "difficulty": 3
+    },
+    "young_of_male--volk": {
+      "prompt": "Как зовут детёныша волка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--volk.mp3",
+      "type": "young_of_male",
+      "cardId": "volk",
+      "difficulty": 1
+    },
+    "young_of_male--lisa": {
+      "prompt": "Как зовут детёныша лиса?",
+      "promptAudio": "assets/audio/quiz/young_of_male--lisa.mp3",
+      "type": "young_of_male",
+      "cardId": "lisa",
+      "difficulty": 1
+    },
+    "young_of_male--medved": {
+      "prompt": "Как зовут детёныша медведя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--medved.mp3",
+      "type": "young_of_male",
+      "cardId": "medved",
+      "difficulty": 1
+    },
+    "young_of_male--belyy_medved": {
+      "prompt": "Как зовут детёныша белого медведя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--belyy_medved.mp3",
+      "type": "young_of_male",
+      "cardId": "belyy_medved",
+      "difficulty": 2
+    },
+    "young_of_male--rys": {
+      "prompt": "Кто малыш у рыси?",
+      "promptAudio": "assets/audio/quiz/young_of_male--rys.mp3",
+      "type": "young_of_male",
+      "cardId": "rys",
+      "difficulty": 3
+    },
+    "young_of_male--zayats": {
+      "prompt": "Как зовут детёныша зайца?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zayats.mp3",
+      "type": "young_of_male",
+      "cardId": "zayats",
+      "difficulty": 1
+    },
+    "young_of_male--yozh": {
+      "prompt": "Как зовут детёныша ежа?",
+      "promptAudio": "assets/audio/quiz/young_of_male--yozh.mp3",
+      "type": "young_of_male",
+      "cardId": "yozh",
+      "difficulty": 1
+    },
+    "young_of_male--belka": {
+      "prompt": "Кто малыш у белки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--belka.mp3",
+      "type": "young_of_male",
+      "cardId": "belka",
+      "difficulty": 1
+    },
+    "young_of_male--los": {
+      "prompt": "Как зовут детёныша лося?",
+      "promptAudio": "assets/audio/quiz/young_of_male--los.mp3",
+      "type": "young_of_male",
+      "cardId": "los",
+      "difficulty": 1
+    },
+    "young_of_male--olen": {
+      "prompt": "Как зовут детёныша оленя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--olen.mp3",
+      "type": "young_of_male",
+      "cardId": "olen",
+      "difficulty": 1
+    },
+    "young_of_male--kosulya": {
+      "prompt": "Кто малыш у косули?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kosulya.mp3",
+      "type": "young_of_male",
+      "cardId": "kosulya",
+      "difficulty": 3
+    },
+    "young_of_male--kaban": {
+      "prompt": "Кто малыш у кабана?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kaban.mp3",
+      "type": "young_of_male",
+      "cardId": "kaban",
+      "difficulty": 2
+    },
+    "young_of_male--bobr": {
+      "prompt": "Кто малыш у бобра?",
+      "promptAudio": "assets/audio/quiz/young_of_male--bobr.mp3",
+      "type": "young_of_male",
+      "cardId": "bobr",
+      "difficulty": 2
+    },
+    "young_of_male--barsuk": {
+      "prompt": "Кто малыш у барсука?",
+      "promptAudio": "assets/audio/quiz/young_of_male--barsuk.mp3",
+      "type": "young_of_male",
+      "cardId": "barsuk",
+      "difficulty": 2
+    },
+    "young_of_male--sobol": {
+      "prompt": "Кто малыш у соболя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--sobol.mp3",
+      "type": "young_of_male",
+      "cardId": "sobol",
+      "difficulty": 3
+    },
+    "young_of_male--kunica": {
+      "prompt": "Кто малыш у куницы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kunica.mp3",
+      "type": "young_of_male",
+      "cardId": "kunica",
+      "difficulty": 3
+    },
+    "young_of_male--vydra": {
+      "prompt": "Кто малыш у выдры?",
+      "promptAudio": "assets/audio/quiz/young_of_male--vydra.mp3",
+      "type": "young_of_male",
+      "cardId": "vydra",
+      "difficulty": 3
+    },
+    "young_of_male--pesets": {
+      "prompt": "Кто малыш у песца?",
+      "promptAudio": "assets/audio/quiz/young_of_male--pesets.mp3",
+      "type": "young_of_male",
+      "cardId": "pesets",
+      "difficulty": 3
+    },
+    "young_of_male--enot": {
+      "prompt": "Кто малыш у енота?",
+      "promptAudio": "assets/audio/quiz/young_of_male--enot.mp3",
+      "type": "young_of_male",
+      "cardId": "enot",
+      "difficulty": 3
+    },
+    "young_of_male--krot": {
+      "prompt": "Кто малыш у крота?",
+      "promptAudio": "assets/audio/quiz/young_of_male--krot.mp3",
+      "type": "young_of_male",
+      "cardId": "krot",
+      "difficulty": 3
+    },
+    "young_of_male--surok": {
+      "prompt": "Кто малыш у сурка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--surok.mp3",
+      "type": "young_of_male",
+      "cardId": "surok",
+      "difficulty": 3
+    },
+    "young_of_male--suslik": {
+      "prompt": "Кто малыш у суслика?",
+      "promptAudio": "assets/audio/quiz/young_of_male--suslik.mp3",
+      "type": "young_of_male",
+      "cardId": "suslik",
+      "difficulty": 3
+    },
+    "young_of_male--burunduk": {
+      "prompt": "Кто малыш у бурундука?",
+      "promptAudio": "assets/audio/quiz/young_of_male--burunduk.mp3",
+      "type": "young_of_male",
+      "cardId": "burunduk",
+      "difficulty": 3
+    },
+    "young_of_male--dikobraz": {
+      "prompt": "Кто малыш у дикобраза?",
+      "promptAudio": "assets/audio/quiz/young_of_male--dikobraz.mp3",
+      "type": "young_of_male",
+      "cardId": "dikobraz",
+      "difficulty": 3
+    },
+    "young_of_male--letuchaya_mysh": {
+      "prompt": "Кто малыш у летучей мыши?",
+      "promptAudio": "assets/audio/quiz/young_of_male--letuchaya_mysh.mp3",
+      "type": "young_of_male",
+      "cardId": "letuchaya_mysh",
+      "difficulty": 3
+    },
+    "young_of_male--lev": {
+      "prompt": "Как зовут детёныша льва?",
+      "promptAudio": "assets/audio/quiz/young_of_male--lev.mp3",
+      "type": "young_of_male",
+      "cardId": "lev",
+      "difficulty": 1
+    },
+    "young_of_male--tigr": {
+      "prompt": "Как зовут детёныша тигра?",
+      "promptAudio": "assets/audio/quiz/young_of_male--tigr.mp3",
+      "type": "young_of_male",
+      "cardId": "tigr",
+      "difficulty": 1
+    },
+    "young_of_male--leopard": {
+      "prompt": "Кто малыш у леопарда?",
+      "promptAudio": "assets/audio/quiz/young_of_male--leopard.mp3",
+      "type": "young_of_male",
+      "cardId": "leopard",
+      "difficulty": 3
+    },
+    "young_of_male--gepard": {
+      "prompt": "Кто малыш у гепарда?",
+      "promptAudio": "assets/audio/quiz/young_of_male--gepard.mp3",
+      "type": "young_of_male",
+      "cardId": "gepard",
+      "difficulty": 3
+    },
+    "young_of_male--puma": {
+      "prompt": "Кто малыш у пумы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--puma.mp3",
+      "type": "young_of_male",
+      "cardId": "puma",
+      "difficulty": 3
+    },
+    "young_of_male--shakal": {
+      "prompt": "Кто малыш у шакала?",
+      "promptAudio": "assets/audio/quiz/young_of_male--shakal.mp3",
+      "type": "young_of_male",
+      "cardId": "shakal",
+      "difficulty": 3
+    },
+    "young_of_male--giena": {
+      "prompt": "Кто малыш у гиены?",
+      "promptAudio": "assets/audio/quiz/young_of_male--giena.mp3",
+      "type": "young_of_male",
+      "cardId": "giena",
+      "difficulty": 3
+    },
+    "young_of_male--slon": {
+      "prompt": "Как зовут детёныша слона?",
+      "promptAudio": "assets/audio/quiz/young_of_male--slon.mp3",
+      "type": "young_of_male",
+      "cardId": "slon",
+      "difficulty": 1
+    },
+    "young_of_male--nosorog": {
+      "prompt": "Кто малыш у носорога?",
+      "promptAudio": "assets/audio/quiz/young_of_male--nosorog.mp3",
+      "type": "young_of_male",
+      "cardId": "nosorog",
+      "difficulty": 3
+    },
+    "young_of_male--begemot": {
+      "prompt": "Кто малыш у бегемота?",
+      "promptAudio": "assets/audio/quiz/young_of_male--begemot.mp3",
+      "type": "young_of_male",
+      "cardId": "begemot",
+      "difficulty": 3
+    },
+    "young_of_male--zhiraf": {
+      "prompt": "Кто малыш у жирафа?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zhiraf.mp3",
+      "type": "young_of_male",
+      "cardId": "zhiraf",
+      "difficulty": 2
+    },
+    "young_of_male--zebra": {
+      "prompt": "Кто малыш у зебры?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zebra.mp3",
+      "type": "young_of_male",
+      "cardId": "zebra",
+      "difficulty": 3
+    },
+    "young_of_male--kenguru": {
+      "prompt": "Кто малыш у кенгуру?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kenguru.mp3",
+      "type": "young_of_male",
+      "cardId": "kenguru",
+      "difficulty": 2
+    },
+    "young_of_male--koala": {
+      "prompt": "Кто малыш у коалы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--koala.mp3",
+      "type": "young_of_male",
+      "cardId": "koala",
+      "difficulty": 3
+    },
+    "young_of_male--obizyana": {
+      "prompt": "Кто малыш у обезьяны?",
+      "promptAudio": "assets/audio/quiz/young_of_male--obizyana.mp3",
+      "type": "young_of_male",
+      "cardId": "obizyana",
+      "difficulty": 3
+    },
+    "young_of_male--panda": {
+      "prompt": "Кто малыш у панды?",
+      "promptAudio": "assets/audio/quiz/young_of_male--panda.mp3",
+      "type": "young_of_male",
+      "cardId": "panda",
+      "difficulty": 3
+    },
+    "young_of_male--saygak": {
+      "prompt": "Кто малыш у сайгака?",
+      "promptAudio": "assets/audio/quiz/young_of_male--saygak.mp3",
+      "type": "young_of_male",
+      "cardId": "saygak",
+      "difficulty": 2
+    },
+    "young_of_male--zubr": {
+      "prompt": "Кто малыш у зубра?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zubr.mp3",
+      "type": "young_of_male",
+      "cardId": "zubr",
+      "difficulty": 3
+    },
+    "young_of_male--bizon": {
+      "prompt": "Кто малыш у бизона?",
+      "promptAudio": "assets/audio/quiz/young_of_male--bizon.mp3",
+      "type": "young_of_male",
+      "cardId": "bizon",
+      "difficulty": 3
+    },
+    "young_of_male--kurica": {
+      "prompt": "Как зовут детёныша петуха?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kurica.mp3",
+      "type": "young_of_male",
+      "cardId": "kurica",
+      "difficulty": 1
+    },
+    "young_of_male--utka": {
+      "prompt": "Как зовут детёныша селезня?",
+      "promptAudio": "assets/audio/quiz/young_of_male--utka.mp3",
+      "type": "young_of_male",
+      "cardId": "utka",
+      "difficulty": 1
+    },
+    "young_of_male--gus": {
+      "prompt": "Как зовут детёныша гуся?",
+      "promptAudio": "assets/audio/quiz/young_of_male--gus.mp3",
+      "type": "young_of_male",
+      "cardId": "gus",
+      "difficulty": 1
+    },
+    "young_of_male--indeyka": {
+      "prompt": "Как зовут детёныша индюка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--indeyka.mp3",
+      "type": "young_of_male",
+      "cardId": "indeyka",
+      "difficulty": 1
+    },
+    "young_of_male--perepyolka": {
+      "prompt": "Как зовут детёныша перепела?",
+      "promptAudio": "assets/audio/quiz/young_of_male--perepyolka.mp3",
+      "type": "young_of_male",
+      "cardId": "perepyolka",
+      "difficulty": 2
+    },
+    "young_of_male--fazan": {
+      "prompt": "Как зовут детёныша фазана?",
+      "promptAudio": "assets/audio/quiz/young_of_male--fazan.mp3",
+      "type": "young_of_male",
+      "cardId": "fazan",
+      "difficulty": 2
+    },
+    "young_of_male--pavlin": {
+      "prompt": "Как зовут детёныша павлина?",
+      "promptAudio": "assets/audio/quiz/young_of_male--pavlin.mp3",
+      "type": "young_of_male",
+      "cardId": "pavlin",
+      "difficulty": 2
+    },
+    "young_of_male--golub": {
+      "prompt": "Как зовут детёныша голубя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--golub.mp3",
+      "type": "young_of_male",
+      "cardId": "golub",
+      "difficulty": 1
+    },
+    "young_of_male--cesarka": {
+      "prompt": "Кто малыш у цесарки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--cesarka.mp3",
+      "type": "young_of_male",
+      "cardId": "cesarka",
+      "difficulty": 3
+    },
+    "young_of_male--kanareyka": {
+      "prompt": "Кто малыш у канарейки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kanareyka.mp3",
+      "type": "young_of_male",
+      "cardId": "kanareyka",
+      "difficulty": 3
+    },
+    "young_of_male--volnistyy_popugay": {
+      "prompt": "Кто малыш у попугая?",
+      "promptAudio": "assets/audio/quiz/young_of_male--volnistyy_popugay.mp3",
+      "type": "young_of_male",
+      "cardId": "volnistyy_popugay",
+      "difficulty": 3
+    },
+    "young_of_male--straus": {
+      "prompt": "Кто малыш у страуса?",
+      "promptAudio": "assets/audio/quiz/young_of_male--straus.mp3",
+      "type": "young_of_male",
+      "cardId": "straus",
+      "difficulty": 2
+    },
+    "young_of_male--oryol": {
+      "prompt": "Как зовут детёныша орла?",
+      "promptAudio": "assets/audio/quiz/young_of_male--oryol.mp3",
+      "type": "young_of_male",
+      "cardId": "oryol",
+      "difficulty": 1
+    },
+    "young_of_male--sokol": {
+      "prompt": "Кто малыш у сокола?",
+      "promptAudio": "assets/audio/quiz/young_of_male--sokol.mp3",
+      "type": "young_of_male",
+      "cardId": "sokol",
+      "difficulty": 2
+    },
+    "young_of_male--yastreb": {
+      "prompt": "Кто малыш у ястреба?",
+      "promptAudio": "assets/audio/quiz/young_of_male--yastreb.mp3",
+      "type": "young_of_male",
+      "cardId": "yastreb",
+      "difficulty": 2
+    },
+    "young_of_male--filin": {
+      "prompt": "Кто малыш у филина?",
+      "promptAudio": "assets/audio/quiz/young_of_male--filin.mp3",
+      "type": "young_of_male",
+      "cardId": "filin",
+      "difficulty": 2
+    },
+    "young_of_male--sova": {
+      "prompt": "Кто малыш у совы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--sova.mp3",
+      "type": "young_of_male",
+      "cardId": "sova",
+      "difficulty": 3
+    },
+    "young_of_male--voron": {
+      "prompt": "Кто малыш у ворона?",
+      "promptAudio": "assets/audio/quiz/young_of_male--voron.mp3",
+      "type": "young_of_male",
+      "cardId": "voron",
+      "difficulty": 2
+    },
+    "young_of_male--vorona": {
+      "prompt": "Кто малыш у вороны?",
+      "promptAudio": "assets/audio/quiz/young_of_male--vorona.mp3",
+      "type": "young_of_male",
+      "cardId": "vorona",
+      "difficulty": 3
+    },
+    "young_of_male--soroka": {
+      "prompt": "Кто малыш у сороки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--soroka.mp3",
+      "type": "young_of_male",
+      "cardId": "soroka",
+      "difficulty": 3
+    },
+    "young_of_male--galka": {
+      "prompt": "Кто малыш у галки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--galka.mp3",
+      "type": "young_of_male",
+      "cardId": "galka",
+      "difficulty": 3
+    },
+    "young_of_male--grach": {
+      "prompt": "Кто малыш у грача?",
+      "promptAudio": "assets/audio/quiz/young_of_male--grach.mp3",
+      "type": "young_of_male",
+      "cardId": "grach",
+      "difficulty": 2
+    },
+    "young_of_male--skvorec": {
+      "prompt": "Кто малыш у скворца?",
+      "promptAudio": "assets/audio/quiz/young_of_male--skvorec.mp3",
+      "type": "young_of_male",
+      "cardId": "skvorec",
+      "difficulty": 3
+    },
+    "young_of_male--vorobey": {
+      "prompt": "Кто малыш у воробья?",
+      "promptAudio": "assets/audio/quiz/young_of_male--vorobey.mp3",
+      "type": "young_of_male",
+      "cardId": "vorobey",
+      "difficulty": 2
+    },
+    "young_of_male--sinica": {
+      "prompt": "Кто малыш у синицы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--sinica.mp3",
+      "type": "young_of_male",
+      "cardId": "sinica",
+      "difficulty": 3
+    },
+    "young_of_male--snegir": {
+      "prompt": "Кто малыш у снегиря?",
+      "promptAudio": "assets/audio/quiz/young_of_male--snegir.mp3",
+      "type": "young_of_male",
+      "cardId": "snegir",
+      "difficulty": 3
+    },
+    "young_of_male--dyatel": {
+      "prompt": "Кто малыш у дятла?",
+      "promptAudio": "assets/audio/quiz/young_of_male--dyatel.mp3",
+      "type": "young_of_male",
+      "cardId": "dyatel",
+      "difficulty": 3
+    },
+    "young_of_male--kukushka": {
+      "prompt": "Кто малыш у кукушки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kukushka.mp3",
+      "type": "young_of_male",
+      "cardId": "kukushka",
+      "difficulty": 3
+    },
+    "young_of_male--solovey": {
+      "prompt": "Кто малыш у соловья?",
+      "promptAudio": "assets/audio/quiz/young_of_male--solovey.mp3",
+      "type": "young_of_male",
+      "cardId": "solovey",
+      "difficulty": 2
+    },
+    "young_of_male--drozd": {
+      "prompt": "Кто малыш у дрозда?",
+      "promptAudio": "assets/audio/quiz/young_of_male--drozd.mp3",
+      "type": "young_of_male",
+      "cardId": "drozd",
+      "difficulty": 3
+    },
+    "young_of_male--chizh": {
+      "prompt": "Кто малыш у чижа?",
+      "promptAudio": "assets/audio/quiz/young_of_male--chizh.mp3",
+      "type": "young_of_male",
+      "cardId": "chizh",
+      "difficulty": 2
+    },
+    "young_of_male--schegol": {
+      "prompt": "Кто малыш у щегла?",
+      "promptAudio": "assets/audio/quiz/young_of_male--schegol.mp3",
+      "type": "young_of_male",
+      "cardId": "schegol",
+      "difficulty": 2
+    },
+    "young_of_male--aist": {
+      "prompt": "Кто малыш у аиста?",
+      "promptAudio": "assets/audio/quiz/young_of_male--aist.mp3",
+      "type": "young_of_male",
+      "cardId": "aist",
+      "difficulty": 2
+    },
+    "young_of_male--tsaplya": {
+      "prompt": "Кто малыш у цапли?",
+      "promptAudio": "assets/audio/quiz/young_of_male--tsaplya.mp3",
+      "type": "young_of_male",
+      "cardId": "tsaplya",
+      "difficulty": 3
+    },
+    "young_of_male--zhuravl": {
+      "prompt": "Кто малыш у журавля?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zhuravl.mp3",
+      "type": "young_of_male",
+      "cardId": "zhuravl",
+      "difficulty": 2
+    },
+    "young_of_male--lebed": {
+      "prompt": "Как зовут детёныша лебедя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--lebed.mp3",
+      "type": "young_of_male",
+      "cardId": "lebed",
+      "difficulty": 1
+    },
+    "young_of_male--teterev": {
+      "prompt": "Как зовут детёныша тетерева?",
+      "promptAudio": "assets/audio/quiz/young_of_male--teterev.mp3",
+      "type": "young_of_male",
+      "cardId": "teterev",
+      "difficulty": 3
+    },
+    "young_of_male--gluhar": {
+      "prompt": "Как зовут детёныша глухаря?",
+      "promptAudio": "assets/audio/quiz/young_of_male--gluhar.mp3",
+      "type": "young_of_male",
+      "cardId": "gluhar",
+      "difficulty": 3
+    },
+    "young_of_male--pingvin": {
+      "prompt": "Кто малыш у пингвина?",
+      "promptAudio": "assets/audio/quiz/young_of_male--pingvin.mp3",
+      "type": "young_of_male",
+      "cardId": "pingvin",
+      "difficulty": 2
+    },
+    "young_of_male--flamingo": {
+      "prompt": "Кто малыш у фламинго?",
+      "promptAudio": "assets/audio/quiz/young_of_male--flamingo.mp3",
+      "type": "young_of_male",
+      "cardId": "flamingo",
+      "difficulty": 3
+    },
+    "young_of_male--pelikan": {
+      "prompt": "Кто малыш у пеликана?",
+      "promptAudio": "assets/audio/quiz/young_of_male--pelikan.mp3",
+      "type": "young_of_male",
+      "cardId": "pelikan",
+      "difficulty": 3
+    },
+    "young_of_male--lastochka": {
+      "prompt": "Кто малыш у ласточки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--lastochka.mp3",
+      "type": "young_of_male",
+      "cardId": "lastochka",
+      "difficulty": 3
+    },
+    "young_of_male--zyablik": {
+      "prompt": "Кто малыш у зяблика?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zyablik.mp3",
+      "type": "young_of_male",
+      "cardId": "zyablik",
+      "difficulty": 3
+    },
+    "young_of_male--zhavoronok": {
+      "prompt": "Кто малыш у жаворонка?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zhavoronok.mp3",
+      "type": "young_of_male",
+      "cardId": "zhavoronok",
+      "difficulty": 3
+    },
+    "young_of_male--chayka": {
+      "prompt": "Кто малыш у чайки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--chayka.mp3",
+      "type": "young_of_male",
+      "cardId": "chayka",
+      "difficulty": 3
+    },
+    "young_of_male--kit": {
+      "prompt": "Кто малыш у кита?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kit.mp3",
+      "type": "young_of_male",
+      "cardId": "kit",
+      "difficulty": 2
+    },
+    "young_of_male--delfin": {
+      "prompt": "Кто малыш у дельфина?",
+      "promptAudio": "assets/audio/quiz/young_of_male--delfin.mp3",
+      "type": "young_of_male",
+      "cardId": "delfin",
+      "difficulty": 2
+    },
+    "young_of_male--kosatka": {
+      "prompt": "Кто малыш у косатки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kosatka.mp3",
+      "type": "young_of_male",
+      "cardId": "kosatka",
+      "difficulty": 3
+    },
+    "young_of_male--morzh": {
+      "prompt": "Как зовут детёныша моржа?",
+      "promptAudio": "assets/audio/quiz/young_of_male--morzh.mp3",
+      "type": "young_of_male",
+      "cardId": "morzh",
+      "difficulty": 1
+    },
+    "young_of_male--tyulen": {
+      "prompt": "Кто малыш у тюленя?",
+      "promptAudio": "assets/audio/quiz/young_of_male--tyulen.mp3",
+      "type": "young_of_male",
+      "cardId": "tyulen",
+      "difficulty": 2
+    },
+    "young_of_male--morskoy_kotik": {
+      "prompt": "Кто малыш у морского котика?",
+      "promptAudio": "assets/audio/quiz/young_of_male--morskoy_kotik.mp3",
+      "type": "young_of_male",
+      "cardId": "morskoy_kotik",
+      "difficulty": 3
+    },
+    "young_of_male--kalan": {
+      "prompt": "Кто малыш у калана?",
+      "promptAudio": "assets/audio/quiz/young_of_male--kalan.mp3",
+      "type": "young_of_male",
+      "cardId": "kalan",
+      "difficulty": 3
+    },
+    "young_of_male--schuka": {
+      "prompt": "Кто малыш у щуки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--schuka.mp3",
+      "type": "young_of_male",
+      "cardId": "schuka",
+      "difficulty": 3
+    },
+    "young_of_male--som": {
+      "prompt": "Кто малыш у сома?",
+      "promptAudio": "assets/audio/quiz/young_of_male--som.mp3",
+      "type": "young_of_male",
+      "cardId": "som",
+      "difficulty": 3
+    },
+    "young_of_male--akula": {
+      "prompt": "Кто малыш у акулы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--akula.mp3",
+      "type": "young_of_male",
+      "cardId": "akula",
+      "difficulty": 3
+    },
+    "young_of_male--morskoy_konyok": {
+      "prompt": "Кто малыш у морского конька?",
+      "promptAudio": "assets/audio/quiz/young_of_male--morskoy_konyok.mp3",
+      "type": "young_of_male",
+      "cardId": "morskoy_konyok",
+      "difficulty": 3
+    },
+    "young_of_male--krab": {
+      "prompt": "Кто малыш у краба?",
+      "promptAudio": "assets/audio/quiz/young_of_male--krab.mp3",
+      "type": "young_of_male",
+      "cardId": "krab",
+      "difficulty": 3
+    },
+    "young_of_male--rak": {
+      "prompt": "Кто малыш у рака?",
+      "promptAudio": "assets/audio/quiz/young_of_male--rak.mp3",
+      "type": "young_of_male",
+      "cardId": "rak",
+      "difficulty": 3
+    },
+    "young_of_male--krevetka": {
+      "prompt": "Кто малыш у креветки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--krevetka.mp3",
+      "type": "young_of_male",
+      "cardId": "krevetka",
+      "difficulty": 3
+    },
+    "young_of_male--omar": {
+      "prompt": "Кто малыш у омара?",
+      "promptAudio": "assets/audio/quiz/young_of_male--omar.mp3",
+      "type": "young_of_male",
+      "cardId": "omar",
+      "difficulty": 3
+    },
+    "young_of_male--osmynog": {
+      "prompt": "Кто малыш у осьминога?",
+      "promptAudio": "assets/audio/quiz/young_of_male--osmynog.mp3",
+      "type": "young_of_male",
+      "cardId": "osmynog",
+      "difficulty": 3
+    },
+    "young_of_male--meduza": {
+      "prompt": "Кто малыш у медузы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--meduza.mp3",
+      "type": "young_of_male",
+      "cardId": "meduza",
+      "difficulty": 3
+    },
+    "young_of_male--morskaya_zvezda": {
+      "prompt": "Кто малыш у морской звезды?",
+      "promptAudio": "assets/audio/quiz/young_of_male--morskaya_zvezda.mp3",
+      "type": "young_of_male",
+      "cardId": "morskaya_zvezda",
+      "difficulty": 3
+    },
+    "young_of_male--krokodil": {
+      "prompt": "Кто малыш у крокодила?",
+      "promptAudio": "assets/audio/quiz/young_of_male--krokodil.mp3",
+      "type": "young_of_male",
+      "cardId": "krokodil",
+      "difficulty": 2
+    },
+    "young_of_male--cherepaha": {
+      "prompt": "Кто малыш у черепахи?",
+      "promptAudio": "assets/audio/quiz/young_of_male--cherepaha.mp3",
+      "type": "young_of_male",
+      "cardId": "cherepaha",
+      "difficulty": 3
+    },
+    "young_of_male--uzh": {
+      "prompt": "Кто малыш у ужа?",
+      "promptAudio": "assets/audio/quiz/young_of_male--uzh.mp3",
+      "type": "young_of_male",
+      "cardId": "uzh",
+      "difficulty": 2
+    },
+    "young_of_male--zmeya": {
+      "prompt": "Кто малыш у змеи?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zmeya.mp3",
+      "type": "young_of_male",
+      "cardId": "zmeya",
+      "difficulty": 3
+    },
+    "young_of_male--lyagushka": {
+      "prompt": "Кто малыш у лягушки?",
+      "promptAudio": "assets/audio/quiz/young_of_male--lyagushka.mp3",
+      "type": "young_of_male",
+      "cardId": "lyagushka",
+      "difficulty": 3
+    },
+    "young_of_male--zhaba": {
+      "prompt": "Кто малыш у жабы?",
+      "promptAudio": "assets/audio/quiz/young_of_male--zhaba.mp3",
+      "type": "young_of_male",
+      "cardId": "zhaba",
+      "difficulty": 3
+    },
+    "young_of_male--triton": {
+      "prompt": "Кто малыш у тритона?",
+      "promptAudio": "assets/audio/quiz/young_of_male--triton.mp3",
+      "type": "young_of_male",
+      "cardId": "triton",
+      "difficulty": 3
+    },
+    "male_of_female--korova": {
+      "prompt": "Кто самец у коровы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--korova.mp3",
+      "type": "male_of_female",
+      "cardId": "korova",
+      "difficulty": 1
+    },
+    "male_of_female--loshad": {
+      "prompt": "Кто самец у кобылы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--loshad.mp3",
+      "type": "male_of_female",
+      "cardId": "loshad",
+      "difficulty": 1
+    },
+    "male_of_female--svinya": {
+      "prompt": "Кто самец у свиньи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--svinya.mp3",
+      "type": "male_of_female",
+      "cardId": "svinya",
+      "difficulty": 1
+    },
+    "male_of_female--ovtsa": {
+      "prompt": "Кто самец у овцы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--ovtsa.mp3",
+      "type": "male_of_female",
+      "cardId": "ovtsa",
+      "difficulty": 1
+    },
+    "male_of_female--koza": {
+      "prompt": "Кто самец у козы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--koza.mp3",
+      "type": "male_of_female",
+      "cardId": "koza",
+      "difficulty": 1
+    },
+    "male_of_female--krolik": {
+      "prompt": "Кто самец у крольчихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--krolik.mp3",
+      "type": "male_of_female",
+      "cardId": "krolik",
+      "difficulty": 1
+    },
+    "male_of_female--osyol": {
+      "prompt": "Кто самец у ослицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--osyol.mp3",
+      "type": "male_of_female",
+      "cardId": "osyol",
+      "difficulty": 1
+    },
+    "male_of_female--verblyud": {
+      "prompt": "Кто самец у верблюдицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--verblyud.mp3",
+      "type": "male_of_female",
+      "cardId": "verblyud",
+      "difficulty": 1
+    },
+    "male_of_female--severnyy_olen": {
+      "prompt": "Кто самец у важенки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--severnyy_olen.mp3",
+      "type": "male_of_female",
+      "cardId": "severnyy_olen",
+      "difficulty": 3
+    },
+    "male_of_female--buyvol": {
+      "prompt": "Кто самец у буйволицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--buyvol.mp3",
+      "type": "male_of_female",
+      "cardId": "buyvol",
+      "difficulty": 2
+    },
+    "male_of_female--yak": {
+      "prompt": "Кто самец у яка?",
+      "promptAudio": "assets/audio/quiz/male_of_female--yak.mp3",
+      "type": "male_of_female",
+      "cardId": "yak",
+      "difficulty": 2
+    },
+    "male_of_female--lama": {
+      "prompt": "Кто самец у ламы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--lama.mp3",
+      "type": "male_of_female",
+      "cardId": "lama",
+      "difficulty": 3
+    },
+    "male_of_female--alpaka": {
+      "prompt": "Кто самец у альпака?",
+      "promptAudio": "assets/audio/quiz/male_of_female--alpaka.mp3",
+      "type": "male_of_female",
+      "cardId": "alpaka",
+      "difficulty": 3
+    },
+    "male_of_female--sobaka": {
+      "prompt": "Кто самец у собаки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--sobaka.mp3",
+      "type": "male_of_female",
+      "cardId": "sobaka",
+      "difficulty": 1
+    },
+    "male_of_female--koshka": {
+      "prompt": "Кто самец у кошки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--koshka.mp3",
+      "type": "male_of_female",
+      "cardId": "koshka",
+      "difficulty": 1
+    },
+    "male_of_female--horyok": {
+      "prompt": "Кто самец у хорька?",
+      "promptAudio": "assets/audio/quiz/male_of_female--horyok.mp3",
+      "type": "male_of_female",
+      "cardId": "horyok",
+      "difficulty": 3
+    },
+    "male_of_female--krysa": {
+      "prompt": "Кто самец у крысы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--krysa.mp3",
+      "type": "male_of_female",
+      "cardId": "krysa",
+      "difficulty": 3
+    },
+    "male_of_female--mysh": {
+      "prompt": "Кто самец у мыши?",
+      "promptAudio": "assets/audio/quiz/male_of_female--mysh.mp3",
+      "type": "male_of_female",
+      "cardId": "mysh",
+      "difficulty": 3
+    },
+    "male_of_female--homyak": {
+      "prompt": "Кто самец у хомяка?",
+      "promptAudio": "assets/audio/quiz/male_of_female--homyak.mp3",
+      "type": "male_of_female",
+      "cardId": "homyak",
+      "difficulty": 3
+    },
+    "male_of_female--morskaya_svinka": {
+      "prompt": "Кто самец у морской свинки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--morskaya_svinka.mp3",
+      "type": "male_of_female",
+      "cardId": "morskaya_svinka",
+      "difficulty": 3
+    },
+    "male_of_female--shinshilla": {
+      "prompt": "Кто самец у шиншиллы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--shinshilla.mp3",
+      "type": "male_of_female",
+      "cardId": "shinshilla",
+      "difficulty": 3
+    },
+    "male_of_female--pchela": {
+      "prompt": "Кто самец у матки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--pchela.mp3",
+      "type": "male_of_female",
+      "cardId": "pchela",
+      "difficulty": 3
+    },
+    "male_of_female--volk": {
+      "prompt": "Кто самец у волчицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--volk.mp3",
+      "type": "male_of_female",
+      "cardId": "volk",
+      "difficulty": 1
+    },
+    "male_of_female--lisa": {
+      "prompt": "Кто самец у лисы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--lisa.mp3",
+      "type": "male_of_female",
+      "cardId": "lisa",
+      "difficulty": 1
+    },
+    "male_of_female--medved": {
+      "prompt": "Кто самец у медведицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--medved.mp3",
+      "type": "male_of_female",
+      "cardId": "medved",
+      "difficulty": 1
+    },
+    "male_of_female--belyy_medved": {
+      "prompt": "Кто самец у белой медведицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--belyy_medved.mp3",
+      "type": "male_of_female",
+      "cardId": "belyy_medved",
+      "difficulty": 2
+    },
+    "male_of_female--rys": {
+      "prompt": "Кто самец у рыси?",
+      "promptAudio": "assets/audio/quiz/male_of_female--rys.mp3",
+      "type": "male_of_female",
+      "cardId": "rys",
+      "difficulty": 3
+    },
+    "male_of_female--zayats": {
+      "prompt": "Кто самец у зайчихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zayats.mp3",
+      "type": "male_of_female",
+      "cardId": "zayats",
+      "difficulty": 1
+    },
+    "male_of_female--yozh": {
+      "prompt": "Кто самец у ежихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--yozh.mp3",
+      "type": "male_of_female",
+      "cardId": "yozh",
+      "difficulty": 1
+    },
+    "male_of_female--belka": {
+      "prompt": "Кто самец у белки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--belka.mp3",
+      "type": "male_of_female",
+      "cardId": "belka",
+      "difficulty": 1
+    },
+    "male_of_female--los": {
+      "prompt": "Кто самец у лосихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--los.mp3",
+      "type": "male_of_female",
+      "cardId": "los",
+      "difficulty": 1
+    },
+    "male_of_female--olen": {
+      "prompt": "Кто самец у оленихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--olen.mp3",
+      "type": "male_of_female",
+      "cardId": "olen",
+      "difficulty": 1
+    },
+    "male_of_female--kosulya": {
+      "prompt": "Кто самец у косули?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kosulya.mp3",
+      "type": "male_of_female",
+      "cardId": "kosulya",
+      "difficulty": 3
+    },
+    "male_of_female--kaban": {
+      "prompt": "Кто самец у кабана?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kaban.mp3",
+      "type": "male_of_female",
+      "cardId": "kaban",
+      "difficulty": 2
+    },
+    "male_of_female--bobr": {
+      "prompt": "Кто самец у бобра?",
+      "promptAudio": "assets/audio/quiz/male_of_female--bobr.mp3",
+      "type": "male_of_female",
+      "cardId": "bobr",
+      "difficulty": 2
+    },
+    "male_of_female--barsuk": {
+      "prompt": "Кто самец у барсука?",
+      "promptAudio": "assets/audio/quiz/male_of_female--barsuk.mp3",
+      "type": "male_of_female",
+      "cardId": "barsuk",
+      "difficulty": 2
+    },
+    "male_of_female--sobol": {
+      "prompt": "Кто самец у соболя?",
+      "promptAudio": "assets/audio/quiz/male_of_female--sobol.mp3",
+      "type": "male_of_female",
+      "cardId": "sobol",
+      "difficulty": 3
+    },
+    "male_of_female--kunica": {
+      "prompt": "Кто самец у куницы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kunica.mp3",
+      "type": "male_of_female",
+      "cardId": "kunica",
+      "difficulty": 3
+    },
+    "male_of_female--vydra": {
+      "prompt": "Кто самец у выдры?",
+      "promptAudio": "assets/audio/quiz/male_of_female--vydra.mp3",
+      "type": "male_of_female",
+      "cardId": "vydra",
+      "difficulty": 3
+    },
+    "male_of_female--pesets": {
+      "prompt": "Кто самец у песца?",
+      "promptAudio": "assets/audio/quiz/male_of_female--pesets.mp3",
+      "type": "male_of_female",
+      "cardId": "pesets",
+      "difficulty": 3
+    },
+    "male_of_female--enot": {
+      "prompt": "Кто самец у енота?",
+      "promptAudio": "assets/audio/quiz/male_of_female--enot.mp3",
+      "type": "male_of_female",
+      "cardId": "enot",
+      "difficulty": 3
+    },
+    "male_of_female--krot": {
+      "prompt": "Кто самец у крота?",
+      "promptAudio": "assets/audio/quiz/male_of_female--krot.mp3",
+      "type": "male_of_female",
+      "cardId": "krot",
+      "difficulty": 3
+    },
+    "male_of_female--surok": {
+      "prompt": "Кто самец у сурка?",
+      "promptAudio": "assets/audio/quiz/male_of_female--surok.mp3",
+      "type": "male_of_female",
+      "cardId": "surok",
+      "difficulty": 3
+    },
+    "male_of_female--suslik": {
+      "prompt": "Кто самец у суслика?",
+      "promptAudio": "assets/audio/quiz/male_of_female--suslik.mp3",
+      "type": "male_of_female",
+      "cardId": "suslik",
+      "difficulty": 3
+    },
+    "male_of_female--burunduk": {
+      "prompt": "Кто самец у бурундука?",
+      "promptAudio": "assets/audio/quiz/male_of_female--burunduk.mp3",
+      "type": "male_of_female",
+      "cardId": "burunduk",
+      "difficulty": 3
+    },
+    "male_of_female--dikobraz": {
+      "prompt": "Кто самец у дикобраза?",
+      "promptAudio": "assets/audio/quiz/male_of_female--dikobraz.mp3",
+      "type": "male_of_female",
+      "cardId": "dikobraz",
+      "difficulty": 3
+    },
+    "male_of_female--letuchaya_mysh": {
+      "prompt": "Кто самец у летучей мыши?",
+      "promptAudio": "assets/audio/quiz/male_of_female--letuchaya_mysh.mp3",
+      "type": "male_of_female",
+      "cardId": "letuchaya_mysh",
+      "difficulty": 3
+    },
+    "male_of_female--lev": {
+      "prompt": "Кто самец у львицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--lev.mp3",
+      "type": "male_of_female",
+      "cardId": "lev",
+      "difficulty": 1
+    },
+    "male_of_female--tigr": {
+      "prompt": "Кто самец у тигрицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--tigr.mp3",
+      "type": "male_of_female",
+      "cardId": "tigr",
+      "difficulty": 1
+    },
+    "male_of_female--leopard": {
+      "prompt": "Кто самец у леопарда?",
+      "promptAudio": "assets/audio/quiz/male_of_female--leopard.mp3",
+      "type": "male_of_female",
+      "cardId": "leopard",
+      "difficulty": 3
+    },
+    "male_of_female--gepard": {
+      "prompt": "Кто самец у гепарда?",
+      "promptAudio": "assets/audio/quiz/male_of_female--gepard.mp3",
+      "type": "male_of_female",
+      "cardId": "gepard",
+      "difficulty": 3
+    },
+    "male_of_female--puma": {
+      "prompt": "Кто самец у пумы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--puma.mp3",
+      "type": "male_of_female",
+      "cardId": "puma",
+      "difficulty": 3
+    },
+    "male_of_female--shakal": {
+      "prompt": "Кто самец у шакала?",
+      "promptAudio": "assets/audio/quiz/male_of_female--shakal.mp3",
+      "type": "male_of_female",
+      "cardId": "shakal",
+      "difficulty": 3
+    },
+    "male_of_female--giena": {
+      "prompt": "Кто самец у гиены?",
+      "promptAudio": "assets/audio/quiz/male_of_female--giena.mp3",
+      "type": "male_of_female",
+      "cardId": "giena",
+      "difficulty": 3
+    },
+    "male_of_female--slon": {
+      "prompt": "Кто самец у слонихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--slon.mp3",
+      "type": "male_of_female",
+      "cardId": "slon",
+      "difficulty": 1
+    },
+    "male_of_female--nosorog": {
+      "prompt": "Кто самец у носорога?",
+      "promptAudio": "assets/audio/quiz/male_of_female--nosorog.mp3",
+      "type": "male_of_female",
+      "cardId": "nosorog",
+      "difficulty": 3
+    },
+    "male_of_female--begemot": {
+      "prompt": "Кто самец у бегемота?",
+      "promptAudio": "assets/audio/quiz/male_of_female--begemot.mp3",
+      "type": "male_of_female",
+      "cardId": "begemot",
+      "difficulty": 3
+    },
+    "male_of_female--zhiraf": {
+      "prompt": "Кто самец у жирафа?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zhiraf.mp3",
+      "type": "male_of_female",
+      "cardId": "zhiraf",
+      "difficulty": 2
+    },
+    "male_of_female--zebra": {
+      "prompt": "Кто самец у зебры?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zebra.mp3",
+      "type": "male_of_female",
+      "cardId": "zebra",
+      "difficulty": 3
+    },
+    "male_of_female--kenguru": {
+      "prompt": "Кто самец у кенгуру?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kenguru.mp3",
+      "type": "male_of_female",
+      "cardId": "kenguru",
+      "difficulty": 2
+    },
+    "male_of_female--koala": {
+      "prompt": "Кто самец у коалы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--koala.mp3",
+      "type": "male_of_female",
+      "cardId": "koala",
+      "difficulty": 3
+    },
+    "male_of_female--obizyana": {
+      "prompt": "Кто самец у обезьяны?",
+      "promptAudio": "assets/audio/quiz/male_of_female--obizyana.mp3",
+      "type": "male_of_female",
+      "cardId": "obizyana",
+      "difficulty": 3
+    },
+    "male_of_female--panda": {
+      "prompt": "Кто самец у панды?",
+      "promptAudio": "assets/audio/quiz/male_of_female--panda.mp3",
+      "type": "male_of_female",
+      "cardId": "panda",
+      "difficulty": 3
+    },
+    "male_of_female--saygak": {
+      "prompt": "Кто самец у сайгака?",
+      "promptAudio": "assets/audio/quiz/male_of_female--saygak.mp3",
+      "type": "male_of_female",
+      "cardId": "saygak",
+      "difficulty": 2
+    },
+    "male_of_female--zubr": {
+      "prompt": "Кто самец у зубра?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zubr.mp3",
+      "type": "male_of_female",
+      "cardId": "zubr",
+      "difficulty": 3
+    },
+    "male_of_female--bizon": {
+      "prompt": "Кто самец у бизона?",
+      "promptAudio": "assets/audio/quiz/male_of_female--bizon.mp3",
+      "type": "male_of_female",
+      "cardId": "bizon",
+      "difficulty": 3
+    },
+    "male_of_female--kurica": {
+      "prompt": "Кто самец у курицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kurica.mp3",
+      "type": "male_of_female",
+      "cardId": "kurica",
+      "difficulty": 1
+    },
+    "male_of_female--utka": {
+      "prompt": "Кто самец у утки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--utka.mp3",
+      "type": "male_of_female",
+      "cardId": "utka",
+      "difficulty": 1
+    },
+    "male_of_female--gus": {
+      "prompt": "Кто самец у гусыни?",
+      "promptAudio": "assets/audio/quiz/male_of_female--gus.mp3",
+      "type": "male_of_female",
+      "cardId": "gus",
+      "difficulty": 1
+    },
+    "male_of_female--indeyka": {
+      "prompt": "Кто самец у индейки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--indeyka.mp3",
+      "type": "male_of_female",
+      "cardId": "indeyka",
+      "difficulty": 1
+    },
+    "male_of_female--perepyolka": {
+      "prompt": "Кто самец у перепёлки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--perepyolka.mp3",
+      "type": "male_of_female",
+      "cardId": "perepyolka",
+      "difficulty": 2
+    },
+    "male_of_female--fazan": {
+      "prompt": "Кто самец у фазанки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--fazan.mp3",
+      "type": "male_of_female",
+      "cardId": "fazan",
+      "difficulty": 2
+    },
+    "male_of_female--pavlin": {
+      "prompt": "Кто самец у павы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--pavlin.mp3",
+      "type": "male_of_female",
+      "cardId": "pavlin",
+      "difficulty": 2
+    },
+    "male_of_female--golub": {
+      "prompt": "Кто самец у голубки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--golub.mp3",
+      "type": "male_of_female",
+      "cardId": "golub",
+      "difficulty": 1
+    },
+    "male_of_female--cesarka": {
+      "prompt": "Кто самец у цесарки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--cesarka.mp3",
+      "type": "male_of_female",
+      "cardId": "cesarka",
+      "difficulty": 3
+    },
+    "male_of_female--kanareyka": {
+      "prompt": "Кто самец у канарейки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kanareyka.mp3",
+      "type": "male_of_female",
+      "cardId": "kanareyka",
+      "difficulty": 3
+    },
+    "male_of_female--volnistyy_popugay": {
+      "prompt": "Кто самец у попугая?",
+      "promptAudio": "assets/audio/quiz/male_of_female--volnistyy_popugay.mp3",
+      "type": "male_of_female",
+      "cardId": "volnistyy_popugay",
+      "difficulty": 3
+    },
+    "male_of_female--straus": {
+      "prompt": "Кто самец у страуса?",
+      "promptAudio": "assets/audio/quiz/male_of_female--straus.mp3",
+      "type": "male_of_female",
+      "cardId": "straus",
+      "difficulty": 2
+    },
+    "male_of_female--oryol": {
+      "prompt": "Кто самец у орлицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--oryol.mp3",
+      "type": "male_of_female",
+      "cardId": "oryol",
+      "difficulty": 1
+    },
+    "male_of_female--sokol": {
+      "prompt": "Кто самец у сокола?",
+      "promptAudio": "assets/audio/quiz/male_of_female--sokol.mp3",
+      "type": "male_of_female",
+      "cardId": "sokol",
+      "difficulty": 2
+    },
+    "male_of_female--yastreb": {
+      "prompt": "Кто самец у ястреба?",
+      "promptAudio": "assets/audio/quiz/male_of_female--yastreb.mp3",
+      "type": "male_of_female",
+      "cardId": "yastreb",
+      "difficulty": 2
+    },
+    "male_of_female--filin": {
+      "prompt": "Кто самец у филина?",
+      "promptAudio": "assets/audio/quiz/male_of_female--filin.mp3",
+      "type": "male_of_female",
+      "cardId": "filin",
+      "difficulty": 2
+    },
+    "male_of_female--sova": {
+      "prompt": "Кто самец у совы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--sova.mp3",
+      "type": "male_of_female",
+      "cardId": "sova",
+      "difficulty": 3
+    },
+    "male_of_female--voron": {
+      "prompt": "Кто самец у ворона?",
+      "promptAudio": "assets/audio/quiz/male_of_female--voron.mp3",
+      "type": "male_of_female",
+      "cardId": "voron",
+      "difficulty": 2
+    },
+    "male_of_female--vorona": {
+      "prompt": "Кто самец у вороны?",
+      "promptAudio": "assets/audio/quiz/male_of_female--vorona.mp3",
+      "type": "male_of_female",
+      "cardId": "vorona",
+      "difficulty": 3
+    },
+    "male_of_female--soroka": {
+      "prompt": "Кто самец у сороки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--soroka.mp3",
+      "type": "male_of_female",
+      "cardId": "soroka",
+      "difficulty": 3
+    },
+    "male_of_female--galka": {
+      "prompt": "Кто самец у галки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--galka.mp3",
+      "type": "male_of_female",
+      "cardId": "galka",
+      "difficulty": 3
+    },
+    "male_of_female--grach": {
+      "prompt": "Кто самец у грача?",
+      "promptAudio": "assets/audio/quiz/male_of_female--grach.mp3",
+      "type": "male_of_female",
+      "cardId": "grach",
+      "difficulty": 2
+    },
+    "male_of_female--skvorec": {
+      "prompt": "Кто самец у скворца?",
+      "promptAudio": "assets/audio/quiz/male_of_female--skvorec.mp3",
+      "type": "male_of_female",
+      "cardId": "skvorec",
+      "difficulty": 3
+    },
+    "male_of_female--vorobey": {
+      "prompt": "Кто самец у воробья?",
+      "promptAudio": "assets/audio/quiz/male_of_female--vorobey.mp3",
+      "type": "male_of_female",
+      "cardId": "vorobey",
+      "difficulty": 2
+    },
+    "male_of_female--sinica": {
+      "prompt": "Кто самец у синицы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--sinica.mp3",
+      "type": "male_of_female",
+      "cardId": "sinica",
+      "difficulty": 3
+    },
+    "male_of_female--snegir": {
+      "prompt": "Кто самец у снегиря?",
+      "promptAudio": "assets/audio/quiz/male_of_female--snegir.mp3",
+      "type": "male_of_female",
+      "cardId": "snegir",
+      "difficulty": 3
+    },
+    "male_of_female--dyatel": {
+      "prompt": "Кто самец у дятла?",
+      "promptAudio": "assets/audio/quiz/male_of_female--dyatel.mp3",
+      "type": "male_of_female",
+      "cardId": "dyatel",
+      "difficulty": 3
+    },
+    "male_of_female--kukushka": {
+      "prompt": "Кто самец у кукушки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kukushka.mp3",
+      "type": "male_of_female",
+      "cardId": "kukushka",
+      "difficulty": 3
+    },
+    "male_of_female--solovey": {
+      "prompt": "Кто самец у соловья?",
+      "promptAudio": "assets/audio/quiz/male_of_female--solovey.mp3",
+      "type": "male_of_female",
+      "cardId": "solovey",
+      "difficulty": 2
+    },
+    "male_of_female--drozd": {
+      "prompt": "Кто самец у дрозда?",
+      "promptAudio": "assets/audio/quiz/male_of_female--drozd.mp3",
+      "type": "male_of_female",
+      "cardId": "drozd",
+      "difficulty": 3
+    },
+    "male_of_female--chizh": {
+      "prompt": "Кто самец у чижа?",
+      "promptAudio": "assets/audio/quiz/male_of_female--chizh.mp3",
+      "type": "male_of_female",
+      "cardId": "chizh",
+      "difficulty": 2
+    },
+    "male_of_female--schegol": {
+      "prompt": "Кто самец у щегла?",
+      "promptAudio": "assets/audio/quiz/male_of_female--schegol.mp3",
+      "type": "male_of_female",
+      "cardId": "schegol",
+      "difficulty": 2
+    },
+    "male_of_female--aist": {
+      "prompt": "Кто самец у аиста?",
+      "promptAudio": "assets/audio/quiz/male_of_female--aist.mp3",
+      "type": "male_of_female",
+      "cardId": "aist",
+      "difficulty": 2
+    },
+    "male_of_female--tsaplya": {
+      "prompt": "Кто самец у цапли?",
+      "promptAudio": "assets/audio/quiz/male_of_female--tsaplya.mp3",
+      "type": "male_of_female",
+      "cardId": "tsaplya",
+      "difficulty": 3
+    },
+    "male_of_female--zhuravl": {
+      "prompt": "Кто самец у журавля?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zhuravl.mp3",
+      "type": "male_of_female",
+      "cardId": "zhuravl",
+      "difficulty": 2
+    },
+    "male_of_female--lebed": {
+      "prompt": "Кто самец у лебёдки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--lebed.mp3",
+      "type": "male_of_female",
+      "cardId": "lebed",
+      "difficulty": 1
+    },
+    "male_of_female--teterev": {
+      "prompt": "Кто самец у тетёрки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--teterev.mp3",
+      "type": "male_of_female",
+      "cardId": "teterev",
+      "difficulty": 3
+    },
+    "male_of_female--gluhar": {
+      "prompt": "Кто самец у глухарки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--gluhar.mp3",
+      "type": "male_of_female",
+      "cardId": "gluhar",
+      "difficulty": 3
+    },
+    "male_of_female--pingvin": {
+      "prompt": "Кто самец у пингвина?",
+      "promptAudio": "assets/audio/quiz/male_of_female--pingvin.mp3",
+      "type": "male_of_female",
+      "cardId": "pingvin",
+      "difficulty": 2
+    },
+    "male_of_female--flamingo": {
+      "prompt": "Кто самец у фламинго?",
+      "promptAudio": "assets/audio/quiz/male_of_female--flamingo.mp3",
+      "type": "male_of_female",
+      "cardId": "flamingo",
+      "difficulty": 3
+    },
+    "male_of_female--pelikan": {
+      "prompt": "Кто самец у пеликана?",
+      "promptAudio": "assets/audio/quiz/male_of_female--pelikan.mp3",
+      "type": "male_of_female",
+      "cardId": "pelikan",
+      "difficulty": 3
+    },
+    "male_of_female--lastochka": {
+      "prompt": "Кто самец у ласточки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--lastochka.mp3",
+      "type": "male_of_female",
+      "cardId": "lastochka",
+      "difficulty": 3
+    },
+    "male_of_female--zyablik": {
+      "prompt": "Кто самец у зяблика?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zyablik.mp3",
+      "type": "male_of_female",
+      "cardId": "zyablik",
+      "difficulty": 3
+    },
+    "male_of_female--zhavoronok": {
+      "prompt": "Кто самец у жаворонка?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zhavoronok.mp3",
+      "type": "male_of_female",
+      "cardId": "zhavoronok",
+      "difficulty": 3
+    },
+    "male_of_female--chayka": {
+      "prompt": "Кто самец у чайки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--chayka.mp3",
+      "type": "male_of_female",
+      "cardId": "chayka",
+      "difficulty": 3
+    },
+    "male_of_female--kit": {
+      "prompt": "Кто самец у кита?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kit.mp3",
+      "type": "male_of_female",
+      "cardId": "kit",
+      "difficulty": 2
+    },
+    "male_of_female--delfin": {
+      "prompt": "Кто самец у дельфина?",
+      "promptAudio": "assets/audio/quiz/male_of_female--delfin.mp3",
+      "type": "male_of_female",
+      "cardId": "delfin",
+      "difficulty": 2
+    },
+    "male_of_female--kosatka": {
+      "prompt": "Кто самец у косатки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kosatka.mp3",
+      "type": "male_of_female",
+      "cardId": "kosatka",
+      "difficulty": 3
+    },
+    "male_of_female--morzh": {
+      "prompt": "Кто самец у моржихи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--morzh.mp3",
+      "type": "male_of_female",
+      "cardId": "morzh",
+      "difficulty": 1
+    },
+    "male_of_female--tyulen": {
+      "prompt": "Кто самец у тюленя?",
+      "promptAudio": "assets/audio/quiz/male_of_female--tyulen.mp3",
+      "type": "male_of_female",
+      "cardId": "tyulen",
+      "difficulty": 2
+    },
+    "male_of_female--morskoy_kotik": {
+      "prompt": "Кто самец у морского котика?",
+      "promptAudio": "assets/audio/quiz/male_of_female--morskoy_kotik.mp3",
+      "type": "male_of_female",
+      "cardId": "morskoy_kotik",
+      "difficulty": 3
+    },
+    "male_of_female--kalan": {
+      "prompt": "Кто самец у калана?",
+      "promptAudio": "assets/audio/quiz/male_of_female--kalan.mp3",
+      "type": "male_of_female",
+      "cardId": "kalan",
+      "difficulty": 3
+    },
+    "male_of_female--schuka": {
+      "prompt": "Кто самец у щуки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--schuka.mp3",
+      "type": "male_of_female",
+      "cardId": "schuka",
+      "difficulty": 3
+    },
+    "male_of_female--som": {
+      "prompt": "Кто самец у сома?",
+      "promptAudio": "assets/audio/quiz/male_of_female--som.mp3",
+      "type": "male_of_female",
+      "cardId": "som",
+      "difficulty": 3
+    },
+    "male_of_female--akula": {
+      "prompt": "Кто самец у акулы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--akula.mp3",
+      "type": "male_of_female",
+      "cardId": "akula",
+      "difficulty": 3
+    },
+    "male_of_female--morskoy_konyok": {
+      "prompt": "Кто самец у морского конька?",
+      "promptAudio": "assets/audio/quiz/male_of_female--morskoy_konyok.mp3",
+      "type": "male_of_female",
+      "cardId": "morskoy_konyok",
+      "difficulty": 3
+    },
+    "male_of_female--krab": {
+      "prompt": "Кто самец у краба?",
+      "promptAudio": "assets/audio/quiz/male_of_female--krab.mp3",
+      "type": "male_of_female",
+      "cardId": "krab",
+      "difficulty": 3
+    },
+    "male_of_female--rak": {
+      "prompt": "Кто самец у рака?",
+      "promptAudio": "assets/audio/quiz/male_of_female--rak.mp3",
+      "type": "male_of_female",
+      "cardId": "rak",
+      "difficulty": 3
+    },
+    "male_of_female--krevetka": {
+      "prompt": "Кто самец у креветки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--krevetka.mp3",
+      "type": "male_of_female",
+      "cardId": "krevetka",
+      "difficulty": 3
+    },
+    "male_of_female--omar": {
+      "prompt": "Кто самец у омара?",
+      "promptAudio": "assets/audio/quiz/male_of_female--omar.mp3",
+      "type": "male_of_female",
+      "cardId": "omar",
+      "difficulty": 3
+    },
+    "male_of_female--osmynog": {
+      "prompt": "Кто самец у осьминога?",
+      "promptAudio": "assets/audio/quiz/male_of_female--osmynog.mp3",
+      "type": "male_of_female",
+      "cardId": "osmynog",
+      "difficulty": 3
+    },
+    "male_of_female--meduza": {
+      "prompt": "Кто самец у медузы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--meduza.mp3",
+      "type": "male_of_female",
+      "cardId": "meduza",
+      "difficulty": 3
+    },
+    "male_of_female--morskaya_zvezda": {
+      "prompt": "Кто самец у морской звезды?",
+      "promptAudio": "assets/audio/quiz/male_of_female--morskaya_zvezda.mp3",
+      "type": "male_of_female",
+      "cardId": "morskaya_zvezda",
+      "difficulty": 3
+    },
+    "male_of_female--krokodil": {
+      "prompt": "Кто самец у крокодила?",
+      "promptAudio": "assets/audio/quiz/male_of_female--krokodil.mp3",
+      "type": "male_of_female",
+      "cardId": "krokodil",
+      "difficulty": 2
+    },
+    "male_of_female--cherepaha": {
+      "prompt": "Кто самец у черепахи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--cherepaha.mp3",
+      "type": "male_of_female",
+      "cardId": "cherepaha",
+      "difficulty": 3
+    },
+    "male_of_female--uzh": {
+      "prompt": "Кто самец у ужа?",
+      "promptAudio": "assets/audio/quiz/male_of_female--uzh.mp3",
+      "type": "male_of_female",
+      "cardId": "uzh",
+      "difficulty": 2
+    },
+    "male_of_female--zmeya": {
+      "prompt": "Кто самец у змеи?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zmeya.mp3",
+      "type": "male_of_female",
+      "cardId": "zmeya",
+      "difficulty": 3
+    },
+    "male_of_female--lyagushka": {
+      "prompt": "Кто самец у лягушки?",
+      "promptAudio": "assets/audio/quiz/male_of_female--lyagushka.mp3",
+      "type": "male_of_female",
+      "cardId": "lyagushka",
+      "difficulty": 3
+    },
+    "male_of_female--zhaba": {
+      "prompt": "Кто самец у жабы?",
+      "promptAudio": "assets/audio/quiz/male_of_female--zhaba.mp3",
+      "type": "male_of_female",
+      "cardId": "zhaba",
+      "difficulty": 3
+    },
+    "male_of_female--triton": {
+      "prompt": "Кто самец у тритона?",
+      "promptAudio": "assets/audio/quiz/male_of_female--triton.mp3",
+      "type": "male_of_female",
+      "cardId": "triton",
+      "difficulty": 3
+    },
+    "female_of_male--korova": {
+      "prompt": "Кто самка у быка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--korova.mp3",
+      "type": "female_of_male",
+      "cardId": "korova",
+      "difficulty": 1
+    },
+    "female_of_male--loshad": {
+      "prompt": "Кто самка у жеребца?",
+      "promptAudio": "assets/audio/quiz/female_of_male--loshad.mp3",
+      "type": "female_of_male",
+      "cardId": "loshad",
+      "difficulty": 1
+    },
+    "female_of_male--svinya": {
+      "prompt": "Кто самка у хряка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--svinya.mp3",
+      "type": "female_of_male",
+      "cardId": "svinya",
+      "difficulty": 1
+    },
+    "female_of_male--ovtsa": {
+      "prompt": "Кто самка у барана?",
+      "promptAudio": "assets/audio/quiz/female_of_male--ovtsa.mp3",
+      "type": "female_of_male",
+      "cardId": "ovtsa",
+      "difficulty": 1
+    },
+    "female_of_male--koza": {
+      "prompt": "Кто самка у козла?",
+      "promptAudio": "assets/audio/quiz/female_of_male--koza.mp3",
+      "type": "female_of_male",
+      "cardId": "koza",
+      "difficulty": 1
+    },
+    "female_of_male--krolik": {
+      "prompt": "Кто самка у кролика?",
+      "promptAudio": "assets/audio/quiz/female_of_male--krolik.mp3",
+      "type": "female_of_male",
+      "cardId": "krolik",
+      "difficulty": 1
+    },
+    "female_of_male--osyol": {
+      "prompt": "Кто самка у осла?",
+      "promptAudio": "assets/audio/quiz/female_of_male--osyol.mp3",
+      "type": "female_of_male",
+      "cardId": "osyol",
+      "difficulty": 1
+    },
+    "female_of_male--verblyud": {
+      "prompt": "Кто самка у верблюда?",
+      "promptAudio": "assets/audio/quiz/female_of_male--verblyud.mp3",
+      "type": "female_of_male",
+      "cardId": "verblyud",
+      "difficulty": 1
+    },
+    "female_of_male--severnyy_olen": {
+      "prompt": "Кто самка у северного оленя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--severnyy_olen.mp3",
+      "type": "female_of_male",
+      "cardId": "severnyy_olen",
+      "difficulty": 3
+    },
+    "female_of_male--buyvol": {
+      "prompt": "Кто самка у буйвола?",
+      "promptAudio": "assets/audio/quiz/female_of_male--buyvol.mp3",
+      "type": "female_of_male",
+      "cardId": "buyvol",
+      "difficulty": 2
+    },
+    "female_of_male--yak": {
+      "prompt": "Кто самка у яка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--yak.mp3",
+      "type": "female_of_male",
+      "cardId": "yak",
+      "difficulty": 2
+    },
+    "female_of_male--lama": {
+      "prompt": "Кто самка у ламы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--lama.mp3",
+      "type": "female_of_male",
+      "cardId": "lama",
+      "difficulty": 3
+    },
+    "female_of_male--alpaka": {
+      "prompt": "Кто самка у альпака?",
+      "promptAudio": "assets/audio/quiz/female_of_male--alpaka.mp3",
+      "type": "female_of_male",
+      "cardId": "alpaka",
+      "difficulty": 3
+    },
+    "female_of_male--sobaka": {
+      "prompt": "Кто самка у пса?",
+      "promptAudio": "assets/audio/quiz/female_of_male--sobaka.mp3",
+      "type": "female_of_male",
+      "cardId": "sobaka",
+      "difficulty": 1
+    },
+    "female_of_male--koshka": {
+      "prompt": "Кто самка у кота?",
+      "promptAudio": "assets/audio/quiz/female_of_male--koshka.mp3",
+      "type": "female_of_male",
+      "cardId": "koshka",
+      "difficulty": 1
+    },
+    "female_of_male--horyok": {
+      "prompt": "Кто самка у хорька?",
+      "promptAudio": "assets/audio/quiz/female_of_male--horyok.mp3",
+      "type": "female_of_male",
+      "cardId": "horyok",
+      "difficulty": 3
+    },
+    "female_of_male--krysa": {
+      "prompt": "Кто самка у крысы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--krysa.mp3",
+      "type": "female_of_male",
+      "cardId": "krysa",
+      "difficulty": 3
+    },
+    "female_of_male--mysh": {
+      "prompt": "Кто самка у мыши?",
+      "promptAudio": "assets/audio/quiz/female_of_male--mysh.mp3",
+      "type": "female_of_male",
+      "cardId": "mysh",
+      "difficulty": 3
+    },
+    "female_of_male--homyak": {
+      "prompt": "Кто самка у хомяка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--homyak.mp3",
+      "type": "female_of_male",
+      "cardId": "homyak",
+      "difficulty": 3
+    },
+    "female_of_male--morskaya_svinka": {
+      "prompt": "Кто самка у морской свинки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--morskaya_svinka.mp3",
+      "type": "female_of_male",
+      "cardId": "morskaya_svinka",
+      "difficulty": 3
+    },
+    "female_of_male--shinshilla": {
+      "prompt": "Кто самка у шиншиллы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--shinshilla.mp3",
+      "type": "female_of_male",
+      "cardId": "shinshilla",
+      "difficulty": 3
+    },
+    "female_of_male--pchela": {
+      "prompt": "Кто самка у трутня?",
+      "promptAudio": "assets/audio/quiz/female_of_male--pchela.mp3",
+      "type": "female_of_male",
+      "cardId": "pchela",
+      "difficulty": 3
+    },
+    "female_of_male--volk": {
+      "prompt": "Кто самка у волка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--volk.mp3",
+      "type": "female_of_male",
+      "cardId": "volk",
+      "difficulty": 1
+    },
+    "female_of_male--lisa": {
+      "prompt": "Кто самка у лиса?",
+      "promptAudio": "assets/audio/quiz/female_of_male--lisa.mp3",
+      "type": "female_of_male",
+      "cardId": "lisa",
+      "difficulty": 1
+    },
+    "female_of_male--medved": {
+      "prompt": "Кто самка у медведя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--medved.mp3",
+      "type": "female_of_male",
+      "cardId": "medved",
+      "difficulty": 1
+    },
+    "female_of_male--belyy_medved": {
+      "prompt": "Кто самка у белого медведя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--belyy_medved.mp3",
+      "type": "female_of_male",
+      "cardId": "belyy_medved",
+      "difficulty": 2
+    },
+    "female_of_male--rys": {
+      "prompt": "Кто самка у рыси?",
+      "promptAudio": "assets/audio/quiz/female_of_male--rys.mp3",
+      "type": "female_of_male",
+      "cardId": "rys",
+      "difficulty": 3
+    },
+    "female_of_male--zayats": {
+      "prompt": "Кто самка у зайца?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zayats.mp3",
+      "type": "female_of_male",
+      "cardId": "zayats",
+      "difficulty": 1
+    },
+    "female_of_male--yozh": {
+      "prompt": "Кто самка у ежа?",
+      "promptAudio": "assets/audio/quiz/female_of_male--yozh.mp3",
+      "type": "female_of_male",
+      "cardId": "yozh",
+      "difficulty": 1
+    },
+    "female_of_male--belka": {
+      "prompt": "Кто самка у белки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--belka.mp3",
+      "type": "female_of_male",
+      "cardId": "belka",
+      "difficulty": 1
+    },
+    "female_of_male--los": {
+      "prompt": "Кто самка у лося?",
+      "promptAudio": "assets/audio/quiz/female_of_male--los.mp3",
+      "type": "female_of_male",
+      "cardId": "los",
+      "difficulty": 1
+    },
+    "female_of_male--olen": {
+      "prompt": "Кто самка у оленя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--olen.mp3",
+      "type": "female_of_male",
+      "cardId": "olen",
+      "difficulty": 1
+    },
+    "female_of_male--kosulya": {
+      "prompt": "Кто самка у косули?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kosulya.mp3",
+      "type": "female_of_male",
+      "cardId": "kosulya",
+      "difficulty": 3
+    },
+    "female_of_male--kaban": {
+      "prompt": "Кто самка у кабана?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kaban.mp3",
+      "type": "female_of_male",
+      "cardId": "kaban",
+      "difficulty": 2
+    },
+    "female_of_male--bobr": {
+      "prompt": "Кто самка у бобра?",
+      "promptAudio": "assets/audio/quiz/female_of_male--bobr.mp3",
+      "type": "female_of_male",
+      "cardId": "bobr",
+      "difficulty": 2
+    },
+    "female_of_male--barsuk": {
+      "prompt": "Кто самка у барсука?",
+      "promptAudio": "assets/audio/quiz/female_of_male--barsuk.mp3",
+      "type": "female_of_male",
+      "cardId": "barsuk",
+      "difficulty": 2
+    },
+    "female_of_male--sobol": {
+      "prompt": "Кто самка у соболя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--sobol.mp3",
+      "type": "female_of_male",
+      "cardId": "sobol",
+      "difficulty": 3
+    },
+    "female_of_male--kunica": {
+      "prompt": "Кто самка у куницы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kunica.mp3",
+      "type": "female_of_male",
+      "cardId": "kunica",
+      "difficulty": 3
+    },
+    "female_of_male--vydra": {
+      "prompt": "Кто самка у выдры?",
+      "promptAudio": "assets/audio/quiz/female_of_male--vydra.mp3",
+      "type": "female_of_male",
+      "cardId": "vydra",
+      "difficulty": 3
+    },
+    "female_of_male--pesets": {
+      "prompt": "Кто самка у песца?",
+      "promptAudio": "assets/audio/quiz/female_of_male--pesets.mp3",
+      "type": "female_of_male",
+      "cardId": "pesets",
+      "difficulty": 3
+    },
+    "female_of_male--enot": {
+      "prompt": "Кто самка у енота?",
+      "promptAudio": "assets/audio/quiz/female_of_male--enot.mp3",
+      "type": "female_of_male",
+      "cardId": "enot",
+      "difficulty": 3
+    },
+    "female_of_male--krot": {
+      "prompt": "Кто самка у крота?",
+      "promptAudio": "assets/audio/quiz/female_of_male--krot.mp3",
+      "type": "female_of_male",
+      "cardId": "krot",
+      "difficulty": 3
+    },
+    "female_of_male--surok": {
+      "prompt": "Кто самка у сурка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--surok.mp3",
+      "type": "female_of_male",
+      "cardId": "surok",
+      "difficulty": 3
+    },
+    "female_of_male--suslik": {
+      "prompt": "Кто самка у суслика?",
+      "promptAudio": "assets/audio/quiz/female_of_male--suslik.mp3",
+      "type": "female_of_male",
+      "cardId": "suslik",
+      "difficulty": 3
+    },
+    "female_of_male--burunduk": {
+      "prompt": "Кто самка у бурундука?",
+      "promptAudio": "assets/audio/quiz/female_of_male--burunduk.mp3",
+      "type": "female_of_male",
+      "cardId": "burunduk",
+      "difficulty": 3
+    },
+    "female_of_male--dikobraz": {
+      "prompt": "Кто самка у дикобраза?",
+      "promptAudio": "assets/audio/quiz/female_of_male--dikobraz.mp3",
+      "type": "female_of_male",
+      "cardId": "dikobraz",
+      "difficulty": 3
+    },
+    "female_of_male--letuchaya_mysh": {
+      "prompt": "Кто самка у летучей мыши?",
+      "promptAudio": "assets/audio/quiz/female_of_male--letuchaya_mysh.mp3",
+      "type": "female_of_male",
+      "cardId": "letuchaya_mysh",
+      "difficulty": 3
+    },
+    "female_of_male--lev": {
+      "prompt": "Кто самка у льва?",
+      "promptAudio": "assets/audio/quiz/female_of_male--lev.mp3",
+      "type": "female_of_male",
+      "cardId": "lev",
+      "difficulty": 1
+    },
+    "female_of_male--tigr": {
+      "prompt": "Кто самка у тигра?",
+      "promptAudio": "assets/audio/quiz/female_of_male--tigr.mp3",
+      "type": "female_of_male",
+      "cardId": "tigr",
+      "difficulty": 1
+    },
+    "female_of_male--leopard": {
+      "prompt": "Кто самка у леопарда?",
+      "promptAudio": "assets/audio/quiz/female_of_male--leopard.mp3",
+      "type": "female_of_male",
+      "cardId": "leopard",
+      "difficulty": 3
+    },
+    "female_of_male--gepard": {
+      "prompt": "Кто самка у гепарда?",
+      "promptAudio": "assets/audio/quiz/female_of_male--gepard.mp3",
+      "type": "female_of_male",
+      "cardId": "gepard",
+      "difficulty": 3
+    },
+    "female_of_male--puma": {
+      "prompt": "Кто самка у пумы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--puma.mp3",
+      "type": "female_of_male",
+      "cardId": "puma",
+      "difficulty": 3
+    },
+    "female_of_male--shakal": {
+      "prompt": "Кто самка у шакала?",
+      "promptAudio": "assets/audio/quiz/female_of_male--shakal.mp3",
+      "type": "female_of_male",
+      "cardId": "shakal",
+      "difficulty": 3
+    },
+    "female_of_male--giena": {
+      "prompt": "Кто самка у гиены?",
+      "promptAudio": "assets/audio/quiz/female_of_male--giena.mp3",
+      "type": "female_of_male",
+      "cardId": "giena",
+      "difficulty": 3
+    },
+    "female_of_male--slon": {
+      "prompt": "Кто самка у слона?",
+      "promptAudio": "assets/audio/quiz/female_of_male--slon.mp3",
+      "type": "female_of_male",
+      "cardId": "slon",
+      "difficulty": 1
+    },
+    "female_of_male--nosorog": {
+      "prompt": "Кто самка у носорога?",
+      "promptAudio": "assets/audio/quiz/female_of_male--nosorog.mp3",
+      "type": "female_of_male",
+      "cardId": "nosorog",
+      "difficulty": 3
+    },
+    "female_of_male--begemot": {
+      "prompt": "Кто самка у бегемота?",
+      "promptAudio": "assets/audio/quiz/female_of_male--begemot.mp3",
+      "type": "female_of_male",
+      "cardId": "begemot",
+      "difficulty": 3
+    },
+    "female_of_male--zhiraf": {
+      "prompt": "Кто самка у жирафа?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zhiraf.mp3",
+      "type": "female_of_male",
+      "cardId": "zhiraf",
+      "difficulty": 2
+    },
+    "female_of_male--zebra": {
+      "prompt": "Кто самка у зебры?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zebra.mp3",
+      "type": "female_of_male",
+      "cardId": "zebra",
+      "difficulty": 3
+    },
+    "female_of_male--kenguru": {
+      "prompt": "Кто самка у кенгуру?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kenguru.mp3",
+      "type": "female_of_male",
+      "cardId": "kenguru",
+      "difficulty": 2
+    },
+    "female_of_male--koala": {
+      "prompt": "Кто самка у коалы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--koala.mp3",
+      "type": "female_of_male",
+      "cardId": "koala",
+      "difficulty": 3
+    },
+    "female_of_male--obizyana": {
+      "prompt": "Кто самка у обезьяны?",
+      "promptAudio": "assets/audio/quiz/female_of_male--obizyana.mp3",
+      "type": "female_of_male",
+      "cardId": "obizyana",
+      "difficulty": 3
+    },
+    "female_of_male--panda": {
+      "prompt": "Кто самка у панды?",
+      "promptAudio": "assets/audio/quiz/female_of_male--panda.mp3",
+      "type": "female_of_male",
+      "cardId": "panda",
+      "difficulty": 3
+    },
+    "female_of_male--saygak": {
+      "prompt": "Кто самка у сайгака?",
+      "promptAudio": "assets/audio/quiz/female_of_male--saygak.mp3",
+      "type": "female_of_male",
+      "cardId": "saygak",
+      "difficulty": 2
+    },
+    "female_of_male--zubr": {
+      "prompt": "Кто самка у зубра?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zubr.mp3",
+      "type": "female_of_male",
+      "cardId": "zubr",
+      "difficulty": 3
+    },
+    "female_of_male--bizon": {
+      "prompt": "Кто самка у бизона?",
+      "promptAudio": "assets/audio/quiz/female_of_male--bizon.mp3",
+      "type": "female_of_male",
+      "cardId": "bizon",
+      "difficulty": 3
+    },
+    "female_of_male--kurica": {
+      "prompt": "Кто самка у петуха?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kurica.mp3",
+      "type": "female_of_male",
+      "cardId": "kurica",
+      "difficulty": 1
+    },
+    "female_of_male--utka": {
+      "prompt": "Кто самка у селезня?",
+      "promptAudio": "assets/audio/quiz/female_of_male--utka.mp3",
+      "type": "female_of_male",
+      "cardId": "utka",
+      "difficulty": 1
+    },
+    "female_of_male--gus": {
+      "prompt": "Кто самка у гуся?",
+      "promptAudio": "assets/audio/quiz/female_of_male--gus.mp3",
+      "type": "female_of_male",
+      "cardId": "gus",
+      "difficulty": 1
+    },
+    "female_of_male--indeyka": {
+      "prompt": "Кто самка у индюка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--indeyka.mp3",
+      "type": "female_of_male",
+      "cardId": "indeyka",
+      "difficulty": 1
+    },
+    "female_of_male--perepyolka": {
+      "prompt": "Кто самка у перепела?",
+      "promptAudio": "assets/audio/quiz/female_of_male--perepyolka.mp3",
+      "type": "female_of_male",
+      "cardId": "perepyolka",
+      "difficulty": 2
+    },
+    "female_of_male--fazan": {
+      "prompt": "Кто самка у фазана?",
+      "promptAudio": "assets/audio/quiz/female_of_male--fazan.mp3",
+      "type": "female_of_male",
+      "cardId": "fazan",
+      "difficulty": 2
+    },
+    "female_of_male--pavlin": {
+      "prompt": "Кто самка у павлина?",
+      "promptAudio": "assets/audio/quiz/female_of_male--pavlin.mp3",
+      "type": "female_of_male",
+      "cardId": "pavlin",
+      "difficulty": 2
+    },
+    "female_of_male--golub": {
+      "prompt": "Кто самка у голубя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--golub.mp3",
+      "type": "female_of_male",
+      "cardId": "golub",
+      "difficulty": 1
+    },
+    "female_of_male--cesarka": {
+      "prompt": "Кто самка у цесарки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--cesarka.mp3",
+      "type": "female_of_male",
+      "cardId": "cesarka",
+      "difficulty": 3
+    },
+    "female_of_male--kanareyka": {
+      "prompt": "Кто самка у канарейки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kanareyka.mp3",
+      "type": "female_of_male",
+      "cardId": "kanareyka",
+      "difficulty": 3
+    },
+    "female_of_male--volnistyy_popugay": {
+      "prompt": "Кто самка у попугая?",
+      "promptAudio": "assets/audio/quiz/female_of_male--volnistyy_popugay.mp3",
+      "type": "female_of_male",
+      "cardId": "volnistyy_popugay",
+      "difficulty": 3
+    },
+    "female_of_male--straus": {
+      "prompt": "Кто самка у страуса?",
+      "promptAudio": "assets/audio/quiz/female_of_male--straus.mp3",
+      "type": "female_of_male",
+      "cardId": "straus",
+      "difficulty": 2
+    },
+    "female_of_male--oryol": {
+      "prompt": "Кто самка у орла?",
+      "promptAudio": "assets/audio/quiz/female_of_male--oryol.mp3",
+      "type": "female_of_male",
+      "cardId": "oryol",
+      "difficulty": 1
+    },
+    "female_of_male--sokol": {
+      "prompt": "Кто самка у сокола?",
+      "promptAudio": "assets/audio/quiz/female_of_male--sokol.mp3",
+      "type": "female_of_male",
+      "cardId": "sokol",
+      "difficulty": 2
+    },
+    "female_of_male--yastreb": {
+      "prompt": "Кто самка у ястреба?",
+      "promptAudio": "assets/audio/quiz/female_of_male--yastreb.mp3",
+      "type": "female_of_male",
+      "cardId": "yastreb",
+      "difficulty": 2
+    },
+    "female_of_male--filin": {
+      "prompt": "Кто самка у филина?",
+      "promptAudio": "assets/audio/quiz/female_of_male--filin.mp3",
+      "type": "female_of_male",
+      "cardId": "filin",
+      "difficulty": 2
+    },
+    "female_of_male--sova": {
+      "prompt": "Кто самка у совы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--sova.mp3",
+      "type": "female_of_male",
+      "cardId": "sova",
+      "difficulty": 3
+    },
+    "female_of_male--voron": {
+      "prompt": "Кто самка у ворона?",
+      "promptAudio": "assets/audio/quiz/female_of_male--voron.mp3",
+      "type": "female_of_male",
+      "cardId": "voron",
+      "difficulty": 2
+    },
+    "female_of_male--vorona": {
+      "prompt": "Кто самка у вороны?",
+      "promptAudio": "assets/audio/quiz/female_of_male--vorona.mp3",
+      "type": "female_of_male",
+      "cardId": "vorona",
+      "difficulty": 3
+    },
+    "female_of_male--soroka": {
+      "prompt": "Кто самка у сороки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--soroka.mp3",
+      "type": "female_of_male",
+      "cardId": "soroka",
+      "difficulty": 3
+    },
+    "female_of_male--galka": {
+      "prompt": "Кто самка у галки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--galka.mp3",
+      "type": "female_of_male",
+      "cardId": "galka",
+      "difficulty": 3
+    },
+    "female_of_male--grach": {
+      "prompt": "Кто самка у грача?",
+      "promptAudio": "assets/audio/quiz/female_of_male--grach.mp3",
+      "type": "female_of_male",
+      "cardId": "grach",
+      "difficulty": 2
+    },
+    "female_of_male--skvorec": {
+      "prompt": "Кто самка у скворца?",
+      "promptAudio": "assets/audio/quiz/female_of_male--skvorec.mp3",
+      "type": "female_of_male",
+      "cardId": "skvorec",
+      "difficulty": 3
+    },
+    "female_of_male--vorobey": {
+      "prompt": "Кто самка у воробья?",
+      "promptAudio": "assets/audio/quiz/female_of_male--vorobey.mp3",
+      "type": "female_of_male",
+      "cardId": "vorobey",
+      "difficulty": 2
+    },
+    "female_of_male--sinica": {
+      "prompt": "Кто самка у синицы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--sinica.mp3",
+      "type": "female_of_male",
+      "cardId": "sinica",
+      "difficulty": 3
+    },
+    "female_of_male--snegir": {
+      "prompt": "Кто самка у снегиря?",
+      "promptAudio": "assets/audio/quiz/female_of_male--snegir.mp3",
+      "type": "female_of_male",
+      "cardId": "snegir",
+      "difficulty": 3
+    },
+    "female_of_male--dyatel": {
+      "prompt": "Кто самка у дятла?",
+      "promptAudio": "assets/audio/quiz/female_of_male--dyatel.mp3",
+      "type": "female_of_male",
+      "cardId": "dyatel",
+      "difficulty": 3
+    },
+    "female_of_male--kukushka": {
+      "prompt": "Кто самка у кукушки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kukushka.mp3",
+      "type": "female_of_male",
+      "cardId": "kukushka",
+      "difficulty": 3
+    },
+    "female_of_male--solovey": {
+      "prompt": "Кто самка у соловья?",
+      "promptAudio": "assets/audio/quiz/female_of_male--solovey.mp3",
+      "type": "female_of_male",
+      "cardId": "solovey",
+      "difficulty": 2
+    },
+    "female_of_male--drozd": {
+      "prompt": "Кто самка у дрозда?",
+      "promptAudio": "assets/audio/quiz/female_of_male--drozd.mp3",
+      "type": "female_of_male",
+      "cardId": "drozd",
+      "difficulty": 3
+    },
+    "female_of_male--chizh": {
+      "prompt": "Кто самка у чижа?",
+      "promptAudio": "assets/audio/quiz/female_of_male--chizh.mp3",
+      "type": "female_of_male",
+      "cardId": "chizh",
+      "difficulty": 2
+    },
+    "female_of_male--schegol": {
+      "prompt": "Кто самка у щегла?",
+      "promptAudio": "assets/audio/quiz/female_of_male--schegol.mp3",
+      "type": "female_of_male",
+      "cardId": "schegol",
+      "difficulty": 2
+    },
+    "female_of_male--aist": {
+      "prompt": "Кто самка у аиста?",
+      "promptAudio": "assets/audio/quiz/female_of_male--aist.mp3",
+      "type": "female_of_male",
+      "cardId": "aist",
+      "difficulty": 2
+    },
+    "female_of_male--tsaplya": {
+      "prompt": "Кто самка у цапли?",
+      "promptAudio": "assets/audio/quiz/female_of_male--tsaplya.mp3",
+      "type": "female_of_male",
+      "cardId": "tsaplya",
+      "difficulty": 3
+    },
+    "female_of_male--zhuravl": {
+      "prompt": "Кто самка у журавля?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zhuravl.mp3",
+      "type": "female_of_male",
+      "cardId": "zhuravl",
+      "difficulty": 2
+    },
+    "female_of_male--lebed": {
+      "prompt": "Кто самка у лебедя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--lebed.mp3",
+      "type": "female_of_male",
+      "cardId": "lebed",
+      "difficulty": 1
+    },
+    "female_of_male--teterev": {
+      "prompt": "Кто самка у тетерева?",
+      "promptAudio": "assets/audio/quiz/female_of_male--teterev.mp3",
+      "type": "female_of_male",
+      "cardId": "teterev",
+      "difficulty": 3
+    },
+    "female_of_male--gluhar": {
+      "prompt": "Кто самка у глухаря?",
+      "promptAudio": "assets/audio/quiz/female_of_male--gluhar.mp3",
+      "type": "female_of_male",
+      "cardId": "gluhar",
+      "difficulty": 3
+    },
+    "female_of_male--pingvin": {
+      "prompt": "Кто самка у пингвина?",
+      "promptAudio": "assets/audio/quiz/female_of_male--pingvin.mp3",
+      "type": "female_of_male",
+      "cardId": "pingvin",
+      "difficulty": 2
+    },
+    "female_of_male--flamingo": {
+      "prompt": "Кто самка у фламинго?",
+      "promptAudio": "assets/audio/quiz/female_of_male--flamingo.mp3",
+      "type": "female_of_male",
+      "cardId": "flamingo",
+      "difficulty": 3
+    },
+    "female_of_male--pelikan": {
+      "prompt": "Кто самка у пеликана?",
+      "promptAudio": "assets/audio/quiz/female_of_male--pelikan.mp3",
+      "type": "female_of_male",
+      "cardId": "pelikan",
+      "difficulty": 3
+    },
+    "female_of_male--lastochka": {
+      "prompt": "Кто самка у ласточки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--lastochka.mp3",
+      "type": "female_of_male",
+      "cardId": "lastochka",
+      "difficulty": 3
+    },
+    "female_of_male--zyablik": {
+      "prompt": "Кто самка у зяблика?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zyablik.mp3",
+      "type": "female_of_male",
+      "cardId": "zyablik",
+      "difficulty": 3
+    },
+    "female_of_male--zhavoronok": {
+      "prompt": "Кто самка у жаворонка?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zhavoronok.mp3",
+      "type": "female_of_male",
+      "cardId": "zhavoronok",
+      "difficulty": 3
+    },
+    "female_of_male--chayka": {
+      "prompt": "Кто самка у чайки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--chayka.mp3",
+      "type": "female_of_male",
+      "cardId": "chayka",
+      "difficulty": 3
+    },
+    "female_of_male--kit": {
+      "prompt": "Кто самка у кита?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kit.mp3",
+      "type": "female_of_male",
+      "cardId": "kit",
+      "difficulty": 2
+    },
+    "female_of_male--delfin": {
+      "prompt": "Кто самка у дельфина?",
+      "promptAudio": "assets/audio/quiz/female_of_male--delfin.mp3",
+      "type": "female_of_male",
+      "cardId": "delfin",
+      "difficulty": 2
+    },
+    "female_of_male--kosatka": {
+      "prompt": "Кто самка у косатки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kosatka.mp3",
+      "type": "female_of_male",
+      "cardId": "kosatka",
+      "difficulty": 3
+    },
+    "female_of_male--morzh": {
+      "prompt": "Кто самка у моржа?",
+      "promptAudio": "assets/audio/quiz/female_of_male--morzh.mp3",
+      "type": "female_of_male",
+      "cardId": "morzh",
+      "difficulty": 1
+    },
+    "female_of_male--tyulen": {
+      "prompt": "Кто самка у тюленя?",
+      "promptAudio": "assets/audio/quiz/female_of_male--tyulen.mp3",
+      "type": "female_of_male",
+      "cardId": "tyulen",
+      "difficulty": 2
+    },
+    "female_of_male--morskoy_kotik": {
+      "prompt": "Кто самка у морского котика?",
+      "promptAudio": "assets/audio/quiz/female_of_male--morskoy_kotik.mp3",
+      "type": "female_of_male",
+      "cardId": "morskoy_kotik",
+      "difficulty": 3
+    },
+    "female_of_male--kalan": {
+      "prompt": "Кто самка у калана?",
+      "promptAudio": "assets/audio/quiz/female_of_male--kalan.mp3",
+      "type": "female_of_male",
+      "cardId": "kalan",
+      "difficulty": 3
+    },
+    "female_of_male--schuka": {
+      "prompt": "Кто самка у щуки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--schuka.mp3",
+      "type": "female_of_male",
+      "cardId": "schuka",
+      "difficulty": 3
+    },
+    "female_of_male--som": {
+      "prompt": "Кто самка у сома?",
+      "promptAudio": "assets/audio/quiz/female_of_male--som.mp3",
+      "type": "female_of_male",
+      "cardId": "som",
+      "difficulty": 3
+    },
+    "female_of_male--akula": {
+      "prompt": "Кто самка у акулы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--akula.mp3",
+      "type": "female_of_male",
+      "cardId": "akula",
+      "difficulty": 3
+    },
+    "female_of_male--morskoy_konyok": {
+      "prompt": "Кто самка у морского конька?",
+      "promptAudio": "assets/audio/quiz/female_of_male--morskoy_konyok.mp3",
+      "type": "female_of_male",
+      "cardId": "morskoy_konyok",
+      "difficulty": 3
+    },
+    "female_of_male--krab": {
+      "prompt": "Кто самка у краба?",
+      "promptAudio": "assets/audio/quiz/female_of_male--krab.mp3",
+      "type": "female_of_male",
+      "cardId": "krab",
+      "difficulty": 3
+    },
+    "female_of_male--rak": {
+      "prompt": "Кто самка у рака?",
+      "promptAudio": "assets/audio/quiz/female_of_male--rak.mp3",
+      "type": "female_of_male",
+      "cardId": "rak",
+      "difficulty": 3
+    },
+    "female_of_male--krevetka": {
+      "prompt": "Кто самка у креветки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--krevetka.mp3",
+      "type": "female_of_male",
+      "cardId": "krevetka",
+      "difficulty": 3
+    },
+    "female_of_male--omar": {
+      "prompt": "Кто самка у омара?",
+      "promptAudio": "assets/audio/quiz/female_of_male--omar.mp3",
+      "type": "female_of_male",
+      "cardId": "omar",
+      "difficulty": 3
+    },
+    "female_of_male--osmynog": {
+      "prompt": "Кто самка у осьминога?",
+      "promptAudio": "assets/audio/quiz/female_of_male--osmynog.mp3",
+      "type": "female_of_male",
+      "cardId": "osmynog",
+      "difficulty": 3
+    },
+    "female_of_male--meduza": {
+      "prompt": "Кто самка у медузы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--meduza.mp3",
+      "type": "female_of_male",
+      "cardId": "meduza",
+      "difficulty": 3
+    },
+    "female_of_male--morskaya_zvezda": {
+      "prompt": "Кто самка у морской звезды?",
+      "promptAudio": "assets/audio/quiz/female_of_male--morskaya_zvezda.mp3",
+      "type": "female_of_male",
+      "cardId": "morskaya_zvezda",
+      "difficulty": 3
+    },
+    "female_of_male--krokodil": {
+      "prompt": "Кто самка у крокодила?",
+      "promptAudio": "assets/audio/quiz/female_of_male--krokodil.mp3",
+      "type": "female_of_male",
+      "cardId": "krokodil",
+      "difficulty": 2
+    },
+    "female_of_male--cherepaha": {
+      "prompt": "Кто самка у черепахи?",
+      "promptAudio": "assets/audio/quiz/female_of_male--cherepaha.mp3",
+      "type": "female_of_male",
+      "cardId": "cherepaha",
+      "difficulty": 3
+    },
+    "female_of_male--uzh": {
+      "prompt": "Кто самка у ужа?",
+      "promptAudio": "assets/audio/quiz/female_of_male--uzh.mp3",
+      "type": "female_of_male",
+      "cardId": "uzh",
+      "difficulty": 2
+    },
+    "female_of_male--zmeya": {
+      "prompt": "Кто самка у змеи?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zmeya.mp3",
+      "type": "female_of_male",
+      "cardId": "zmeya",
+      "difficulty": 3
+    },
+    "female_of_male--lyagushka": {
+      "prompt": "Кто самка у лягушки?",
+      "promptAudio": "assets/audio/quiz/female_of_male--lyagushka.mp3",
+      "type": "female_of_male",
+      "cardId": "lyagushka",
+      "difficulty": 3
+    },
+    "female_of_male--zhaba": {
+      "prompt": "Кто самка у жабы?",
+      "promptAudio": "assets/audio/quiz/female_of_male--zhaba.mp3",
+      "type": "female_of_male",
+      "cardId": "zhaba",
+      "difficulty": 3
+    },
+    "female_of_male--triton": {
+      "prompt": "Кто самка у тритона?",
+      "promptAudio": "assets/audio/quiz/female_of_male--triton.mp3",
+      "type": "female_of_male",
+      "cardId": "triton",
+      "difficulty": 3
+    }
+  }
+}

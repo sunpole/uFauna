@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "checkedAtUtc": "2026-12-20T02:07:57+00:00",
+  "cards": 136,
+  "roles": 408,
+  "expectedRoles": 408,
+  "rowsWithExactlyMaleFemaleYoung": 136,
+  "byCategory": {
+    "domestic": 22,
+    "wild": 44,
+    "birds": 45,
+    "water": 25
+  },
+  "byRole": {
+    "male": 136,
+    "female": 136,
+    "young": 136
+  },
+  "audioClips": 544,
+  "audioFilesPresent": 544,
+  "audioTotalBytes": 9470734,
+  "aliases": 13,
+  "questionTypes": 6,
+  "questions": 816,
+  "questionOptions": 3264,
+  "quizAudioClips": 816,
+  "quizAudioFilesPresent": 816,
+  "questionsByType": {
+    "mom_of_young": 136,
+    "dad_of_young": 136,
+    "young_of_female": 136,
+    "young_of_male": 136,
+    "male_of_female": 136,
+    "female_of_male": 136
+  },
+  "questionsByDifficulty": {
+    "1": 174,
+    "3": 462,
+    "2": 180
+  },
+  "questionsWithExactlyOneCorrectOption": 816,
+  "uniqueQuestionPrompts": 816,
+  "imagesIncluded": false,
+  "forbiddenWordsFound": [],
+  "errors": [],
+  "notes": [
+    "Каждая строка lexicon.psv содержит ровно male + female + young; проверено до и после сборки БД.",
+    "Для собаки используются слова «пёс — собака — щенок»; грубые/бранные варианты в базе отсутствуют.",
+    "Ударения проверены: над каждой гласной многосложного слова стоит ровно один знак +; односложные слова допускаются без знака."
+  ]
+}

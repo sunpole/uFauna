@@ -1,0 +1,180 @@
+# uFauna (animal-cards) — база для импорта в любой проект
+
+Готовый переносимый набор **без картинок**: карточки «самец — самка — детёныш», детский банк вопросов и заранее сгенерированный звук голосом **Kseniya** (Silero v5.6). Подходит для веба, Python, C++, Java, JavaScript, TypeScript, C#, Unity, Godot и любых других проектов.
+
+## Состав комплекта
+
+```
+animals.db              # SQLite-база (основной источник): карточки + вопросы + метаданные
+animals.json            # карточки для веба/любых языков (JSON)
+questions.json          # 816 вопросов с вариантами, ответом, аудио и разбором (JSON)
+questions.csv           # плоская таблица вопросов (разделитель ;)
+quiz_templates.json     # 6 групп вопросов и словесные шаблоны для своей генерации
+animals.csv             # плоская таблица карточек: 1 строка = 1 животное (самец + самка + детёныш)
+schema.sql              # DDL SQLite + комментарии
+README_IMPORT.md        # этот файл
+assets/audio/           # 544 MP3: 408 ролей + 136 названий карточек
+assets/audio/quiz/      # 816 MP3: озвучка всех вопросов
+assets/audio/feedback/  # 7 MP3: похвала/подсказки/финал для квиза
+examples/               # готовые примеры загрузки: Python, Node.js, Java, C#, TypeScript, C++, Web
+```
+
+## Что внутри и контракты
+
+| Что | Количество | Контракт |
+|---|---:|---|
+| Карточки животных | 136 | 22 домашних, 44 диких зверя, 45 птиц, 25 водный мир |
+| Ролевые ячейки | 408 | в каждой карточке ровно **1 самец (`male`) + 1 самка (`female`) + 1 детёныш (`young`)** |
+| Аудио карточек | 544 | 408 подписей ролей + 136 названий; MP3 64 кбит/с, 44,1 кГц, моно |
+| Группы вопросов | 6 | по 136 вопросов на группу |
+| Вопросы квиза | 816 | в каждом ровно 4 варианта и ровно 1 правильный ответ; формулировки не повторяются |
+| Аудио вопросов | 816 | полный текст каждого вопроса, MP3 64 кбит/с |
+| Аудио откликов | 7 | похвала, подсказка, финал |
+| Картинки | 0 | слоты `image_file` / `image_source_url` пустые (NULL) — под будущие картинки |
+
+### 6 групп вопросов
+
+| id | Короткое название | Шаблон | Пример | Ответ |
+|---|---|---|---|---|
+| `mom_of_young` | Кто мама? | Кто мама у {детёныш_род}? | Кто мама у телёнка? | корова |
+| `dad_of_young` | Кто папа? | Кто папа у {детёныш_род}? | Кто папа у телёнка? | бык |
+| `young_of_female` | Малыш у мамы | Как зовут детёныша {самка_род}? | Как зовут детёныша коровы? | телёнок |
+| `young_of_male` | Малыш у папы | Как зовут детёныша {самец_род}? / Кто малыш у {самец_род}? | Как зовут детёныша быка? | телёнок |
+| `male_of_female` | Самец для самки | Кто самец у {самка_род}? | Кто самец у коровы? | бык |
+| `female_of_male` | Самка для самца | Кто самка у {самец_род}? | Кто самка у быка? | корова |
+
+У каждой группы есть второй вариант формулировки в `promptVariants`. В `quiz_templates.json` — исходные шаблоны с пояснением заполнителей (`youngGen`, `femaleAnchorGen`, `maleAnchorGen` и т. д.).
+
+### Возрастные режимы (в `questions.json` → `meta.ageModes`)
+
+| Режим | Возраст | Вариантов ответа | Вопросы | Доступно вопросов |
+|---|---|---:|---|---:|
+| `malysh` «Малыш» | 4–5 лет | 3 | только `difficulty = 1` (знакомые животные) | 174 |
+| `znayka` «Знайка» | 6–7 лет | 4 | `difficulty ≤ 2` | 354 |
+| `expert` «Эксперт» | 8–10 лет | 4 | все, включая редких животных и длинные названия | 816 |
+
+Для режима «Малыш» UI берёт правильный ответ и 2 любых неправильных варианта из `options` (см. `optionsForMode` в TypeScript-примере). Вопросы выбираются случайно, без повторов; в одной игре — 10 вопросов.
+
+### Особые случаи формулировок
+
+- Общие названия детёнышей уточняются, чтобы вопрос был однозначным: «Кто мама у белого медвежонка?», «у поросёнка кабана», «у козлёнка косули», «у жеребёнка зебры», «у птенца ворона / вороны», «у малька сома / морского конька», «у личинки пчелы / краба / …», «у головастика лягушки / жабы».
+- Для северного оленя в вопросах про самца используется «северного оленя» (а не «быка»), чтобы не было двух разных ответов на один вопрос «Кто самка у быка?».
+- Если у самца и самки общее название (жираф, косуля, кит и т. п.), вопрос «Кто малыш у папы?» формулируется как «Кто малыш у жирафа?», а «у мамы» — «Как зовут детёныша жирафа?»; тексты вопросов не дублируются.
+
+## Структура SQLite
+
+- `meta(key, value)` — версия, количество карточек/ролей/вопросов/аудио, голос, движок, возрастные режимы, заметка о лицензии.
+- `categories(id, title, sort_order)` — 4 категории.
+- `cards(id, title, category_id, group_title, kind, title_audio, sort_order)`.
+- `card_roles(card_id, role, role_title, word, stress, caption, audio_text, audio_file, audio_duration_sec, image_file, image_source_url)` — ровно 3 строки на карточку (`male`, `female`, `young`).
+- `card_aliases(card_id, role, word)` — необязательные синонимы (например, `female: лисица`, `male: гусак`, `young: белёк`).
+- `question_types(id, title, short_title, description, answer_role, age_hint, template, variants_json, sort_order)` — 6 групп.
+- `questions(id, type_id, prompt, prompt_variants_json, prompt_audio, card_id, difficulty, age_hint, answer_role, answer_word, answer_audio, answer_index, explanation, family_json, options_json)`.
+- `question_options(question_id, option_index, word, role, audio_file, correct, source_card_id)` — 4 варианта на вопрос, `correct = 1` ровно у одного.
+- Представления: `v_cards_flat` (карточка × роль), `v_question_options` (вопрос × вариант).
+
+Контрольные запросы:
+
+```sql
+-- 1. В каждой карточке ровно 3 роли; должно вернуться 0 строк
+SELECT card_id, COUNT(*) AS cnt, COUNT(DISTINCT role) AS roles
+FROM card_roles GROUP BY card_id HAVING cnt <> 3 OR roles <> 3;
+
+-- 2. В каждом вопросе 4 варианта и ровно 1 правильный; должно вернуться 0 строк
+SELECT question_id, COUNT(*) AS cnt, SUM(correct) AS correct_cnt
+FROM question_options GROUP BY question_id HAVING cnt <> 4 OR correct_cnt <> 1;
+
+-- 3. Все 6 групп вопросов
+SELECT t.id, t.short_title, COUNT(q.id) AS questions
+FROM question_types t JOIN questions q ON q.type_id = t.id
+GROUP BY t.id ORDER BY t.sort_order;
+```
+
+## Как импортировать
+
+### Вариант 1. Скопировать комплект целиком (проще всего)
+
+Распакуй архив или скопируй папку `export` (вместе с `assets/audio`) в свой проект. Пути к аудио в JSON/БД относительные: `assets/audio/...` от корня комплекта. Для веба отдавай `assets/audio` как статику и подставляй базовый URL:
+
+```js
+const audio = new Audio(baseUrl + '/' + question.promptAudio);
+const wordAudio = new Audio(baseUrl + '/' + question.options[i].audio);
+```
+
+### Вариант 2. Взять только JSON (веб, мобильные, C#, TS, Python, JS)
+
+- `animals.json` → `cards`.
+- `questions.json` → `{ meta, questions }`.
+- Аудио — из `assets/audio`.
+
+### Вариант 3. Взять только CSV (C++, Java, Excel, 1С и т. п.)
+
+`animals.csv` и `questions.csv` — UTF-8 с BOM, разделитель `;`, одна строка = одна запись. В `questions.csv` колонки `option1…option4`, `answer_index` (0–3), `answer_word`, `prompt_audio`.
+
+### Вариант 4. SQLite (Python, Node 22.5+, PHP, Go, Rust, Unity-плагины)
+
+Скопируй `animals.db`; схема — в `schema.sql`.
+
+### Примеры в `examples/`
+
+| Язык / среда | Файл | Что делает | Проверка 20.12.2026 |
+|---|---|---|---|
+| Python 3 (stdlib) | `examples/load_cards.py`, `examples/load_quiz_and_cards.py` | SQLite → карточки + вопросы, проверки контрактов | PASS |
+| Node.js 18+ | `examples/load_cards.mjs` (SQLite), `examples/load_quiz.mjs` (JSON + помощники) | чтение, проверки, `pickQuestions`, `checkAnswer` | PASS |
+| Java 17+ | `examples/java/AnimalCards.java` | CSV → карточки + вопросы, проверка `answer_index` | PASS (javac 21.0.13.1) |
+| C# / .NET 8+ | `examples/csharp/AnimalCards.csproj`, `Program.cs` | JSON (`System.Text.Json`) → карточки + вопросы, проверки | PASS (SDK 8.0.428) |
+| TypeScript | `examples/typescript/animal-cards.ts` | типы, загрузчик, `optionsForMode`, `checkAnswer`, `filterQuestions` | PASS (`tsc --noEmit --strict`, tsc 7.0.2) |
+| C++17 | `examples/cpp/animal_cards.cpp` | CSV → карточки + вопросы, проверки | UNKNOWN (компилятор C++ на ПК не найден; код без внешних зависимостей) |
+| Web (standalone) | `examples/web/index.html` | мини-страница: карточка «Лев» + вопрос «Кто мама у телёнка?» с аудио | PASS (Chrome headless) |
+
+Команды запуска примеров:
+
+```powershell
+# Python (из папки export)
+python examples\load_quiz_and_cards.py
+
+# Node.js
+node examples\load_quiz.mjs
+node examples\load_cards.mjs
+
+# Java (класс компилируется в отдельную папку, чтобы не мусорить в export)
+javac -encoding UTF-8 -d $env:TEMP\ufauna-java examples\java\AnimalCards.java
+java "-Dfile.encoding=UTF-8" -cp $env:TEMP\ufauna-java AnimalCards .
+
+# C# (сборка в Temp)
+Copy-Item examples\csharp $env:TEMP\ufauna-cs -Recurse -Force
+dotnet run --project $env:TEMP\ufauna-cs\AnimalCards.csproj -- (Get-Location).Path
+
+# TypeScript
+tsc --noEmit --strict --target ES2020 --module ESNext --lib "ES2020,DOM" examples\typescript\animal-cards.ts
+
+# Web
+python -m http.server 8000
+# открыть http://localhost:8000/examples/web/
+```
+
+## Логика квиза (чтобы повторить в любом UI)
+
+1. Загрузить `questions.json` (или таблицы `question_types`, `questions`, `question_options`).
+2. Пользователь выбирает режим (`ageMode.id`) и группы (`types[].id`).
+3. Отфильтровать вопросы: `difficulty <= mode.maxDifficulty`, `type` в выбранных группах; перемешать; взять 10 без повторов (желательно равномерно по группам).
+4. Показать `prompt`, проиграть `promptAudio` (кнопка «Повторить вопрос»).
+5. Показать варианты: для `optionCount = 3` — правильный + 2 случайных неправильных и перемешать; для 4 — все `options`.
+6. У каждого варианта показать слово и отдельную кнопку звука (`option.audio`).
+7. При выборе: сверить `option.correct` (или `optionIndex === answerIndex`), подсветить правильный/неправильный, показать `explanation`, проиграть аудио-отклик и (при ошибке) `answer.audio`.
+8. После 10 вопросов — результат: `correctCount / 10`, звёзды и кнопки «Ещё раз» / «Изменить настройки». Без таймера и без отрицательных оценок; при 0 правильных — поддерживающая формулировка.
+
+## Звук и произношение
+
+- Голос: **Kseniya** (`kseniya`, Silero v5.6, `v5_6_ru`), не Xenia.
+- Слова карточек: ударение вручную знаком `+` перед ударной гласной (`л+ев`, `льв+ица`, `дет+ёныш`); в каждом многосложном слове ровно один `+`, проверяется скриптами.
+- Озвучиваются полные подписи («Самец: лев», «Самка: львица», «Детёныш: львёнок») — модель не «проглатывает» окончания; темп 90%, паузы 60/140 мс.
+- Вопросы квиза озвучены полными фразами с вопросительной интонацией (темп 90%); ответы и варианты используют уже проверенные ролевые аудио с ручными ударениями.
+- Формат: MP3 64 кбит/с, 44,1 кГц, моно. Исходные WAV (48 кГц, 16 бит) в комплект не входят; промежуточные WAV при генерации сохраняются во временной папке ОС (не удаляются скриптами).
+
+## Лицензии и ограничения
+
+- **Аудио:** Silero v5.6, голос `kseniya` — некоммерческая лицензия с атрибуцией (CC BY-NC-SA 4.0). Публичный репозиторий с аудио допустим для некоммерческого использования с указанием авторства и лицензии; для коммерческого проекта аудио нужно перегенерировать на движке с подходящей лицензией (скрипты `generate_audio.py`, `generate_quiz_audio.py` прилагаются).
+- **Картинок нет.** Слоты `image_file` / `image_source_url` зарезервированы; при добавлении картинок фиксируйте источник и лицензию.
+- **Тексты и код** — авторские материалы владельца; для публичного репозитория см. `LICENSE` в корне проекта.
+- Грубые/бранные слова в базе отсутствуют; для собаки используются **пёс — собака — щенок**; проверка встроена в сборку.

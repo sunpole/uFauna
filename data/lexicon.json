@@ -1,0 +1,5704 @@
+{
+  "meta": {
+    "name": "Животные: самец, самка, детёныш",
+    "version": "1.0.0",
+    "voice": "kseniya",
+    "engine": "silero v5.6",
+    "categories": [
+      {
+        "id": "domestic",
+        "title": "Домашние животные"
+      },
+      {
+        "id": "wild",
+        "title": "Дикие звери"
+      },
+      {
+        "id": "birds",
+        "title": "Птицы"
+      },
+      {
+        "id": "water",
+        "title": "Водный мир"
+      }
+    ],
+    "groups": {
+      "domestic": [
+        "Ферма и подворье",
+        "Питомцы",
+        "Насекомые"
+      ],
+      "wild": [
+        "Наши леса и поля",
+        "Экзотические звери"
+      ],
+      "birds": [
+        "Домашние птицы",
+        "Дикие птицы"
+      ],
+      "water": [
+        "Водные млекопитающие",
+        "Рыбы",
+        "Беспозвоночные",
+        "У воды"
+      ]
+    },
+    "roles": [
+      {
+        "id": "male",
+        "title": "Самец"
+      },
+      {
+        "id": "female",
+        "title": "Самка"
+      },
+      {
+        "id": "young",
+        "title": "Детёныш"
+      }
+    ]
+  },
+  "cards": [
+    {
+      "id": "korova",
+      "title": "Корова",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "бык",
+          "stress": "б+ык",
+          "caption": "Самец: бык",
+          "audioText": "Сам+ец: б+ык.",
+          "audioBase": "Самец: бык."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "корова",
+          "stress": "кор+ова",
+          "caption": "Самка: корова",
+          "audioText": "С+амка: кор+ова.",
+          "audioBase": "Самка: корова."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "телёнок",
+          "stress": "тел+ёнок",
+          "caption": "Детёныш: телёнок",
+          "audioText": "Дет+ёныш: тел+ёнок.",
+          "audioBase": "Детёныш: телёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "loshad",
+      "title": "Лошадь",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "жеребец",
+          "stress": "жереб+ец",
+          "caption": "Самец: жеребец",
+          "audioText": "Сам+ец: жереб+ец.",
+          "audioBase": "Самец: жеребец."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "кобыла",
+          "stress": "коб+ыла",
+          "caption": "Самка: кобыла",
+          "audioText": "С+амка: коб+ыла.",
+          "audioBase": "Самка: кобыла."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "жеребёнок",
+          "stress": "жереб+ёнок",
+          "caption": "Детёныш: жеребёнок",
+          "audioText": "Дет+ёныш: жереб+ёнок.",
+          "audioBase": "Детёныш: жеребёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "svinya",
+      "title": "Свинья",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "хряк",
+          "stress": "хр+як",
+          "caption": "Самец: хряк",
+          "audioText": "Сам+ец: хр+як.",
+          "audioBase": "Самец: хряк."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "свинья",
+          "stress": "свинь+я",
+          "caption": "Самка: свинья",
+          "audioText": "С+амка: свинь+я.",
+          "audioBase": "Самка: свинья."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "поросёнок",
+          "stress": "порос+ёнок",
+          "caption": "Детёныш: поросёнок",
+          "audioText": "Дет+ёныш: порос+ёнок.",
+          "audioBase": "Детёныш: поросёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "ovtsa",
+      "title": "Овца",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "баран",
+          "stress": "бар+ан",
+          "caption": "Самец: баран",
+          "audioText": "Сам+ец: бар+ан.",
+          "audioBase": "Самец: баран."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "овца",
+          "stress": "овц+а",
+          "caption": "Самка: овца",
+          "audioText": "С+амка: овц+а.",
+          "audioBase": "Самка: овца."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "ягнёнок",
+          "stress": "ягн+ёнок",
+          "caption": "Детёныш: ягнёнок",
+          "audioText": "Дет+ёныш: ягн+ёнок.",
+          "audioBase": "Детёныш: ягнёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "koza",
+      "title": "Коза",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "козёл",
+          "stress": "коз+ёл",
+          "caption": "Самец: козёл",
+          "audioText": "Сам+ец: коз+ёл.",
+          "audioBase": "Самец: козёл."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "коза",
+          "stress": "коз+а",
+          "caption": "Самка: коза",
+          "audioText": "С+амка: коз+а.",
+          "audioBase": "Самка: коза."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "козлёнок",
+          "stress": "козл+ёнок",
+          "caption": "Детёныш: козлёнок",
+          "audioText": "Дет+ёныш: козл+ёнок.",
+          "audioBase": "Детёныш: козлёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "krolik",
+      "title": "Кролик",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "кролик",
+          "stress": "кр+олик",
+          "caption": "Самец: кролик",
+          "audioText": "Сам+ец: кр+олик.",
+          "audioBase": "Самец: кролик."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "крольчиха",
+          "stress": "крольч+иха",
+          "caption": "Самка: крольчиха",
+          "audioText": "С+амка: крольч+иха.",
+          "audioBase": "Самка: крольчиха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "крольчонок",
+          "stress": "крольч+онок",
+          "caption": "Детёныш: крольчонок",
+          "audioText": "Дет+ёныш: крольч+онок.",
+          "audioBase": "Детёныш: крольчонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "osyol",
+      "title": "Осёл",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "осёл",
+          "stress": "ос+ёл",
+          "caption": "Самец: осёл",
+          "audioText": "Сам+ец: ос+ёл.",
+          "audioBase": "Самец: осёл."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "ослица",
+          "stress": "осл+ица",
+          "caption": "Самка: ослица",
+          "audioText": "С+амка: осл+ица.",
+          "audioBase": "Самка: ослица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "ослёнок",
+          "stress": "осл+ёнок",
+          "caption": "Детёныш: ослёнок",
+          "audioText": "Дет+ёныш: осл+ёнок.",
+          "audioBase": "Детёныш: ослёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "verblyud",
+      "title": "Верблюд",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "верблюд",
+          "stress": "вербл+юд",
+          "caption": "Самец: верблюд",
+          "audioText": "Сам+ец: вербл+юд.",
+          "audioBase": "Самец: верблюд."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "верблюдица",
+          "stress": "вербл+юдица",
+          "caption": "Самка: верблюдица",
+          "audioText": "С+амка: вербл+юдица.",
+          "audioBase": "Самка: верблюдица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "верблюжонок",
+          "stress": "верблюж+онок",
+          "caption": "Детёныш: верблюжонок",
+          "audioText": "Дет+ёныш: верблюж+онок.",
+          "audioBase": "Детёныш: верблюжонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "severnyy_olen",
+      "title": "Северный олень",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "бык",
+          "stress": "б+ык",
+          "caption": "Самец: бык",
+          "audioText": "Сам+ец: б+ык.",
+          "audioBase": "Самец: бык."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "важенка",
+          "stress": "в+аженка",
+          "caption": "Самка: важенка",
+          "audioText": "С+амка: в+аженка.",
+          "audioBase": "Самка: важенка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "пыжик",
+          "stress": "п+ыжик",
+          "caption": "Детёныш: пыжик",
+          "audioText": "Дет+ёныш: п+ыжик.",
+          "audioBase": "Детёныш: пыжик."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "телёнок"
+        }
+      ]
+    },
+    {
+      "id": "buyvol",
+      "title": "Буйвол",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "буйвол",
+          "stress": "б+уйвол",
+          "caption": "Самец: буйвол",
+          "audioText": "Сам+ец: б+уйвол.",
+          "audioBase": "Самец: буйвол."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "буйволица",
+          "stress": "б+уйволица",
+          "caption": "Самка: буйволица",
+          "audioText": "С+амка: б+уйволица.",
+          "audioBase": "Самка: буйволица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "буйволёнок",
+          "stress": "буйвол+ёнок",
+          "caption": "Детёныш: буйволёнок",
+          "audioText": "Дет+ёныш: буйвол+ёнок.",
+          "audioBase": "Детёныш: буйволёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "yak",
+      "title": "Як",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "як",
+          "stress": "як",
+          "caption": "Самец: як",
+          "audioText": "Сам+ец: як.",
+          "audioBase": "Самец: як."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка яка",
+          "stress": "с+амка +яка",
+          "caption": "Самка: самка яка",
+          "audioText": "С+амка: с+амка +яка.",
+          "audioBase": "Самка: самка яка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "ячонок",
+          "stress": "яч+онок",
+          "caption": "Детёныш: ячонок",
+          "audioText": "Дет+ёныш: яч+онок.",
+          "audioBase": "Детёныш: ячонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "lama",
+      "title": "Лама",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "лама",
+          "stress": "л+ама",
+          "caption": "Самец: лама",
+          "audioText": "Сам+ец: л+ама.",
+          "audioBase": "Самец: лама."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка ламы",
+          "stress": "с+амка л+амы",
+          "caption": "Самка: самка ламы",
+          "audioText": "С+амка: с+амка л+амы.",
+          "audioBase": "Самка: самка ламы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш ламы",
+          "stress": "дет+ёныш л+амы",
+          "caption": "Детёныш: детёныш ламы",
+          "audioText": "Дет+ёныш: дет+ёныш л+амы.",
+          "audioBase": "Детёныш: детёныш ламы."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "alpaka",
+      "title": "Альпака",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Ферма и подворье",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "альпака",
+          "stress": "альп+ака",
+          "caption": "Самец: альпака",
+          "audioText": "Сам+ец: альп+ака.",
+          "audioBase": "Самец: альпака."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка альпака",
+          "stress": "с+амка альп+ака",
+          "caption": "Самка: самка альпака",
+          "audioText": "С+амка: с+амка альп+ака.",
+          "audioBase": "Самка: самка альпака."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш альпака",
+          "stress": "дет+ёныш альп+ака",
+          "caption": "Детёныш: детёныш альпака",
+          "audioText": "Дет+ёныш: дет+ёныш альп+ака.",
+          "audioBase": "Детёныш: детёныш альпака."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "sobaka",
+      "title": "Собака",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "пёс",
+          "stress": "п+ёс",
+          "caption": "Самец: пёс",
+          "audioText": "Сам+ец: п+ёс.",
+          "audioBase": "Самец: пёс."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "собака",
+          "stress": "соб+ака",
+          "caption": "Самка: собака",
+          "audioText": "С+амка: соб+ака.",
+          "audioBase": "Самка: собака."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "щенок",
+          "stress": "щен+ок",
+          "caption": "Детёныш: щенок",
+          "audioText": "Дет+ёныш: щен+ок.",
+          "audioBase": "Детёныш: щенок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "koshka",
+      "title": "Кошка",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "кот",
+          "stress": "кот",
+          "caption": "Самец: кот",
+          "audioText": "Сам+ец: кот.",
+          "audioBase": "Самец: кот."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "кошка",
+          "stress": "к+ошка",
+          "caption": "Самка: кошка",
+          "audioText": "С+амка: к+ошка.",
+          "audioBase": "Самка: кошка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "котёнок",
+          "stress": "кот+ёнок",
+          "caption": "Детёныш: котёнок",
+          "audioText": "Дет+ёныш: кот+ёнок.",
+          "audioBase": "Детёныш: котёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "horyok",
+      "title": "Хорёк",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "хорёк",
+          "stress": "хор+ёк",
+          "caption": "Самец: хорёк",
+          "audioText": "Сам+ец: хор+ёк.",
+          "audioBase": "Самец: хорёк."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка хорька",
+          "stress": "с+амка хорьк+а",
+          "caption": "Самка: самка хорька",
+          "audioText": "С+амка: с+амка хорьк+а.",
+          "audioBase": "Самка: самка хорька."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "хорьчонок",
+          "stress": "хорьч+онок",
+          "caption": "Детёныш: хорьчонок",
+          "audioText": "Дет+ёныш: хорьч+онок.",
+          "audioBase": "Детёныш: хорьчонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "krysa",
+      "title": "Крыса",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец крысы",
+          "stress": "сам+ец кр+ысы",
+          "caption": "Самец: самец крысы",
+          "audioText": "Сам+ец: сам+ец кр+ысы.",
+          "audioBase": "Самец: самец крысы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка крысы",
+          "stress": "с+амка кр+ысы",
+          "caption": "Самка: самка крысы",
+          "audioText": "С+амка: с+амка кр+ысы.",
+          "audioBase": "Самка: самка крысы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "крысёнок",
+          "stress": "крыс+ёнок",
+          "caption": "Детёныш: крысёнок",
+          "audioText": "Дет+ёныш: крыс+ёнок.",
+          "audioBase": "Детёныш: крысёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "mysh",
+      "title": "Мышь",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец мыши",
+          "stress": "сам+ец м+ыши",
+          "caption": "Самец: самец мыши",
+          "audioText": "Сам+ец: сам+ец м+ыши.",
+          "audioBase": "Самец: самец мыши."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка мыши",
+          "stress": "с+амка м+ыши",
+          "caption": "Самка: самка мыши",
+          "audioText": "С+амка: с+амка м+ыши.",
+          "audioBase": "Самка: самка мыши."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "мышонок",
+          "stress": "мыш+онок",
+          "caption": "Детёныш: мышонок",
+          "audioText": "Дет+ёныш: мыш+онок.",
+          "audioBase": "Детёныш: мышонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "homyak",
+      "title": "Хомяк",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "хомяк",
+          "stress": "хом+як",
+          "caption": "Самец: хомяк",
+          "audioText": "Сам+ец: хом+як.",
+          "audioBase": "Самец: хомяк."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка хомяка",
+          "stress": "с+амка хомяк+а",
+          "caption": "Самка: самка хомяка",
+          "audioText": "С+амка: с+амка хомяк+а.",
+          "audioBase": "Самка: самка хомяка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш хомяка",
+          "stress": "дет+ёныш хомяк+а",
+          "caption": "Детёныш: детёныш хомяка",
+          "audioText": "Дет+ёныш: дет+ёныш хомяк+а.",
+          "audioBase": "Детёныш: детёныш хомяка."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "хомячонок"
+        }
+      ]
+    },
+    {
+      "id": "morskaya_svinka",
+      "title": "Морская свинка",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец морской свинки",
+          "stress": "сам+ец морск+ой св+инки",
+          "caption": "Самец: самец морской свинки",
+          "audioText": "Сам+ец: сам+ец морск+ой св+инки.",
+          "audioBase": "Самец: самец морской свинки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка морской свинки",
+          "stress": "с+амка морск+ой св+инки",
+          "caption": "Самка: самка морской свинки",
+          "audioText": "С+амка: с+амка морск+ой св+инки.",
+          "audioBase": "Самка: самка морской свинки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш морской свинки",
+          "stress": "дет+ёныш морск+ой св+инки",
+          "caption": "Детёныш: детёныш морской свинки",
+          "audioText": "Дет+ёныш: дет+ёныш морск+ой св+инки.",
+          "audioBase": "Детёныш: детёныш морской свинки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "shinshilla",
+      "title": "Шиншилла",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Питомцы",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец шиншиллы",
+          "stress": "сам+ец шинш+иллы",
+          "caption": "Самец: самец шиншиллы",
+          "audioText": "Сам+ец: сам+ец шинш+иллы.",
+          "audioBase": "Самец: самец шиншиллы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка шиншиллы",
+          "stress": "с+амка шинш+иллы",
+          "caption": "Самка: самка шиншиллы",
+          "audioText": "С+амка: с+амка шинш+иллы.",
+          "audioBase": "Самка: самка шиншиллы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш шиншиллы",
+          "stress": "дет+ёныш шинш+иллы",
+          "caption": "Детёныш: детёныш шиншиллы",
+          "audioText": "Дет+ёныш: дет+ёныш шинш+иллы.",
+          "audioBase": "Детёныш: детёныш шиншиллы."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "pchela",
+      "title": "Пчела",
+      "category": "domestic",
+      "categoryTitle": "Домашние животные",
+      "group": "Насекомые",
+      "kind": "insect",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "трутень",
+          "stress": "тр+утень",
+          "caption": "Самец: трутень",
+          "audioText": "Сам+ец: тр+утень.",
+          "audioBase": "Самец: трутень."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "матка",
+          "stress": "м+атка",
+          "caption": "Самка: матка",
+          "audioText": "С+амка: м+атка.",
+          "audioBase": "Самка: матка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "volk",
+      "title": "Волк",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "волк",
+          "stress": "волк",
+          "caption": "Самец: волк",
+          "audioText": "Сам+ец: волк.",
+          "audioBase": "Самец: волк."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "волчица",
+          "stress": "волч+ица",
+          "caption": "Самка: волчица",
+          "audioText": "С+амка: волч+ица.",
+          "audioBase": "Самка: волчица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "волчонок",
+          "stress": "волч+онок",
+          "caption": "Детёныш: волчонок",
+          "audioText": "Дет+ёныш: волч+онок.",
+          "audioBase": "Детёныш: волчонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "lisa",
+      "title": "Лиса",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "лис",
+          "stress": "лис",
+          "caption": "Самец: лис",
+          "audioText": "Сам+ец: лис.",
+          "audioBase": "Самец: лис."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "лиса",
+          "stress": "лис+а",
+          "caption": "Самка: лиса",
+          "audioText": "С+амка: лис+а.",
+          "audioBase": "Самка: лиса."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "лисёнок",
+          "stress": "лис+ёнок",
+          "caption": "Детёныш: лисёнок",
+          "audioText": "Дет+ёныш: лис+ёнок.",
+          "audioBase": "Детёныш: лисёнок."
+        }
+      },
+      "aliases": [
+        {
+          "role": "female",
+          "word": "лисица"
+        }
+      ]
+    },
+    {
+      "id": "medved",
+      "title": "Медведь",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "медведь",
+          "stress": "медв+едь",
+          "caption": "Самец: медведь",
+          "audioText": "Сам+ец: медв+едь.",
+          "audioBase": "Самец: медведь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "медведица",
+          "stress": "медв+едица",
+          "caption": "Самка: медведица",
+          "audioText": "С+амка: медв+едица.",
+          "audioBase": "Самка: медведица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "медвежонок",
+          "stress": "медвеж+онок",
+          "caption": "Детёныш: медвежонок",
+          "audioText": "Дет+ёныш: медвеж+онок.",
+          "audioBase": "Детёныш: медвежонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "belyy_medved",
+      "title": "Белый медведь",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "белый медведь",
+          "stress": "б+елый медв+едь",
+          "caption": "Самец: белый медведь",
+          "audioText": "Сам+ец: б+елый медв+едь.",
+          "audioBase": "Самец: белый медведь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "белая медведица",
+          "stress": "б+елая медв+едица",
+          "caption": "Самка: белая медведица",
+          "audioText": "С+амка: б+елая медв+едица.",
+          "audioBase": "Самка: белая медведица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "медвежонок",
+          "stress": "медвеж+онок",
+          "caption": "Детёныш: медвежонок",
+          "audioText": "Дет+ёныш: медвеж+онок.",
+          "audioBase": "Детёныш: медвежонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "rys",
+      "title": "Рысь",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец рыси",
+          "stress": "сам+ец р+ыси",
+          "caption": "Самец: самец рыси",
+          "audioText": "Сам+ец: сам+ец р+ыси.",
+          "audioBase": "Самец: самец рыси."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка рыси",
+          "stress": "с+амка р+ыси",
+          "caption": "Самка: самка рыси",
+          "audioText": "С+амка: с+амка р+ыси.",
+          "audioBase": "Самка: самка рыси."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "рысёнок",
+          "stress": "рыс+ёнок",
+          "caption": "Детёныш: рысёнок",
+          "audioText": "Дет+ёныш: рыс+ёнок.",
+          "audioBase": "Детёныш: рысёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zayats",
+      "title": "Заяц",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "заяц",
+          "stress": "з+аяц",
+          "caption": "Самец: заяц",
+          "audioText": "Сам+ец: з+аяц.",
+          "audioBase": "Самец: заяц."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "зайчиха",
+          "stress": "зайч+иха",
+          "caption": "Самка: зайчиха",
+          "audioText": "С+амка: зайч+иха.",
+          "audioBase": "Самка: зайчиха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "зайчонок",
+          "stress": "зайч+онок",
+          "caption": "Детёныш: зайчонок",
+          "audioText": "Дет+ёныш: зайч+онок.",
+          "audioBase": "Детёныш: зайчонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "yozh",
+      "title": "Ёж",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "ёж",
+          "stress": "ёж",
+          "caption": "Самец: ёж",
+          "audioText": "Сам+ец: ёж.",
+          "audioBase": "Самец: ёж."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "ежиха",
+          "stress": "еж+иха",
+          "caption": "Самка: ежиха",
+          "audioText": "С+амка: еж+иха.",
+          "audioBase": "Самка: ежиха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "ежонок",
+          "stress": "еж+онок",
+          "caption": "Детёныш: ежонок",
+          "audioText": "Дет+ёныш: еж+онок.",
+          "audioBase": "Детёныш: ежонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "belka",
+      "title": "Белка",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец белки",
+          "stress": "сам+ец б+елки",
+          "caption": "Самец: самец белки",
+          "audioText": "Сам+ец: сам+ец б+елки.",
+          "audioBase": "Самец: самец белки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка белки",
+          "stress": "с+амка б+елки",
+          "caption": "Самка: самка белки",
+          "audioText": "С+амка: с+амка б+елки.",
+          "audioBase": "Самка: самка белки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "бельчонок",
+          "stress": "бельч+онок",
+          "caption": "Детёныш: бельчонок",
+          "audioText": "Дет+ёныш: бельч+онок.",
+          "audioBase": "Детёныш: бельчонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "los",
+      "title": "Лось",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "лось",
+          "stress": "лось",
+          "caption": "Самец: лось",
+          "audioText": "Сам+ец: лось.",
+          "audioBase": "Самец: лось."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "лосиха",
+          "stress": "лос+иха",
+          "caption": "Самка: лосиха",
+          "audioText": "С+амка: лос+иха.",
+          "audioBase": "Самка: лосиха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "лосёнок",
+          "stress": "лос+ёнок",
+          "caption": "Детёныш: лосёнок",
+          "audioText": "Дет+ёныш: лос+ёнок.",
+          "audioBase": "Детёныш: лосёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "olen",
+      "title": "Олень",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "олень",
+          "stress": "ол+ень",
+          "caption": "Самец: олень",
+          "audioText": "Сам+ец: ол+ень.",
+          "audioBase": "Самец: олень."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "олениха",
+          "stress": "олен+иха",
+          "caption": "Самка: олениха",
+          "audioText": "С+амка: олен+иха.",
+          "audioBase": "Самка: олениха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "оленёнок",
+          "stress": "олен+ёнок",
+          "caption": "Детёныш: оленёнок",
+          "audioText": "Дет+ёныш: олен+ёнок.",
+          "audioBase": "Детёныш: оленёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kosulya",
+      "title": "Косуля",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец косули",
+          "stress": "сам+ец кос+ули",
+          "caption": "Самец: самец косули",
+          "audioText": "Сам+ец: сам+ец кос+ули.",
+          "audioBase": "Самец: самец косули."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка косули",
+          "stress": "с+амка кос+ули",
+          "caption": "Самка: самка косули",
+          "audioText": "С+амка: с+амка кос+ули.",
+          "audioBase": "Самка: самка косули."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "козлёнок",
+          "stress": "козл+ёнок",
+          "caption": "Детёныш: козлёнок",
+          "audioText": "Дет+ёныш: козл+ёнок.",
+          "audioBase": "Детёныш: козлёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kaban",
+      "title": "Кабан",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "кабан",
+          "stress": "каб+ан",
+          "caption": "Самец: кабан",
+          "audioText": "Сам+ец: каб+ан.",
+          "audioBase": "Самец: кабан."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка кабана",
+          "stress": "с+амка кабан+а",
+          "caption": "Самка: самка кабана",
+          "audioText": "С+амка: с+амка кабан+а.",
+          "audioBase": "Самка: самка кабана."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "поросёнок",
+          "stress": "порос+ёнок",
+          "caption": "Детёныш: поросёнок",
+          "audioText": "Дет+ёныш: порос+ёнок.",
+          "audioBase": "Детёныш: поросёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "bobr",
+      "title": "Бобр",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "бобр",
+          "stress": "бобр",
+          "caption": "Самец: бобр",
+          "audioText": "Сам+ец: бобр.",
+          "audioBase": "Самец: бобр."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка бобра",
+          "stress": "с+амка бобр+а",
+          "caption": "Самка: самка бобра",
+          "audioText": "С+амка: с+амка бобр+а.",
+          "audioBase": "Самка: самка бобра."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "бобрёнок",
+          "stress": "бобр+ёнок",
+          "caption": "Детёныш: бобрёнок",
+          "audioText": "Дет+ёныш: бобр+ёнок.",
+          "audioBase": "Детёныш: бобрёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "barsuk",
+      "title": "Барсук",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "барсук",
+          "stress": "барс+ук",
+          "caption": "Самец: барсук",
+          "audioText": "Сам+ец: барс+ук.",
+          "audioBase": "Самец: барсук."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка барсука",
+          "stress": "с+амка барсук+а",
+          "caption": "Самка: самка барсука",
+          "audioText": "С+амка: с+амка барсук+а.",
+          "audioBase": "Самка: самка барсука."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "барсучонок",
+          "stress": "барсуч+онок",
+          "caption": "Детёныш: барсучонок",
+          "audioText": "Дет+ёныш: барсуч+онок.",
+          "audioBase": "Детёныш: барсучонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "sobol",
+      "title": "Соболь",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "соболь",
+          "stress": "с+оболь",
+          "caption": "Самец: соболь",
+          "audioText": "Сам+ец: с+оболь.",
+          "audioBase": "Самец: соболь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка соболя",
+          "stress": "с+амка с+оболя",
+          "caption": "Самка: самка соболя",
+          "audioText": "С+амка: с+амка с+оболя.",
+          "audioBase": "Самка: самка соболя."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "соболёнок",
+          "stress": "собол+ёнок",
+          "caption": "Детёныш: соболёнок",
+          "audioText": "Дет+ёныш: собол+ёнок.",
+          "audioBase": "Детёныш: соболёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kunica",
+      "title": "Куница",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец куницы",
+          "stress": "сам+ец кун+ицы",
+          "caption": "Самец: самец куницы",
+          "audioText": "Сам+ец: сам+ец кун+ицы.",
+          "audioBase": "Самец: самец куницы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка куницы",
+          "stress": "с+амка кун+ицы",
+          "caption": "Самка: самка куницы",
+          "audioText": "С+амка: с+амка кун+ицы.",
+          "audioBase": "Самка: самка куницы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш куницы",
+          "stress": "дет+ёныш кун+ицы",
+          "caption": "Детёныш: детёныш куницы",
+          "audioText": "Дет+ёныш: дет+ёныш кун+ицы.",
+          "audioBase": "Детёныш: детёныш куницы."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "vydra",
+      "title": "Выдра",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец выдры",
+          "stress": "сам+ец в+ыдры",
+          "caption": "Самец: самец выдры",
+          "audioText": "Сам+ец: сам+ец в+ыдры.",
+          "audioBase": "Самец: самец выдры."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка выдры",
+          "stress": "с+амка в+ыдры",
+          "caption": "Самка: самка выдры",
+          "audioText": "С+амка: с+амка в+ыдры.",
+          "audioBase": "Самка: самка выдры."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "выдрёнок",
+          "stress": "выдр+ёнок",
+          "caption": "Детёныш: выдрёнок",
+          "audioText": "Дет+ёныш: выдр+ёнок.",
+          "audioBase": "Детёныш: выдрёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "pesets",
+      "title": "Песец",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "песец",
+          "stress": "пес+ец",
+          "caption": "Самец: песец",
+          "audioText": "Сам+ец: пес+ец.",
+          "audioBase": "Самец: песец."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка песца",
+          "stress": "с+амка песц+а",
+          "caption": "Самка: самка песца",
+          "audioText": "С+амка: с+амка песц+а.",
+          "audioBase": "Самка: самка песца."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш песца",
+          "stress": "дет+ёныш песц+а",
+          "caption": "Детёныш: детёныш песца",
+          "audioText": "Дет+ёныш: дет+ёныш песц+а.",
+          "audioBase": "Детёныш: детёныш песца."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "enot",
+      "title": "Енот",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "енот",
+          "stress": "ен+от",
+          "caption": "Самец: енот",
+          "audioText": "Сам+ец: ен+от.",
+          "audioBase": "Самец: енот."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка енота",
+          "stress": "с+амка ен+ота",
+          "caption": "Самка: самка енота",
+          "audioText": "С+амка: с+амка ен+ота.",
+          "audioBase": "Самка: самка енота."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш енота",
+          "stress": "дет+ёныш ен+ота",
+          "caption": "Детёныш: детёныш енота",
+          "audioText": "Дет+ёныш: дет+ёныш ен+ота.",
+          "audioBase": "Детёныш: детёныш енота."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "krot",
+      "title": "Крот",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "крот",
+          "stress": "крот",
+          "caption": "Самец: крот",
+          "audioText": "Сам+ец: крот.",
+          "audioBase": "Самец: крот."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка крота",
+          "stress": "с+амка крот+а",
+          "caption": "Самка: самка крота",
+          "audioText": "С+амка: с+амка крот+а.",
+          "audioBase": "Самка: самка крота."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш крота",
+          "stress": "дет+ёныш крот+а",
+          "caption": "Детёныш: детёныш крота",
+          "audioText": "Дет+ёныш: дет+ёныш крот+а.",
+          "audioBase": "Детёныш: детёныш крота."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "surok",
+      "title": "Сурок",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "сурок",
+          "stress": "сур+ок",
+          "caption": "Самец: сурок",
+          "audioText": "Сам+ец: сур+ок.",
+          "audioBase": "Самец: сурок."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка сурка",
+          "stress": "с+амка сурк+а",
+          "caption": "Самка: самка сурка",
+          "audioText": "С+амка: с+амка сурк+а.",
+          "audioBase": "Самка: самка сурка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш сурка",
+          "stress": "дет+ёныш сурк+а",
+          "caption": "Детёныш: детёныш сурка",
+          "audioText": "Дет+ёныш: дет+ёныш сурк+а.",
+          "audioBase": "Детёныш: детёныш сурка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "suslik",
+      "title": "Суслик",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "суслик",
+          "stress": "с+услик",
+          "caption": "Самец: суслик",
+          "audioText": "Сам+ец: с+услик.",
+          "audioBase": "Самец: суслик."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка суслика",
+          "stress": "с+амка с+услика",
+          "caption": "Самка: самка суслика",
+          "audioText": "С+амка: с+амка с+услика.",
+          "audioBase": "Самка: самка суслика."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш суслика",
+          "stress": "дет+ёныш с+услика",
+          "caption": "Детёныш: детёныш суслика",
+          "audioText": "Дет+ёныш: дет+ёныш с+услика.",
+          "audioBase": "Детёныш: детёныш суслика."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "burunduk",
+      "title": "Бурундук",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "бурундук",
+          "stress": "бурунд+ук",
+          "caption": "Самец: бурундук",
+          "audioText": "Сам+ец: бурунд+ук.",
+          "audioBase": "Самец: бурундук."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка бурундука",
+          "stress": "с+амка бурундук+а",
+          "caption": "Самка: самка бурундука",
+          "audioText": "С+амка: с+амка бурундук+а.",
+          "audioBase": "Самка: самка бурундука."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "бурундучонок",
+          "stress": "бурундуч+онок",
+          "caption": "Детёныш: бурундучонок",
+          "audioText": "Дет+ёныш: бурундуч+онок.",
+          "audioBase": "Детёныш: бурундучонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "dikobraz",
+      "title": "Дикобраз",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "дикобраз",
+          "stress": "дикобр+аз",
+          "caption": "Самец: дикобраз",
+          "audioText": "Сам+ец: дикобр+аз.",
+          "audioBase": "Самец: дикобраз."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка дикобраза",
+          "stress": "с+амка дикобр+аза",
+          "caption": "Самка: самка дикобраза",
+          "audioText": "С+амка: с+амка дикобр+аза.",
+          "audioBase": "Самка: самка дикобраза."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш дикобраза",
+          "stress": "дет+ёныш дикобр+аза",
+          "caption": "Детёныш: детёныш дикобраза",
+          "audioText": "Дет+ёныш: дет+ёныш дикобр+аза.",
+          "audioBase": "Детёныш: детёныш дикобраза."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "letuchaya_mysh",
+      "title": "Летучая мышь",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Наши леса и поля",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец летучей мыши",
+          "stress": "сам+ец лет+учей м+ыши",
+          "caption": "Самец: самец летучей мыши",
+          "audioText": "Сам+ец: сам+ец лет+учей м+ыши.",
+          "audioBase": "Самец: самец летучей мыши."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка летучей мыши",
+          "stress": "с+амка лет+учей м+ыши",
+          "caption": "Самка: самка летучей мыши",
+          "audioText": "С+амка: с+амка лет+учей м+ыши.",
+          "audioBase": "Самка: самка летучей мыши."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш летучей мыши",
+          "stress": "дет+ёныш лет+учей м+ыши",
+          "caption": "Детёныш: детёныш летучей мыши",
+          "audioText": "Дет+ёныш: дет+ёныш лет+учей м+ыши.",
+          "audioBase": "Детёныш: детёныш летучей мыши."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "lev",
+      "title": "Лев",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "лев",
+          "stress": "л+ев",
+          "caption": "Самец: лев",
+          "audioText": "Сам+ец: л+ев.",
+          "audioBase": "Самец: лев."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "львица",
+          "stress": "льв+ица",
+          "caption": "Самка: львица",
+          "audioText": "С+амка: льв+ица.",
+          "audioBase": "Самка: львица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "львёнок",
+          "stress": "льв+ёнок",
+          "caption": "Детёныш: львёнок",
+          "audioText": "Дет+ёныш: льв+ёнок.",
+          "audioBase": "Детёныш: львёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "tigr",
+      "title": "Тигр",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "тигр",
+          "stress": "тигр",
+          "caption": "Самец: тигр",
+          "audioText": "Сам+ец: тигр.",
+          "audioBase": "Самец: тигр."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "тигрица",
+          "stress": "тигр+ица",
+          "caption": "Самка: тигрица",
+          "audioText": "С+амка: тигр+ица.",
+          "audioBase": "Самка: тигрица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "тигрёнок",
+          "stress": "тигр+ёнок",
+          "caption": "Детёныш: тигрёнок",
+          "audioText": "Дет+ёныш: тигр+ёнок.",
+          "audioBase": "Детёныш: тигрёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "leopard",
+      "title": "Леопард",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "леопард",
+          "stress": "леоп+ард",
+          "caption": "Самец: леопард",
+          "audioText": "Сам+ец: леоп+ард.",
+          "audioBase": "Самец: леопард."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка леопарда",
+          "stress": "с+амка леоп+арда",
+          "caption": "Самка: самка леопарда",
+          "audioText": "С+амка: с+амка леоп+арда.",
+          "audioBase": "Самка: самка леопарда."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш леопарда",
+          "stress": "дет+ёныш леоп+арда",
+          "caption": "Детёныш: детёныш леопарда",
+          "audioText": "Дет+ёныш: дет+ёныш леоп+арда.",
+          "audioBase": "Детёныш: детёныш леопарда."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "gepard",
+      "title": "Гепард",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "гепард",
+          "stress": "геп+ард",
+          "caption": "Самец: гепард",
+          "audioText": "Сам+ец: геп+ард.",
+          "audioBase": "Самец: гепард."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка гепарда",
+          "stress": "с+амка геп+арда",
+          "caption": "Самка: самка гепарда",
+          "audioText": "С+амка: с+амка геп+арда.",
+          "audioBase": "Самка: самка гепарда."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш гепарда",
+          "stress": "дет+ёныш геп+арда",
+          "caption": "Детёныш: детёныш гепарда",
+          "audioText": "Дет+ёныш: дет+ёныш геп+арда.",
+          "audioBase": "Детёныш: детёныш гепарда."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "puma",
+      "title": "Пума",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец пумы",
+          "stress": "сам+ец п+умы",
+          "caption": "Самец: самец пумы",
+          "audioText": "Сам+ец: сам+ец п+умы.",
+          "audioBase": "Самец: самец пумы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка пумы",
+          "stress": "с+амка п+умы",
+          "caption": "Самка: самка пумы",
+          "audioText": "С+амка: с+амка п+умы.",
+          "audioBase": "Самка: самка пумы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш пумы",
+          "stress": "дет+ёныш п+умы",
+          "caption": "Детёныш: детёныш пумы",
+          "audioText": "Дет+ёныш: дет+ёныш п+умы.",
+          "audioBase": "Детёныш: детёныш пумы."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "shakal",
+      "title": "Шакал",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "шакал",
+          "stress": "шак+ал",
+          "caption": "Самец: шакал",
+          "audioText": "Сам+ец: шак+ал.",
+          "audioBase": "Самец: шакал."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка шакала",
+          "stress": "с+амка шакал+а",
+          "caption": "Самка: самка шакала",
+          "audioText": "С+амка: с+амка шакал+а.",
+          "audioBase": "Самка: самка шакала."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш шакала",
+          "stress": "дет+ёныш шакал+а",
+          "caption": "Детёныш: детёныш шакала",
+          "audioText": "Дет+ёныш: дет+ёныш шакал+а.",
+          "audioBase": "Детёныш: детёныш шакала."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "giena",
+      "title": "Гиена",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец гиены",
+          "stress": "сам+ец ги+ены",
+          "caption": "Самец: самец гиены",
+          "audioText": "Сам+ец: сам+ец ги+ены.",
+          "audioBase": "Самец: самец гиены."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка гиены",
+          "stress": "с+амка ги+ены",
+          "caption": "Самка: самка гиены",
+          "audioText": "С+амка: с+амка ги+ены.",
+          "audioBase": "Самка: самка гиены."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш гиены",
+          "stress": "дет+ёныш ги+ены",
+          "caption": "Детёныш: детёныш гиены",
+          "audioText": "Дет+ёныш: дет+ёныш ги+ены.",
+          "audioBase": "Детёныш: детёныш гиены."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "slon",
+      "title": "Слон",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "слон",
+          "stress": "слон",
+          "caption": "Самец: слон",
+          "audioText": "Сам+ец: слон.",
+          "audioBase": "Самец: слон."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "слониха",
+          "stress": "слон+иха",
+          "caption": "Самка: слониха",
+          "audioText": "С+амка: слон+иха.",
+          "audioBase": "Самка: слониха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "слонёнок",
+          "stress": "слон+ёнок",
+          "caption": "Детёныш: слонёнок",
+          "audioText": "Дет+ёныш: слон+ёнок.",
+          "audioBase": "Детёныш: слонёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "nosorog",
+      "title": "Носорог",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "носорог",
+          "stress": "носор+ог",
+          "caption": "Самец: носорог",
+          "audioText": "Сам+ец: носор+ог.",
+          "audioBase": "Самец: носорог."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка носорога",
+          "stress": "с+амка носор+ога",
+          "caption": "Самка: самка носорога",
+          "audioText": "С+амка: с+амка носор+ога.",
+          "audioBase": "Самка: самка носорога."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш носорога",
+          "stress": "дет+ёныш носор+ога",
+          "caption": "Детёныш: детёныш носорога",
+          "audioText": "Дет+ёныш: дет+ёныш носор+ога.",
+          "audioBase": "Детёныш: детёныш носорога."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "begemot",
+      "title": "Бегемот",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "бегемот",
+          "stress": "бегем+от",
+          "caption": "Самец: бегемот",
+          "audioText": "Сам+ец: бегем+от.",
+          "audioBase": "Самец: бегемот."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка бегемота",
+          "stress": "с+амка бегем+ота",
+          "caption": "Самка: самка бегемота",
+          "audioText": "С+амка: с+амка бегем+ота.",
+          "audioBase": "Самка: самка бегемота."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш бегемота",
+          "stress": "дет+ёныш бегем+ота",
+          "caption": "Детёныш: детёныш бегемота",
+          "audioText": "Дет+ёныш: дет+ёныш бегем+ота.",
+          "audioBase": "Детёныш: детёныш бегемота."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "бегемотик"
+        }
+      ]
+    },
+    {
+      "id": "zhiraf",
+      "title": "Жираф",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "жираф",
+          "stress": "жир+аф",
+          "caption": "Самец: жираф",
+          "audioText": "Сам+ец: жир+аф.",
+          "audioBase": "Самец: жираф."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка жирафа",
+          "stress": "с+амка жир+афа",
+          "caption": "Самка: самка жирафа",
+          "audioText": "С+амка: с+амка жир+афа.",
+          "audioBase": "Самка: самка жирафа."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "жирафёнок",
+          "stress": "жираф+ёнок",
+          "caption": "Детёныш: жирафёнок",
+          "audioText": "Дет+ёныш: жираф+ёнок.",
+          "audioBase": "Детёныш: жирафёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zebra",
+      "title": "Зебра",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец зебры",
+          "stress": "сам+ец з+ебры",
+          "caption": "Самец: самец зебры",
+          "audioText": "Сам+ец: сам+ец з+ебры.",
+          "audioBase": "Самец: самец зебры."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка зебры",
+          "stress": "с+амка з+ебры",
+          "caption": "Самка: самка зебры",
+          "audioText": "С+амка: с+амка з+ебры.",
+          "audioBase": "Самка: самка зебры."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "жеребёнок",
+          "stress": "жереб+ёнок",
+          "caption": "Детёныш: жеребёнок",
+          "audioText": "Дет+ёныш: жереб+ёнок.",
+          "audioBase": "Детёныш: жеребёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kenguru",
+      "title": "Кенгуру",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "кенгуру",
+          "stress": "кенгур+у",
+          "caption": "Самец: кенгуру",
+          "audioText": "Сам+ец: кенгур+у.",
+          "audioBase": "Самец: кенгуру."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка кенгуру",
+          "stress": "с+амка кенгур+у",
+          "caption": "Самка: самка кенгуру",
+          "audioText": "С+амка: с+амка кенгур+у.",
+          "audioBase": "Самка: самка кенгуру."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "кенгурёнок",
+          "stress": "кенгур+ёнок",
+          "caption": "Детёныш: кенгурёнок",
+          "audioText": "Дет+ёныш: кенгур+ёнок.",
+          "audioBase": "Детёныш: кенгурёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "koala",
+      "title": "Коала",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец коалы",
+          "stress": "сам+ец ко+алы",
+          "caption": "Самец: самец коалы",
+          "audioText": "Сам+ец: сам+ец ко+алы.",
+          "audioBase": "Самец: самец коалы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка коалы",
+          "stress": "с+амка ко+алы",
+          "caption": "Самка: самка коалы",
+          "audioText": "С+амка: с+амка ко+алы.",
+          "audioBase": "Самка: самка коалы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш коалы",
+          "stress": "дет+ёныш ко+алы",
+          "caption": "Детёныш: детёныш коалы",
+          "audioText": "Дет+ёныш: дет+ёныш ко+алы.",
+          "audioBase": "Детёныш: детёныш коалы."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "obizyana",
+      "title": "Обезьяна",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец обезьяны",
+          "stress": "сам+ец обезь+яны",
+          "caption": "Самец: самец обезьяны",
+          "audioText": "Сам+ец: сам+ец обезь+яны.",
+          "audioBase": "Самец: самец обезьяны."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка обезьяны",
+          "stress": "с+амка обезь+яны",
+          "caption": "Самка: самка обезьяны",
+          "audioText": "С+амка: с+амка обезь+яны.",
+          "audioBase": "Самка: самка обезьяны."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш обезьяны",
+          "stress": "дет+ёныш обезь+яны",
+          "caption": "Детёныш: детёныш обезьяны",
+          "audioText": "Дет+ёныш: дет+ёныш обезь+яны.",
+          "audioBase": "Детёныш: детёныш обезьяны."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "обезьянка"
+        }
+      ]
+    },
+    {
+      "id": "panda",
+      "title": "Панда",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец панды",
+          "stress": "сам+ец п+анды",
+          "caption": "Самец: самец панды",
+          "audioText": "Сам+ец: сам+ец п+анды.",
+          "audioBase": "Самец: самец панды."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка панды",
+          "stress": "с+амка п+анды",
+          "caption": "Самка: самка панды",
+          "audioText": "С+амка: с+амка п+анды.",
+          "audioBase": "Самка: самка панды."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш панды",
+          "stress": "дет+ёныш п+анды",
+          "caption": "Детёныш: детёныш панды",
+          "audioText": "Дет+ёныш: дет+ёныш п+анды.",
+          "audioBase": "Детёныш: детёныш панды."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "saygak",
+      "title": "Сайгак",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "сайгак",
+          "stress": "сайг+ак",
+          "caption": "Самец: сайгак",
+          "audioText": "Сам+ец: сайг+ак.",
+          "audioBase": "Самец: сайгак."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка сайгака",
+          "stress": "с+амка сайг+ака",
+          "caption": "Самка: самка сайгака",
+          "audioText": "С+амка: с+амка сайг+ака.",
+          "audioBase": "Самка: самка сайгака."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "сайгачонок",
+          "stress": "сайгач+онок",
+          "caption": "Детёныш: сайгачонок",
+          "audioText": "Дет+ёныш: сайгач+онок.",
+          "audioBase": "Детёныш: сайгачонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zubr",
+      "title": "Зубр",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "зубр",
+          "stress": "зубр",
+          "caption": "Самец: зубр",
+          "audioText": "Сам+ец: зубр.",
+          "audioBase": "Самец: зубр."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка зубра",
+          "stress": "с+амка з+убра",
+          "caption": "Самка: самка зубра",
+          "audioText": "С+амка: с+амка з+убра.",
+          "audioBase": "Самка: самка зубра."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш зубра",
+          "stress": "дет+ёныш з+убра",
+          "caption": "Детёныш: детёныш зубра",
+          "audioText": "Дет+ёныш: дет+ёныш з+убра.",
+          "audioBase": "Детёныш: детёныш зубра."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "bizon",
+      "title": "Бизон",
+      "category": "wild",
+      "categoryTitle": "Дикие звери",
+      "group": "Экзотические звери",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "бизон",
+          "stress": "биз+он",
+          "caption": "Самец: бизон",
+          "audioText": "Сам+ец: биз+он.",
+          "audioBase": "Самец: бизон."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка бизона",
+          "stress": "с+амка биз+она",
+          "caption": "Самка: самка бизона",
+          "audioText": "С+амка: с+амка биз+она.",
+          "audioBase": "Самка: самка бизона."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш бизона",
+          "stress": "дет+ёныш биз+она",
+          "caption": "Детёныш: детёныш бизона",
+          "audioText": "Дет+ёныш: дет+ёныш биз+она.",
+          "audioBase": "Детёныш: детёныш бизона."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kurica",
+      "title": "Курица",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "петух",
+          "stress": "пет+ух",
+          "caption": "Самец: петух",
+          "audioText": "Сам+ец: пет+ух.",
+          "audioBase": "Самец: петух."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "курица",
+          "stress": "к+урица",
+          "caption": "Самка: курица",
+          "audioText": "С+амка: к+урица.",
+          "audioBase": "Самка: курица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "цыплёнок",
+          "stress": "цыпл+ёнок",
+          "caption": "Детёныш: цыплёнок",
+          "audioText": "Дет+ёныш: цыпл+ёнок.",
+          "audioBase": "Детёныш: цыплёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "utka",
+      "title": "Утка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "селезень",
+          "stress": "с+елезень",
+          "caption": "Самец: селезень",
+          "audioText": "Сам+ец: с+елезень.",
+          "audioBase": "Самец: селезень."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "утка",
+          "stress": "+утка",
+          "caption": "Самка: утка",
+          "audioText": "С+амка: +утка.",
+          "audioBase": "Самка: утка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "утёнок",
+          "stress": "+утёнок",
+          "caption": "Детёныш: утёнок",
+          "audioText": "Дет+ёныш: +утёнок.",
+          "audioBase": "Детёныш: утёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "gus",
+      "title": "Гусь",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "гусь",
+          "stress": "гусь",
+          "caption": "Самец: гусь",
+          "audioText": "Сам+ец: гусь.",
+          "audioBase": "Самец: гусь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "гусыня",
+          "stress": "гус+ыня",
+          "caption": "Самка: гусыня",
+          "audioText": "С+амка: гус+ыня.",
+          "audioBase": "Самка: гусыня."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "гусёнок",
+          "stress": "гус+ёнок",
+          "caption": "Детёныш: гусёнок",
+          "audioText": "Дет+ёныш: гус+ёнок.",
+          "audioBase": "Детёныш: гусёнок."
+        }
+      },
+      "aliases": [
+        {
+          "role": "male",
+          "word": "гусак"
+        }
+      ]
+    },
+    {
+      "id": "indeyka",
+      "title": "Индейка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "индюк",
+          "stress": "инд+юк",
+          "caption": "Самец: индюк",
+          "audioText": "Сам+ец: инд+юк.",
+          "audioBase": "Самец: индюк."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "индейка",
+          "stress": "инд+ейка",
+          "caption": "Самка: индейка",
+          "audioText": "С+амка: инд+ейка.",
+          "audioBase": "Самка: индейка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "индюшонок",
+          "stress": "индюш+онок",
+          "caption": "Детёныш: индюшонок",
+          "audioText": "Дет+ёныш: индюш+онок.",
+          "audioBase": "Детёныш: индюшонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "perepyolka",
+      "title": "Перепёлка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "перепел",
+          "stress": "п+ерепел",
+          "caption": "Самец: перепел",
+          "audioText": "Сам+ец: п+ерепел.",
+          "audioBase": "Самец: перепел."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "перепёлка",
+          "stress": "переп+ёлка",
+          "caption": "Самка: перепёлка",
+          "audioText": "С+амка: переп+ёлка.",
+          "audioBase": "Самка: перепёлка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец перепёлки",
+          "stress": "птен+ец переп+ёлки",
+          "caption": "Детёныш: птенец перепёлки",
+          "audioText": "Дет+ёныш: птен+ец переп+ёлки.",
+          "audioBase": "Детёныш: птенец перепёлки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "fazan",
+      "title": "Фазан",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "фазан",
+          "stress": "фаз+ан",
+          "caption": "Самец: фазан",
+          "audioText": "Сам+ец: фаз+ан.",
+          "audioBase": "Самец: фазан."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "фазанка",
+          "stress": "фаз+анка",
+          "caption": "Самка: фазанка",
+          "audioText": "С+амка: фаз+анка.",
+          "audioBase": "Самка: фазанка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец фазана",
+          "stress": "птен+ец фаз+ана",
+          "caption": "Детёныш: птенец фазана",
+          "audioText": "Дет+ёныш: птен+ец фаз+ана.",
+          "audioBase": "Детёныш: птенец фазана."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "pavlin",
+      "title": "Павлин",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "павлин",
+          "stress": "павл+ин",
+          "caption": "Самец: павлин",
+          "audioText": "Сам+ец: павл+ин.",
+          "audioBase": "Самец: павлин."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "пава",
+          "stress": "п+ава",
+          "caption": "Самка: пава",
+          "audioText": "С+амка: п+ава.",
+          "audioBase": "Самка: пава."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец павлина",
+          "stress": "птен+ец павл+ина",
+          "caption": "Детёныш: птенец павлина",
+          "audioText": "Дет+ёныш: птен+ец павл+ина.",
+          "audioBase": "Детёныш: птенец павлина."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "golub",
+      "title": "Голубь",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "голубь",
+          "stress": "г+олубь",
+          "caption": "Самец: голубь",
+          "audioText": "Сам+ец: г+олубь.",
+          "audioBase": "Самец: голубь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "голубка",
+          "stress": "гол+убка",
+          "caption": "Самка: голубка",
+          "audioText": "С+амка: гол+убка.",
+          "audioBase": "Самка: голубка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "голубёнок",
+          "stress": "голуб+ёнок",
+          "caption": "Детёныш: голубёнок",
+          "audioText": "Дет+ёныш: голуб+ёнок.",
+          "audioBase": "Детёныш: голубёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "cesarka",
+      "title": "Цесарка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец цесарки",
+          "stress": "сам+ец цес+арки",
+          "caption": "Самец: самец цесарки",
+          "audioText": "Сам+ец: сам+ец цес+арки.",
+          "audioBase": "Самец: самец цесарки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "цесарка",
+          "stress": "цес+арка",
+          "caption": "Самка: цесарка",
+          "audioText": "С+амка: цес+арка.",
+          "audioBase": "Самка: цесарка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец цесарки",
+          "stress": "птен+ец цес+арки",
+          "caption": "Детёныш: птенец цесарки",
+          "audioText": "Дет+ёныш: птен+ец цес+арки.",
+          "audioBase": "Детёныш: птенец цесарки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kanareyka",
+      "title": "Канарейка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец канарейки",
+          "stress": "сам+ец канар+ейки",
+          "caption": "Самец: самец канарейки",
+          "audioText": "Сам+ец: сам+ец канар+ейки.",
+          "audioBase": "Самец: самец канарейки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "канарейка",
+          "stress": "канар+ейка",
+          "caption": "Самка: канарейка",
+          "audioText": "С+амка: канар+ейка.",
+          "audioBase": "Самка: канарейка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец канарейки",
+          "stress": "птен+ец канар+ейки",
+          "caption": "Детёныш: птенец канарейки",
+          "audioText": "Дет+ёныш: птен+ец канар+ейки.",
+          "audioBase": "Детёныш: птенец канарейки."
+        }
+      },
+      "aliases": [
+        {
+          "role": "male",
+          "word": "кенар"
+        }
+      ]
+    },
+    {
+      "id": "volnistyy_popugay",
+      "title": "Волнистый попугай",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец попугая",
+          "stress": "сам+ец попуг+ая",
+          "caption": "Самец: самец попугая",
+          "audioText": "Сам+ец: сам+ец попуг+ая.",
+          "audioBase": "Самец: самец попугая."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка попугая",
+          "stress": "с+амка попуг+ая",
+          "caption": "Самка: самка попугая",
+          "audioText": "С+амка: с+амка попуг+ая.",
+          "audioBase": "Самка: самка попугая."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец попугая",
+          "stress": "птен+ец попуг+ая",
+          "caption": "Детёныш: птенец попугая",
+          "audioText": "Дет+ёныш: птен+ец попуг+ая.",
+          "audioBase": "Детёныш: птенец попугая."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "straus",
+      "title": "Страус",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Домашние птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "страус",
+          "stress": "стр+аус",
+          "caption": "Самец: страус",
+          "audioText": "Сам+ец: стр+аус.",
+          "audioBase": "Самец: страус."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка страуса",
+          "stress": "с+амка стр+ауса",
+          "caption": "Самка: самка страуса",
+          "audioText": "С+амка: с+амка стр+ауса.",
+          "audioBase": "Самка: самка страуса."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "страусёнок",
+          "stress": "страус+ёнок",
+          "caption": "Детёныш: страусёнок",
+          "audioText": "Дет+ёныш: страус+ёнок.",
+          "audioBase": "Детёныш: страусёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "oryol",
+      "title": "Орёл",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "орёл",
+          "stress": "ор+ёл",
+          "caption": "Самец: орёл",
+          "audioText": "Сам+ец: ор+ёл.",
+          "audioBase": "Самец: орёл."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "орлица",
+          "stress": "орл+ица",
+          "caption": "Самка: орлица",
+          "audioText": "С+амка: орл+ица.",
+          "audioBase": "Самка: орлица."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "орлёнок",
+          "stress": "орл+ёнок",
+          "caption": "Детёныш: орлёнок",
+          "audioText": "Дет+ёныш: орл+ёнок.",
+          "audioBase": "Детёныш: орлёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "sokol",
+      "title": "Сокол",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "сокол",
+          "stress": "с+окол",
+          "caption": "Самец: сокол",
+          "audioText": "Сам+ец: с+окол.",
+          "audioBase": "Самец: сокол."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка сокола",
+          "stress": "с+амка с+окола",
+          "caption": "Самка: самка сокола",
+          "audioText": "С+амка: с+амка с+окола.",
+          "audioBase": "Самка: самка сокола."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "соколёнок",
+          "stress": "сокол+ёнок",
+          "caption": "Детёныш: соколёнок",
+          "audioText": "Дет+ёныш: сокол+ёнок.",
+          "audioBase": "Детёныш: соколёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "yastreb",
+      "title": "Ястреб",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "ястреб",
+          "stress": "+ястреб",
+          "caption": "Самец: ястреб",
+          "audioText": "Сам+ец: +ястреб.",
+          "audioBase": "Самец: ястреб."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка ястреба",
+          "stress": "с+амка +ястреба",
+          "caption": "Самка: самка ястреба",
+          "audioText": "С+амка: с+амка +ястреба.",
+          "audioBase": "Самка: самка ястреба."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "ястребёнок",
+          "stress": "ястреб+ёнок",
+          "caption": "Детёныш: ястребёнок",
+          "audioText": "Дет+ёныш: ястреб+ёнок.",
+          "audioBase": "Детёныш: ястребёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "filin",
+      "title": "Филин",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "филин",
+          "stress": "ф+илин",
+          "caption": "Самец: филин",
+          "audioText": "Сам+ец: ф+илин.",
+          "audioBase": "Самец: филин."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка филина",
+          "stress": "с+амка ф+илина",
+          "caption": "Самка: самка филина",
+          "audioText": "С+амка: с+амка ф+илина.",
+          "audioBase": "Самка: самка филина."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "филинёнок",
+          "stress": "филин+ёнок",
+          "caption": "Детёныш: филинёнок",
+          "audioText": "Дет+ёныш: филин+ёнок.",
+          "audioBase": "Детёныш: филинёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "sova",
+      "title": "Сова",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец совы",
+          "stress": "сам+ец сов+ы",
+          "caption": "Самец: самец совы",
+          "audioText": "Сам+ец: сам+ец сов+ы.",
+          "audioBase": "Самец: самец совы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка совы",
+          "stress": "с+амка сов+ы",
+          "caption": "Самка: самка совы",
+          "audioText": "С+амка: с+амка сов+ы.",
+          "audioBase": "Самка: самка совы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "совёнок",
+          "stress": "сов+ёнок",
+          "caption": "Детёныш: совёнок",
+          "audioText": "Дет+ёныш: сов+ёнок.",
+          "audioBase": "Детёныш: совёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "voron",
+      "title": "Ворон",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "ворон",
+          "stress": "в+орон",
+          "caption": "Самец: ворон",
+          "audioText": "Сам+ец: в+орон.",
+          "audioBase": "Самец: ворон."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка ворона",
+          "stress": "с+амка в+орона",
+          "caption": "Самка: самка ворона",
+          "audioText": "С+амка: с+амка в+орона.",
+          "audioBase": "Самка: самка ворона."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "воронёнок",
+          "stress": "ворон+ёнок",
+          "caption": "Детёныш: воронёнок",
+          "audioText": "Дет+ёныш: ворон+ёнок.",
+          "audioBase": "Детёныш: воронёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "vorona",
+      "title": "Ворона",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец вороны",
+          "stress": "сам+ец вор+оны",
+          "caption": "Самец: самец вороны",
+          "audioText": "Сам+ец: сам+ец вор+оны.",
+          "audioBase": "Самец: самец вороны."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка вороны",
+          "stress": "с+амка вор+оны",
+          "caption": "Самка: самка вороны",
+          "audioText": "С+амка: с+амка вор+оны.",
+          "audioBase": "Самка: самка вороны."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "воронёнок",
+          "stress": "ворон+ёнок",
+          "caption": "Детёныш: воронёнок",
+          "audioText": "Дет+ёныш: ворон+ёнок.",
+          "audioBase": "Детёныш: воронёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "soroka",
+      "title": "Сорока",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец сороки",
+          "stress": "сам+ец сор+оки",
+          "caption": "Самец: самец сороки",
+          "audioText": "Сам+ец: сам+ец сор+оки.",
+          "audioBase": "Самец: самец сороки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка сороки",
+          "stress": "с+амка сор+оки",
+          "caption": "Самка: самка сороки",
+          "audioText": "С+амка: с+амка сор+оки.",
+          "audioBase": "Самка: самка сороки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец сороки",
+          "stress": "птен+ец сор+оки",
+          "caption": "Детёныш: птенец сороки",
+          "audioText": "Дет+ёныш: птен+ец сор+оки.",
+          "audioBase": "Детёныш: птенец сороки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "galka",
+      "title": "Галка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец галки",
+          "stress": "сам+ец г+алки",
+          "caption": "Самец: самец галки",
+          "audioText": "Сам+ец: сам+ец г+алки.",
+          "audioBase": "Самец: самец галки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка галки",
+          "stress": "с+амка г+алки",
+          "caption": "Самка: самка галки",
+          "audioText": "С+амка: с+амка г+алки.",
+          "audioBase": "Самка: самка галки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "галчонок",
+          "stress": "галч+онок",
+          "caption": "Детёныш: галчонок",
+          "audioText": "Дет+ёныш: галч+онок.",
+          "audioBase": "Детёныш: галчонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "grach",
+      "title": "Грач",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "грач",
+          "stress": "гр+ач",
+          "caption": "Самец: грач",
+          "audioText": "Сам+ец: гр+ач.",
+          "audioBase": "Самец: грач."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка грача",
+          "stress": "с+амка грач+а",
+          "caption": "Самка: самка грача",
+          "audioText": "С+амка: с+амка грач+а.",
+          "audioBase": "Самка: самка грача."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "грачонок",
+          "stress": "грач+онок",
+          "caption": "Детёныш: грачонок",
+          "audioText": "Дет+ёныш: грач+онок.",
+          "audioBase": "Детёныш: грачонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "skvorec",
+      "title": "Скворец",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "скворец",
+          "stress": "сквор+ец",
+          "caption": "Самец: скворец",
+          "audioText": "Сам+ец: сквор+ец.",
+          "audioBase": "Самец: скворец."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка скворца",
+          "stress": "с+амка скворц+а",
+          "caption": "Самка: самка скворца",
+          "audioText": "С+амка: с+амка скворц+а.",
+          "audioBase": "Самка: самка скворца."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец скворца",
+          "stress": "птен+ец скворц+а",
+          "caption": "Детёныш: птенец скворца",
+          "audioText": "Дет+ёныш: птен+ец скворц+а.",
+          "audioBase": "Детёныш: птенец скворца."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "vorobey",
+      "title": "Воробей",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "воробей",
+          "stress": "вороб+ей",
+          "caption": "Самец: воробей",
+          "audioText": "Сам+ец: вороб+ей.",
+          "audioBase": "Самец: воробей."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка воробья",
+          "stress": "с+амка воробь+я",
+          "caption": "Самка: самка воробья",
+          "audioText": "С+амка: с+амка воробь+я.",
+          "audioBase": "Самка: самка воробья."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "воробьёнок",
+          "stress": "воробь+ёнок",
+          "caption": "Детёныш: воробьёнок",
+          "audioText": "Дет+ёныш: воробь+ёнок.",
+          "audioBase": "Детёныш: воробьёнок."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "птенец воробья"
+        }
+      ]
+    },
+    {
+      "id": "sinica",
+      "title": "Синица",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец синицы",
+          "stress": "сам+ец син+ицы",
+          "caption": "Самец: самец синицы",
+          "audioText": "Сам+ец: сам+ец син+ицы.",
+          "audioBase": "Самец: самец синицы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка синицы",
+          "stress": "с+амка син+ицы",
+          "caption": "Самка: самка синицы",
+          "audioText": "С+амка: с+амка син+ицы.",
+          "audioBase": "Самка: самка синицы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец синицы",
+          "stress": "птен+ец син+ицы",
+          "caption": "Детёныш: птенец синицы",
+          "audioText": "Дет+ёныш: птен+ец син+ицы.",
+          "audioBase": "Детёныш: птенец синицы."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "синичонок"
+        }
+      ]
+    },
+    {
+      "id": "snegir",
+      "title": "Снегирь",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "снегирь",
+          "stress": "снег+ирь",
+          "caption": "Самец: снегирь",
+          "audioText": "Сам+ец: снег+ирь.",
+          "audioBase": "Самец: снегирь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка снегиря",
+          "stress": "с+амка снегир+я",
+          "caption": "Самка: самка снегиря",
+          "audioText": "С+амка: с+амка снегир+я.",
+          "audioBase": "Самка: самка снегиря."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец снегиря",
+          "stress": "птен+ец снегир+я",
+          "caption": "Детёныш: птенец снегиря",
+          "audioText": "Дет+ёныш: птен+ец снегир+я.",
+          "audioBase": "Детёныш: птенец снегиря."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "dyatel",
+      "title": "Дятел",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "дятел",
+          "stress": "д+ятел",
+          "caption": "Самец: дятел",
+          "audioText": "Сам+ец: д+ятел.",
+          "audioBase": "Самец: дятел."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка дятла",
+          "stress": "с+амка д+ятла",
+          "caption": "Самка: самка дятла",
+          "audioText": "С+амка: с+амка д+ятла.",
+          "audioBase": "Самка: самка дятла."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец дятла",
+          "stress": "птен+ец д+ятла",
+          "caption": "Детёныш: птенец дятла",
+          "audioText": "Дет+ёныш: птен+ец д+ятла.",
+          "audioBase": "Детёныш: птенец дятла."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kukushka",
+      "title": "Кукушка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец кукушки",
+          "stress": "сам+ец кук+ушки",
+          "caption": "Самец: самец кукушки",
+          "audioText": "Сам+ец: сам+ец кук+ушки.",
+          "audioBase": "Самец: самец кукушки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка кукушки",
+          "stress": "с+амка кук+ушки",
+          "caption": "Самка: самка кукушки",
+          "audioText": "С+амка: с+амка кук+ушки.",
+          "audioBase": "Самка: самка кукушки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "кукушонок",
+          "stress": "кукуш+онок",
+          "caption": "Детёныш: кукушонок",
+          "audioText": "Дет+ёныш: кукуш+онок.",
+          "audioBase": "Детёныш: кукушонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "solovey",
+      "title": "Соловей",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "соловей",
+          "stress": "солов+ей",
+          "caption": "Самец: соловей",
+          "audioText": "Сам+ец: солов+ей.",
+          "audioBase": "Самец: соловей."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка соловья",
+          "stress": "с+амка соловь+я",
+          "caption": "Самка: самка соловья",
+          "audioText": "С+амка: с+амка соловь+я.",
+          "audioBase": "Самка: самка соловья."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "соловьёнок",
+          "stress": "соловь+ёнок",
+          "caption": "Детёныш: соловьёнок",
+          "audioText": "Дет+ёныш: соловь+ёнок.",
+          "audioBase": "Детёныш: соловьёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "drozd",
+      "title": "Дрозд",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "дрозд",
+          "stress": "дрозд",
+          "caption": "Самец: дрозд",
+          "audioText": "Сам+ец: дрозд.",
+          "audioBase": "Самец: дрозд."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка дрозда",
+          "stress": "с+амка дрозд+а",
+          "caption": "Самка: самка дрозда",
+          "audioText": "С+амка: с+амка дрозд+а.",
+          "audioBase": "Самка: самка дрозда."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец дрозда",
+          "stress": "птен+ец дрозд+а",
+          "caption": "Детёныш: птенец дрозда",
+          "audioText": "Дет+ёныш: птен+ец дрозд+а.",
+          "audioBase": "Детёныш: птенец дрозда."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "chizh",
+      "title": "Чиж",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "чиж",
+          "stress": "чиж",
+          "caption": "Самец: чиж",
+          "audioText": "Сам+ец: чиж.",
+          "audioBase": "Самец: чиж."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка чижа",
+          "stress": "с+амка чиж+а",
+          "caption": "Самка: самка чижа",
+          "audioText": "С+амка: с+амка чиж+а.",
+          "audioBase": "Самка: самка чижа."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "чижонок",
+          "stress": "чиж+онок",
+          "caption": "Детёныш: чижонок",
+          "audioText": "Дет+ёныш: чиж+онок.",
+          "audioBase": "Детёныш: чижонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "schegol",
+      "title": "Щегол",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "щегол",
+          "stress": "щег+ол",
+          "caption": "Самец: щегол",
+          "audioText": "Сам+ец: щег+ол.",
+          "audioBase": "Самец: щегол."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка щегла",
+          "stress": "с+амка щегл+а",
+          "caption": "Самка: самка щегла",
+          "audioText": "С+амка: с+амка щегл+а.",
+          "audioBase": "Самка: самка щегла."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "щеглёнок",
+          "stress": "щегл+ёнок",
+          "caption": "Детёныш: щеглёнок",
+          "audioText": "Дет+ёныш: щегл+ёнок.",
+          "audioBase": "Детёныш: щеглёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "aist",
+      "title": "Аист",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "аист",
+          "stress": "+аист",
+          "caption": "Самец: аист",
+          "audioText": "Сам+ец: +аист.",
+          "audioBase": "Самец: аист."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка аиста",
+          "stress": "с+амка +аиста",
+          "caption": "Самка: самка аиста",
+          "audioText": "С+амка: с+амка +аиста.",
+          "audioBase": "Самка: самка аиста."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "аистёнок",
+          "stress": "аист+ёнок",
+          "caption": "Детёныш: аистёнок",
+          "audioText": "Дет+ёныш: аист+ёнок.",
+          "audioBase": "Детёныш: аистёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "tsaplya",
+      "title": "Цапля",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец цапли",
+          "stress": "сам+ец ц+апли",
+          "caption": "Самец: самец цапли",
+          "audioText": "Сам+ец: сам+ец ц+апли.",
+          "audioBase": "Самец: самец цапли."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка цапли",
+          "stress": "с+амка ц+апли",
+          "caption": "Самка: самка цапли",
+          "audioText": "С+амка: с+амка ц+апли.",
+          "audioBase": "Самка: самка цапли."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец цапли",
+          "stress": "птен+ец ц+апли",
+          "caption": "Детёныш: птенец цапли",
+          "audioText": "Дет+ёныш: птен+ец ц+апли.",
+          "audioBase": "Детёныш: птенец цапли."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zhuravl",
+      "title": "Журавль",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "журавль",
+          "stress": "жур+авль",
+          "caption": "Самец: журавль",
+          "audioText": "Сам+ец: жур+авль.",
+          "audioBase": "Самец: журавль."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка журавля",
+          "stress": "с+амка журавл+я",
+          "caption": "Самка: самка журавля",
+          "audioText": "С+амка: с+амка журавл+я.",
+          "audioBase": "Самка: самка журавля."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "журавлёнок",
+          "stress": "журавл+ёнок",
+          "caption": "Детёныш: журавлёнок",
+          "audioText": "Дет+ёныш: журавл+ёнок.",
+          "audioBase": "Детёныш: журавлёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "lebed",
+      "title": "Лебедь",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "лебедь",
+          "stress": "л+ебедь",
+          "caption": "Самец: лебедь",
+          "audioText": "Сам+ец: л+ебедь.",
+          "audioBase": "Самец: лебедь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "лебёдка",
+          "stress": "леб+ёдка",
+          "caption": "Самка: лебёдка",
+          "audioText": "С+амка: леб+ёдка.",
+          "audioBase": "Самка: лебёдка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "лебедёнок",
+          "stress": "лебед+ёнок",
+          "caption": "Детёныш: лебедёнок",
+          "audioText": "Дет+ёныш: лебед+ёнок.",
+          "audioBase": "Детёныш: лебедёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "teterev",
+      "title": "Тетерев",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "тетерев",
+          "stress": "т+етерев",
+          "caption": "Самец: тетерев",
+          "audioText": "Сам+ец: т+етерев.",
+          "audioBase": "Самец: тетерев."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "тетёрка",
+          "stress": "тет+ёрка",
+          "caption": "Самка: тетёрка",
+          "audioText": "С+амка: тет+ёрка.",
+          "audioBase": "Самка: тетёрка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец тетерева",
+          "stress": "птен+ец т+етерева",
+          "caption": "Детёныш: птенец тетерева",
+          "audioText": "Дет+ёныш: птен+ец т+етерева.",
+          "audioBase": "Детёныш: птенец тетерева."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "gluhar",
+      "title": "Глухарь",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "глухарь",
+          "stress": "глух+арь",
+          "caption": "Самец: глухарь",
+          "audioText": "Сам+ец: глух+арь.",
+          "audioBase": "Самец: глухарь."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "глухарка",
+          "stress": "глух+арка",
+          "caption": "Самка: глухарка",
+          "audioText": "С+амка: глух+арка.",
+          "audioBase": "Самка: глухарка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец глухаря",
+          "stress": "птен+ец глухар+я",
+          "caption": "Детёныш: птенец глухаря",
+          "audioText": "Дет+ёныш: птен+ец глухар+я.",
+          "audioBase": "Детёныш: птенец глухаря."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "pingvin",
+      "title": "Пингвин",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "пингвин",
+          "stress": "пингв+ин",
+          "caption": "Самец: пингвин",
+          "audioText": "Сам+ец: пингв+ин.",
+          "audioBase": "Самец: пингвин."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка пингвина",
+          "stress": "с+амка пингв+ина",
+          "caption": "Самка: самка пингвина",
+          "audioText": "С+амка: с+амка пингв+ина.",
+          "audioBase": "Самка: самка пингвина."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "пингвинёнок",
+          "stress": "пингвин+ёнок",
+          "caption": "Детёныш: пингвинёнок",
+          "audioText": "Дет+ёныш: пингвин+ёнок.",
+          "audioBase": "Детёныш: пингвинёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "flamingo",
+      "title": "Фламинго",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец фламинго",
+          "stress": "сам+ец флам+инго",
+          "caption": "Самец: самец фламинго",
+          "audioText": "Сам+ец: сам+ец флам+инго.",
+          "audioBase": "Самец: самец фламинго."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка фламинго",
+          "stress": "с+амка флам+инго",
+          "caption": "Самка: самка фламинго",
+          "audioText": "С+амка: с+амка флам+инго.",
+          "audioBase": "Самка: самка фламинго."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец фламинго",
+          "stress": "птен+ец флам+инго",
+          "caption": "Детёныш: птенец фламинго",
+          "audioText": "Дет+ёныш: птен+ец флам+инго.",
+          "audioBase": "Детёныш: птенец фламинго."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "pelikan",
+      "title": "Пеликан",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "пеликан",
+          "stress": "пелик+ан",
+          "caption": "Самец: пеликан",
+          "audioText": "Сам+ец: пелик+ан.",
+          "audioBase": "Самец: пеликан."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка пеликана",
+          "stress": "с+амка пелик+ана",
+          "caption": "Самка: самка пеликана",
+          "audioText": "С+амка: с+амка пелик+ана.",
+          "audioBase": "Самка: самка пеликана."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец пеликана",
+          "stress": "птен+ец пелик+ана",
+          "caption": "Детёныш: птенец пеликана",
+          "audioText": "Дет+ёныш: птен+ец пелик+ана.",
+          "audioBase": "Детёныш: птенец пеликана."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "lastochka",
+      "title": "Ласточка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец ласточки",
+          "stress": "сам+ец л+асточки",
+          "caption": "Самец: самец ласточки",
+          "audioText": "Сам+ец: сам+ец л+асточки.",
+          "audioBase": "Самец: самец ласточки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка ласточки",
+          "stress": "с+амка л+асточки",
+          "caption": "Самка: самка ласточки",
+          "audioText": "С+амка: с+амка л+асточки.",
+          "audioBase": "Самка: самка ласточки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец ласточки",
+          "stress": "птен+ец л+асточки",
+          "caption": "Детёныш: птенец ласточки",
+          "audioText": "Дет+ёныш: птен+ец л+асточки.",
+          "audioBase": "Детёныш: птенец ласточки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zyablik",
+      "title": "Зяблик",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "зяблик",
+          "stress": "з+яблик",
+          "caption": "Самец: зяблик",
+          "audioText": "Сам+ец: з+яблик.",
+          "audioBase": "Самец: зяблик."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка зяблика",
+          "stress": "с+амка з+яблика",
+          "caption": "Самка: самка зяблика",
+          "audioText": "С+амка: с+амка з+яблика.",
+          "audioBase": "Самка: самка зяблика."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец зяблика",
+          "stress": "птен+ец з+яблика",
+          "caption": "Детёныш: птенец зяблика",
+          "audioText": "Дет+ёныш: птен+ец з+яблика.",
+          "audioBase": "Детёныш: птенец зяблика."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zhavoronok",
+      "title": "Жаворонок",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "жаворонок",
+          "stress": "ж+аворонок",
+          "caption": "Самец: жаворонок",
+          "audioText": "Сам+ец: ж+аворонок.",
+          "audioBase": "Самец: жаворонок."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка жаворонка",
+          "stress": "с+амка ж+аворонка",
+          "caption": "Самка: самка жаворонка",
+          "audioText": "С+амка: с+амка ж+аворонка.",
+          "audioBase": "Самка: самка жаворонка."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец жаворонка",
+          "stress": "птен+ец ж+аворонка",
+          "caption": "Детёныш: птенец жаворонка",
+          "audioText": "Дет+ёныш: птен+ец ж+аворонка.",
+          "audioBase": "Детёныш: птенец жаворонка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "chayka",
+      "title": "Чайка",
+      "category": "birds",
+      "categoryTitle": "Птицы",
+      "group": "Дикие птицы",
+      "kind": "bird",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец чайки",
+          "stress": "сам+ец ч+айки",
+          "caption": "Самец: самец чайки",
+          "audioText": "Сам+ец: сам+ец ч+айки.",
+          "audioBase": "Самец: самец чайки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка чайки",
+          "stress": "с+амка ч+айки",
+          "caption": "Самка: самка чайки",
+          "audioText": "С+амка: с+амка ч+айки.",
+          "audioBase": "Самка: самка чайки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "птенец чайки",
+          "stress": "птен+ец ч+айки",
+          "caption": "Детёныш: птенец чайки",
+          "audioText": "Дет+ёныш: птен+ец ч+айки.",
+          "audioBase": "Детёныш: птенец чайки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kit",
+      "title": "Кит",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "кит",
+          "stress": "кит",
+          "caption": "Самец: кит",
+          "audioText": "Сам+ец: кит.",
+          "audioBase": "Самец: кит."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка кита",
+          "stress": "с+амка кит+а",
+          "caption": "Самка: самка кита",
+          "audioText": "С+амка: с+амка кит+а.",
+          "audioBase": "Самка: самка кита."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "китёнок",
+          "stress": "кит+ёнок",
+          "caption": "Детёныш: китёнок",
+          "audioText": "Дет+ёныш: кит+ёнок.",
+          "audioBase": "Детёныш: китёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "delfin",
+      "title": "Дельфин",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "дельфин",
+          "stress": "дельф+ин",
+          "caption": "Самец: дельфин",
+          "audioText": "Сам+ец: дельф+ин.",
+          "audioBase": "Самец: дельфин."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка дельфина",
+          "stress": "с+амка дельф+ина",
+          "caption": "Самка: самка дельфина",
+          "audioText": "С+амка: с+амка дельф+ина.",
+          "audioBase": "Самка: самка дельфина."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "дельфинёнок",
+          "stress": "дельфин+ёнок",
+          "caption": "Детёныш: дельфинёнок",
+          "audioText": "Дет+ёныш: дельфин+ёнок.",
+          "audioBase": "Детёныш: дельфинёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "kosatka",
+      "title": "Косатка",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец косатки",
+          "stress": "сам+ец кос+атки",
+          "caption": "Самец: самец косатки",
+          "audioText": "Сам+ец: сам+ец кос+атки.",
+          "audioBase": "Самец: самец косатки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка косатки",
+          "stress": "с+амка кос+атки",
+          "caption": "Самка: самка косатки",
+          "audioText": "С+амка: с+амка кос+атки.",
+          "audioBase": "Самка: самка косатки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш косатки",
+          "stress": "дет+ёныш кос+атки",
+          "caption": "Детёныш: детёныш косатки",
+          "audioText": "Дет+ёныш: дет+ёныш кос+атки.",
+          "audioBase": "Детёныш: детёныш косатки."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "morzh",
+      "title": "Морж",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "морж",
+          "stress": "морж",
+          "caption": "Самец: морж",
+          "audioText": "Сам+ец: морж.",
+          "audioBase": "Самец: морж."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "моржиха",
+          "stress": "морж+иха",
+          "caption": "Самка: моржиха",
+          "audioText": "С+амка: морж+иха.",
+          "audioBase": "Самка: моржиха."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "моржонок",
+          "stress": "морж+онок",
+          "caption": "Детёныш: моржонок",
+          "audioText": "Дет+ёныш: морж+онок.",
+          "audioBase": "Детёныш: моржонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "tyulen",
+      "title": "Тюлень",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "тюлень",
+          "stress": "тюл+ень",
+          "caption": "Самец: тюлень",
+          "audioText": "Сам+ец: тюл+ень.",
+          "audioBase": "Самец: тюлень."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка тюленя",
+          "stress": "с+амка тюл+еня",
+          "caption": "Самка: самка тюленя",
+          "audioText": "С+амка: с+амка тюл+еня.",
+          "audioBase": "Самка: самка тюленя."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "тюленёнок",
+          "stress": "тюлен+ёнок",
+          "caption": "Детёныш: тюленёнок",
+          "audioText": "Дет+ёныш: тюлен+ёнок.",
+          "audioBase": "Детёныш: тюленёнок."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "белёк"
+        }
+      ]
+    },
+    {
+      "id": "morskoy_kotik",
+      "title": "Морской котик",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец морского котика",
+          "stress": "сам+ец морск+ого к+отика",
+          "caption": "Самец: самец морского котика",
+          "audioText": "Сам+ец: сам+ец морск+ого к+отика.",
+          "audioBase": "Самец: самец морского котика."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка морского котика",
+          "stress": "с+амка морск+ого к+отика",
+          "caption": "Самка: самка морского котика",
+          "audioText": "С+амка: с+амка морск+ого к+отика.",
+          "audioBase": "Самка: самка морского котика."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш морского котика",
+          "stress": "дет+ёныш морск+ого к+отика",
+          "caption": "Детёныш: детёныш морского котика",
+          "audioText": "Дет+ёныш: дет+ёныш морск+ого к+отика.",
+          "audioBase": "Детёныш: детёныш морского котика."
+        }
+      },
+      "aliases": [
+        {
+          "role": "male",
+          "word": "секач"
+        }
+      ]
+    },
+    {
+      "id": "kalan",
+      "title": "Калан",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Водные млекопитающие",
+      "kind": "mammal",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец калана",
+          "stress": "сам+ец кал+ана",
+          "caption": "Самец: самец калана",
+          "audioText": "Сам+ец: сам+ец кал+ана.",
+          "audioBase": "Самец: самец калана."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка калана",
+          "stress": "с+амка кал+ана",
+          "caption": "Самка: самка калана",
+          "audioText": "С+амка: с+амка кал+ана.",
+          "audioBase": "Самка: самка калана."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш калана",
+          "stress": "дет+ёныш кал+ана",
+          "caption": "Детёныш: детёныш калана",
+          "audioText": "Дет+ёныш: дет+ёныш кал+ана.",
+          "audioBase": "Детёныш: детёныш калана."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "schuka",
+      "title": "Щука",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Рыбы",
+      "kind": "fish",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец щуки",
+          "stress": "сам+ец щ+уки",
+          "caption": "Самец: самец щуки",
+          "audioText": "Сам+ец: сам+ец щ+уки.",
+          "audioBase": "Самец: самец щуки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка щуки",
+          "stress": "с+амка щ+уки",
+          "caption": "Самка: самка щуки",
+          "audioText": "С+амка: с+амка щ+уки.",
+          "audioBase": "Самка: самка щуки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "щурёнок",
+          "stress": "щур+ёнок",
+          "caption": "Детёныш: щурёнок",
+          "audioText": "Дет+ёныш: щур+ёнок.",
+          "audioBase": "Детёныш: щурёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "som",
+      "title": "Сом",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Рыбы",
+      "kind": "fish",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "сом",
+          "stress": "сом",
+          "caption": "Самец: сом",
+          "audioText": "Сам+ец: сом.",
+          "audioBase": "Самец: сом."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка сома",
+          "stress": "с+амка сом+а",
+          "caption": "Самка: самка сома",
+          "audioText": "С+амка: с+амка сом+а.",
+          "audioBase": "Самка: самка сома."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "малёк",
+          "stress": "мал+ёк",
+          "caption": "Детёныш: малёк",
+          "audioText": "Дет+ёныш: мал+ёк.",
+          "audioBase": "Детёныш: малёк."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "akula",
+      "title": "Акула",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Рыбы",
+      "kind": "fish",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец акулы",
+          "stress": "сам+ец ак+улы",
+          "caption": "Самец: самец акулы",
+          "audioText": "Сам+ец: сам+ец ак+улы.",
+          "audioBase": "Самец: самец акулы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка акулы",
+          "stress": "с+амка ак+улы",
+          "caption": "Самка: самка акулы",
+          "audioText": "С+амка: с+амка ак+улы.",
+          "audioBase": "Самка: самка акулы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "акулёнок",
+          "stress": "акул+ёнок",
+          "caption": "Детёныш: акулёнок",
+          "audioText": "Дет+ёныш: акул+ёнок.",
+          "audioBase": "Детёныш: акулёнок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "morskoy_konyok",
+      "title": "Морской конёк",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Рыбы",
+      "kind": "fish",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец морского конька",
+          "stress": "сам+ец морск+ого коньк+а",
+          "caption": "Самец: самец морского конька",
+          "audioText": "Сам+ец: сам+ец морск+ого коньк+а.",
+          "audioBase": "Самец: самец морского конька."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка морского конька",
+          "stress": "с+амка морск+ого коньк+а",
+          "caption": "Самка: самка морского конька",
+          "audioText": "С+амка: с+амка морск+ого коньк+а.",
+          "audioBase": "Самка: самка морского конька."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "малёк",
+          "stress": "мал+ёк",
+          "caption": "Детёныш: малёк",
+          "audioText": "Дет+ёныш: мал+ёк.",
+          "audioBase": "Детёныш: малёк."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "krab",
+      "title": "Краб",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец краба",
+          "stress": "сам+ец кр+аба",
+          "caption": "Самец: самец краба",
+          "audioText": "Сам+ец: сам+ец кр+аба.",
+          "audioBase": "Самец: самец краба."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка краба",
+          "stress": "с+амка кр+аба",
+          "caption": "Самка: самка краба",
+          "audioText": "С+амка: с+амка кр+аба.",
+          "audioBase": "Самка: самка краба."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "rak",
+      "title": "Рак",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец рака",
+          "stress": "сам+ец р+ака",
+          "caption": "Самец: самец рака",
+          "audioText": "Сам+ец: сам+ец р+ака.",
+          "audioBase": "Самец: самец рака."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка рака",
+          "stress": "с+амка р+ака",
+          "caption": "Самка: самка рака",
+          "audioText": "С+амка: с+амка р+ака.",
+          "audioBase": "Самка: самка рака."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "krevetka",
+      "title": "Креветка",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец креветки",
+          "stress": "сам+ец крев+етки",
+          "caption": "Самец: самец креветки",
+          "audioText": "Сам+ец: сам+ец крев+етки.",
+          "audioBase": "Самец: самец креветки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка креветки",
+          "stress": "с+амка крев+етки",
+          "caption": "Самка: самка креветки",
+          "audioText": "С+амка: с+амка крев+етки.",
+          "audioBase": "Самка: самка креветки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "omar",
+      "title": "Омар",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец омара",
+          "stress": "сам+ец +омара",
+          "caption": "Самец: самец омара",
+          "audioText": "Сам+ец: сам+ец +омара.",
+          "audioBase": "Самец: самец омара."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка омара",
+          "stress": "с+амка +омара",
+          "caption": "Самка: самка омара",
+          "audioText": "С+амка: с+амка +омара.",
+          "audioBase": "Самка: самка омара."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "osmynog",
+      "title": "Осьминог",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "осьминог",
+          "stress": "осьмин+ог",
+          "caption": "Самец: осьминог",
+          "audioText": "Сам+ец: осьмин+ог.",
+          "audioBase": "Самец: осьминог."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка осьминога",
+          "stress": "с+амка осьмин+ога",
+          "caption": "Самка: самка осьминога",
+          "audioText": "С+амка: с+амка осьмин+ога.",
+          "audioBase": "Самка: самка осьминога."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "детёныш осьминога",
+          "stress": "дет+ёныш осьмин+ога",
+          "caption": "Детёныш: детёныш осьминога",
+          "audioText": "Дет+ёныш: дет+ёныш осьмин+ога.",
+          "audioBase": "Детёныш: детёныш осьминога."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "осьминожек"
+        }
+      ]
+    },
+    {
+      "id": "meduza",
+      "title": "Медуза",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец медузы",
+          "stress": "сам+ец мед+узы",
+          "caption": "Самец: самец медузы",
+          "audioText": "Сам+ец: сам+ец мед+узы.",
+          "audioBase": "Самец: самец медузы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка медузы",
+          "stress": "с+амка мед+узы",
+          "caption": "Самка: самка медузы",
+          "audioText": "С+амка: с+амка мед+узы.",
+          "audioBase": "Самка: самка медузы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "morskaya_zvezda",
+      "title": "Морская звезда",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "Беспозвоночные",
+      "kind": "invertebrate",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец морской звезды",
+          "stress": "сам+ец морск+ой звезд+ы",
+          "caption": "Самец: самец морской звезды",
+          "audioText": "Сам+ец: сам+ец морск+ой звезд+ы.",
+          "audioBase": "Самец: самец морской звезды."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка морской звезды",
+          "stress": "с+амка морск+ой звезд+ы",
+          "caption": "Самка: самка морской звезды",
+          "audioText": "С+амка: с+амка морск+ой звезд+ы.",
+          "audioBase": "Самка: самка морской звезды."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "krokodil",
+      "title": "Крокодил",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "reptile",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "крокодил",
+          "stress": "крокод+ил",
+          "caption": "Самец: крокодил",
+          "audioText": "Сам+ец: крокод+ил.",
+          "audioBase": "Самец: крокодил."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка крокодила",
+          "stress": "с+амка крокод+ила",
+          "caption": "Самка: самка крокодила",
+          "audioText": "С+амка: с+амка крокод+ила.",
+          "audioBase": "Самка: самка крокодила."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "крокодильчик",
+          "stress": "крокод+ильчик",
+          "caption": "Детёныш: крокодильчик",
+          "audioText": "Дет+ёныш: крокод+ильчик.",
+          "audioBase": "Детёныш: крокодильчик."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "cherepaha",
+      "title": "Черепаха",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "reptile",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец черепахи",
+          "stress": "сам+ец череп+ахи",
+          "caption": "Самец: самец черепахи",
+          "audioText": "Сам+ец: сам+ец череп+ахи.",
+          "audioBase": "Самец: самец черепахи."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка черепахи",
+          "stress": "с+амка череп+ахи",
+          "caption": "Самка: самка черепахи",
+          "audioText": "С+амка: с+амка череп+ахи.",
+          "audioBase": "Самка: самка черепахи."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "черепашонок",
+          "stress": "черепаш+онок",
+          "caption": "Детёныш: черепашонок",
+          "audioText": "Дет+ёныш: черепаш+онок.",
+          "audioBase": "Детёныш: черепашонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "uzh",
+      "title": "Уж",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "reptile",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "уж",
+          "stress": "уж",
+          "caption": "Самец: уж",
+          "audioText": "Сам+ец: уж.",
+          "audioBase": "Самец: уж."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка ужа",
+          "stress": "с+амка уж+а",
+          "caption": "Самка: самка ужа",
+          "audioText": "С+амка: с+амка уж+а.",
+          "audioBase": "Самка: самка ужа."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "ужонок",
+          "stress": "уж+онок",
+          "caption": "Детёныш: ужонок",
+          "audioText": "Дет+ёныш: уж+онок.",
+          "audioBase": "Детёныш: ужонок."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "zmeya",
+      "title": "Змея",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "reptile",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец змеи",
+          "stress": "сам+ец зме+и",
+          "caption": "Самец: самец змеи",
+          "audioText": "Сам+ец: сам+ец зме+и.",
+          "audioBase": "Самец: самец змеи."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка змеи",
+          "stress": "с+амка зме+и",
+          "caption": "Самка: самка змеи",
+          "audioText": "С+амка: с+амка зме+и.",
+          "audioBase": "Самка: самка змеи."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "змеёныш",
+          "stress": "зме+ёныш",
+          "caption": "Детёныш: змеёныш",
+          "audioText": "Дет+ёныш: зме+ёныш.",
+          "audioBase": "Детёныш: змеёныш."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "lyagushka",
+      "title": "Лягушка",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "amphibian",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец лягушки",
+          "stress": "сам+ец ляг+ушки",
+          "caption": "Самец: самец лягушки",
+          "audioText": "Сам+ец: сам+ец ляг+ушки.",
+          "audioBase": "Самец: самец лягушки."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка лягушки",
+          "stress": "с+амка ляг+ушки",
+          "caption": "Самка: самка лягушки",
+          "audioText": "С+амка: с+амка ляг+ушки.",
+          "audioBase": "Самка: самка лягушки."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "головастик",
+          "stress": "голов+астик",
+          "caption": "Детёныш: головастик",
+          "audioText": "Дет+ёныш: голов+астик.",
+          "audioBase": "Детёныш: головастик."
+        }
+      },
+      "aliases": [
+        {
+          "role": "young",
+          "word": "лягушонок"
+        }
+      ]
+    },
+    {
+      "id": "zhaba",
+      "title": "Жаба",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "amphibian",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "самец жабы",
+          "stress": "сам+ец ж+абы",
+          "caption": "Самец: самец жабы",
+          "audioText": "Сам+ец: сам+ец ж+абы.",
+          "audioBase": "Самец: самец жабы."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка жабы",
+          "stress": "с+амка ж+абы",
+          "caption": "Самка: самка жабы",
+          "audioText": "С+амка: с+амка ж+абы.",
+          "audioBase": "Самка: самка жабы."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "головастик",
+          "stress": "голов+астик",
+          "caption": "Детёныш: головастик",
+          "audioText": "Дет+ёныш: голов+астик.",
+          "audioBase": "Детёныш: головастик."
+        }
+      },
+      "aliases": []
+    },
+    {
+      "id": "triton",
+      "title": "Тритон",
+      "category": "water",
+      "categoryTitle": "Водный мир",
+      "group": "У воды",
+      "kind": "amphibian",
+      "roles": {
+        "male": {
+          "role": "male",
+          "roleTitle": "Самец",
+          "roleTitleStress": "Сам+ец",
+          "word": "тритон",
+          "stress": "трит+он",
+          "caption": "Самец: тритон",
+          "audioText": "Сам+ец: трит+он.",
+          "audioBase": "Самец: тритон."
+        },
+        "female": {
+          "role": "female",
+          "roleTitle": "Самка",
+          "roleTitleStress": "С+амка",
+          "word": "самка тритона",
+          "stress": "с+амка трит+она",
+          "caption": "Самка: самка тритона",
+          "audioText": "С+амка: с+амка трит+она.",
+          "audioBase": "Самка: самка тритона."
+        },
+        "young": {
+          "role": "young",
+          "roleTitle": "Детёныш",
+          "roleTitleStress": "Дет+ёныш",
+          "word": "личинка",
+          "stress": "лич+инка",
+          "caption": "Детёныш: личинка",
+          "audioText": "Дет+ёныш: лич+инка.",
+          "audioBase": "Детёныш: личинка."
+        }
+      },
+      "aliases": []
+    }
+  ]
+}

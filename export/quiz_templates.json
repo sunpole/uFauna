@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "description": "Заготовки групп вопросов и словесные шаблоны для собственной генерации",
+    "placeholders": {
+      "youngGen": "родительный падеж названия детёныша (кто? у телёнка)",
+      "youngNom": "именительный падеж названия детёныша (теленок; для общих слов уточняется: белый медвежонок)",
+      "femaleAnchorGen": "родительный падеж самки или основы «самка + ...» (у коровы, у жирафа)",
+      "maleAnchorGen": "родительный падеж самца или основы «самец + ...» (у быка, у пса)",
+      "female": "именительный падеж самки",
+      "male": "именительный падеж самца",
+      "young": "именительный падеж детёныша (как в базе)"
+    },
+    "note": "В questions.json шаблоны уже подставлены для всех 136 карточек; здесь — исходные заготовки."
+  },
+  "types": [
+    {
+      "id": "mom_of_young",
+      "shortTitle": "Кто мама?",
+      "title": "Кто мама у детёныша?",
+      "description": "Дан детёныш — нужно выбрать его маму (самку).",
+      "answerRole": "female",
+      "ageHint": "4–10 лет",
+      "template": "Кто мама у {youngGen}?",
+      "variants": [
+        "Кто мама у {youngGen}?",
+        "Как зовут маму {youngGen}?"
+      ],
+      "example": {
+        "prompt": "Кто мама у телёнка?",
+        "answer": "корова"
+      },
+      "count": 136
+    },
+    {
+      "id": "dad_of_young",
+      "shortTitle": "Кто папа?",
+      "title": "Кто папа у детёныша?",
+      "description": "Дан детёныш — нужно выбрать его папу (самца).",
+      "answerRole": "male",
+      "ageHint": "4–10 лет",
+      "template": "Кто папа у {youngGen}?",
+      "variants": [
+        "Кто папа у {youngGen}?",
+        "Как зовут папу {youngGen}?"
+      ],
+      "example": {
+        "prompt": "Кто папа у телёнка?",
+        "answer": "бык"
+      },
+      "count": 136
+    },
+    {
+      "id": "young_of_female",
+      "shortTitle": "Малыш у мамы",
+      "title": "Как зовут детёныша самки?",
+      "description": "Дана самка — нужно выбрать её детёныша.",
+      "answerRole": "young",
+      "ageHint": "4–10 лет",
+      "template": "Как зовут детёныша {femaleAnchorGen}?",
+      "variants": [
+        "Как зовут детёныша {femaleAnchorGen}?",
+        "Кто малыш у {femaleAnchorGen}?"
+      ],
+      "example": {
+        "prompt": "Как зовут детёныша коровы?",
+        "answer": "телёнок"
+      },
+      "count": 136
+    },
+    {
+      "id": "young_of_male",
+      "shortTitle": "Малыш у папы",
+      "title": "Как зовут детёныша самца?",
+      "description": "Дан самец — нужно выбрать его детёныша.",
+      "answerRole": "young",
+      "ageHint": "4–10 лет",
+      "template": "Как зовут детёныша {maleAnchorGen}?",
+      "variants": [
+        "Как зовут детёныша {maleAnchorGen}?",
+        "Кто малыш у {maleAnchorGen}?"
+      ],
+      "example": {
+        "prompt": "Как зовут детёныша быка?",
+        "answer": "телёнок"
+      },
+      "count": 136
+    },
+    {
+      "id": "male_of_female",
+      "shortTitle": "Самец для самки",
+      "title": "Кто самец у самки?",
+      "description": "Дана самка — нужно выбрать самца (папу).",
+      "answerRole": "male",
+      "ageHint": "5–10 лет",
+      "template": "Кто самец у {femaleAnchorGen}?",
+      "variants": [
+        "Кто самец у {femaleAnchorGen}?",
+        "Как называют самца {femaleAnchorGen}?"
+      ],
+      "example": {
+        "prompt": "Кто самец у коровы?",
+        "answer": "бык"
+      },
+      "count": 136
+    },
+    {
+      "id": "female_of_male",
+      "shortTitle": "Самка для самца",
+      "title": "Кто самка у самца?",
+      "description": "Дан самец — нужно выбрать самку (маму).",
+      "answerRole": "female",
+      "ageHint": "5–10 лет",
+      "template": "Кто самка у {maleAnchorGen}?",
+      "variants": [
+        "Кто самка у {maleAnchorGen}?",
+        "Как называют самку {maleAnchorGen}?"
+      ],
+      "example": {
+        "prompt": "Кто самка у быка?",
+        "answer": "корова"
+      },
+      "count": 136
+    }
+  ]
+}

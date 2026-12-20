@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "voice": "kseniya",
+    "engine": "silero v5.6 (v5_6_ru)",
+    "rate": "95%",
+    "clips": 7
+  },
+  "clips": {
+    "correct-1": {
+      "id": "correct-1",
+      "text": "Молодец! Правильно!",
+      "file": "assets/audio/feedback/correct-1.mp3",
+      "durationSec": 2.212,
+      "bytes": 18224,
+      "sha256": "db9213876aa0b4dec4413dcfd9ff39a73258c4bd29e308197894dd1c33399b16"
+    },
+    "correct-2": {
+      "id": "correct-2",
+      "text": "Верно! Ты угадал!",
+      "file": "assets/audio/feedback/correct-2.mp3",
+      "durationSec": 2.087,
+      "bytes": 17179,
+      "sha256": "d8f17e38f9bfdf187fa3dc16333d57371000191bf425de7343bd73f58afda458"
+    },
+    "correct-3": {
+      "id": "correct-3",
+      "text": "Отлично! Всё правильно!",
+      "file": "assets/audio/feedback/correct-3.mp3",
+      "durationSec": 2.375,
+      "bytes": 19478,
+      "sha256": "9c4a9727a358f3a53de92befae65937273aa0b3b5d9fa2d9c4946d741e21ecba"
+    },
+    "wrong-1": {
+      "id": "wrong-1",
+      "text": "Почти! Давай посмотрим правильный ответ.",
+      "file": "assets/audio/feedback/wrong-1.mp3",
+      "durationSec": 3.288,
+      "bytes": 26792,
+      "sha256": "fc908f0858ce998aaa03aae2627d622bba36046c7cb7980ab333bdec33eb997f"
+    },
+    "wrong-2": {
+      "id": "wrong-2",
+      "text": "Не угадал! Но ты молодец, что попробовал.",
+      "file": "assets/audio/feedback/wrong-2.mp3",
+      "durationSec": 3.35,
+      "bytes": 27419,
+      "sha256": "52226a49837611bff385a570eac9e8087a9aab100004c56978b58c787b465e21"
+    },
+    "finish-1": {
+      "id": "finish-1",
+      "text": "Игра окончена! Ты отлично поиграл!",
+      "file": "assets/audio/feedback/finish-1.mp3",
+      "durationSec": 3.1,
+      "bytes": 25329,
+      "sha256": "b1db801b91446c2968f2b2b978c99038bd91498ae69ca2d67e09c39e74da3030"
+    },
+    "finish-2": {
+      "id": "finish-2",
+      "text": "Здорово! Ты настоящий знаток животных!",
+      "file": "assets/audio/feedback/finish-2.mp3",
+      "durationSec": 3.5,
+      "bytes": 28464,
+      "sha256": "e8b01907d4e8c792bea83bb24430cb14de054ceaa5cdfcf3e338eb0f137ab565"
+    }
+  }
+}

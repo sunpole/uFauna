@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uFauna — минимальный веб-пример</title>
+<style>
+  body{font-family:"Segoe UI",Arial,sans-serif;background:#FBF5EA;color:#1E2A30;margin:0;padding:24px}
+  main{max-width:860px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  p{color:#56646C;line-height:1.45}
+  button{font:inherit;cursor:pointer}
+  .card,.quiz{background:#fff;border:1px solid #E9E0D2;border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 8px 22px rgba(64,45,20,.07)}
+  .roles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+  .role{border:0;border-radius:14px;padding:12px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .role small{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  .role strong{font-size:19px}
+  .male{background:#EBF4FF;color:#1B4F9C}.female{background:#FFF1EC;color:#A34128}.young{background:#EFF8E6;color:#2E6D27}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .opt{border:2px solid #D8CCB8;background:#fff;border-radius:14px;padding:12px 14px;font-size:18px;font-weight:700;text-align:left;color:#1E2A30}
+  .opt.ok{border-color:#2E7D32;background:#EAF7E4}.opt.bad{border-color:#B23A26;background:#FFF0EB}
+  .status{min-height:24px;font-weight:700;margin-top:10px}
+  .small{font-size:13px}
+  @media(max-width:620px){.roles,.opts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>uFauna — минимальный веб-пример</h1>
+  <p class="small">Читает <code>animals.json</code>, <code>questions.json</code> и играет аудио из <code>assets/audio/</code>. Запусти любой статический сервер из корня комплекта и открой этот файл: например, <code>python -m http.server 8000</code> → <code>http://localhost:8000/examples/web/</code>.</p>
+  <section class="card" id="card" aria-live="polite">Загрузка карточки…</section>
+  <section class="quiz" id="quiz" aria-live="polite">Загрузка вопроса…</section>
+</main>
+<script>
+(async () => {
+  const BASE = '../../';
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  let audio = null;
+  const play = (rel) => { if (audio) audio.pause(); audio = new Audio(BASE + rel); audio.play().catch(() => {}); };
+  try {
+    const [cardsBank, quizBank] = await Promise.all([
+      fetch(BASE + 'animals.json').then((r) => { if (!r.ok) throw new Error('animals.json ' + r.status); return r.json(); }),
+      fetch(BASE + 'questions.json').then((r) => { if (!r.ok) throw new Error('questions.json ' + r.status); return r.json(); }),
+    ]);
+    // --- карточка «Лев» из animals.json ---
+    const card = cardsBank.cards.find((c) => c.id === 'lev');
+    document.getElementById('card').innerHTML = `<h2 style="margin:0">${esc(card.title)}</h2>
+      <p class="small" style="margin:4px 0 0">${esc(card.categoryTitle)} · ${esc(card.group)} · нажми на роль, чтобы услышать слово</p>
+      <div class="roles">${['male','female','young'].map((role) => {
+        const r = card.roles[role];
+        return `<button type="button" class="role ${role}" data-audio="${esc(r.audio)}"><span><small>${esc(r.roleTitle)}</small><strong>${esc(r.word)}</strong></span><span aria-hidden="true">🔊</span></button>`;
+      }).join('')}</div>`;
+    document.querySelectorAll('.role').forEach((b) => b.addEventListener('click', () => play(b.dataset.audio)));
+
+    // --- вопрос «Кто мама у телёнка?» из questions.json ---
+    const q = quizBank.questions.find((x) => x.id === 'mom_of_young--korova');
+    const quizEl = document.getElementById('quiz');
+    const render = (answeredIndex) => {
+      quizEl.innerHTML = `<h2 style="margin:0 0 4px">${esc(q.prompt)}</h2>
+        <p class="small" style="margin:0">${esc(q.typeTitle)} · ${esc(q.ageHint)} · <button type="button" id="ask" style="border:0;background:#1F2A30;color:#fff;border-radius:999px;padding:6px 12px;font-weight:700">🔊 Прослушать вопрос</button></p>
+        <div class="opts">${q.options.map((o, i) => `<button type="button" class="opt ${answeredIndex === null ? '' : o.correct ? 'ok' : i === answeredIndex ? 'bad' : ''}" data-i="${i}" ${answeredIndex === null ? '' : 'disabled'}>${esc(o.word)}</button>`).join('')}</div>
+        <div class="status">${answeredIndex === null ? '' : (q.options[answeredIndex].correct ? 'Верно! ' : 'Правильный ответ: ' + esc(q.answer.word) + '. ') + esc(q.explanation)}</div>`;
+      document.getElementById('ask').addEventListener('click', () => play(q.promptAudio));
+      quizEl.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => {
+        const i = Number(b.dataset.i);
+        play(q.options[i].audio);
+        render(i);
+        if (!q.options[i].correct) setTimeout(() => play(q.answer.audio), 900);
+      }));
+    };
+    render(null);
+  } catch (err) {
+    document.getElementById('card').textContent = 'Ошибка загрузки: ' + err.message + '. Запусти статический сервер из корня комплекта.';
+    document.getElementById('quiz').hidden = true;
+  }
+})();
+</script>
+</body>
+</html>
