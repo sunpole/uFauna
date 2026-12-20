@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Слон — самка: слониха">
+  <title>Слон — самка: слониха</title>
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=elephant -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFECF5"/>
+      <stop offset="1" stop-color="#FFD1E6"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="48" fill="url(#bg)" stroke="#F29BC6" stroke-width="6"/>
+  <circle cx="46" cy="48" r="22" fill="#FFFFFF" opacity=".30"/>
+  <circle cx="36" cy="198" r="12" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
+  <circle cx="128" cy="136" r="90" fill="none" stroke="#F29BC6" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(128 136) scale(4.7385 4.7385) translate(-16 -16)">
+    <g fill="none"><path fill="#636363" d="M14 24.563c0-1.247-.98-2.258-2.25-2.258L19 16.7v11.093C19 28.46 18.43 29 17.75 29h-2.5c-.68 0-1.25-.54-1.25-1.207zm8.51-2.313L22 22h7v6.06c0 .52-.42.94-.94.94h-3.12c-.52 0-.94-.42-.94-.94v-3.39c0-1.03-.57-1.96-1.49-2.42"/><path fill="#9b9b9b" d="M19.35 6C25.23 6 30 10.723 29.99 16.567V27.78c0 .674-.55 1.22-1.23 1.22h-2.526c-.68 0-1.23-.546-1.23-1.22v-3.265c0-1.26-1.03-2.515-2.3-2.515H17.5c-1.01 0-1.71.957-2.18 1.79l-.27.483c-1.027 1.85-2.627 4.727-4 4.727H8.31q-.039-.001-.072-.005q-.03-.005-.058-.005c-.83-.08-1.22-1.062-.73-1.726l1.71-2.332c.72-.973.91-2.252.43-3.354c-.742-1.702-2.43-2.436-4.59-2.723V22.5c0 .278.072.395.09.415c.003.005.013.017.05.032A.9.9 0 0 0 5.5 23a1.5 1.5 0 0 1 0 3c-1.111 0-2.068-.387-2.716-1.165C2.177 24.105 2 23.222 2 22.5V10.99C2 8.234 4.25 6 7.03 6z"/><path fill="#1c1c1c" d="M5.5 12.5a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-1 0v-1a.5.5 0 0 1 .5-.5"/><path fill="#d3d3d3" d="M10 6c4.474 0 8.203 3.182 8.977 7.376A1.383 1.383 0 0 1 17.602 15h-6.207A1.386 1.386 0 0 1 10 13.624zM3.46 19.7c0 .5.4.9.9.9c2 0 3.62-1.6 3.63-3.6h-1.8c0 1.01-.82 1.8-1.83 1.8c-.5 0-.9.4-.9.9"/></g>
+  </g>
+  <g transform="rotate(7 211 48)">
+    <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>
+    <g transform="translate(185 22) scale(1.625)">
+      <g fill="none"><path fill="#f70a8d" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M8.33 12.67A7.67 7.67 0 1 1 17 20.275V21.7h2.33a1 1 0 1 1 0 2H17V26a1 1 0 1 1-2 0v-2.3h-2.33a1 1 0 0 1 0-2H15v-1.425a7.67 7.67 0 0 1-6.67-7.605M16 7a5.67 5.67 0 1 0 0 11.34A5.67 5.67 0 0 0 16 7"/></g>
+    </g>
+  </g>
+</svg>

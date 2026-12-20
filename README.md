@@ -1,18 +1,19 @@
 # uFauna — животные: самец, самка, детёныш
 
-**Версия 2.0.0 · публичный репозиторий: https://github.com/sunpole/uFauna (ветка `main`)**
+**Версия 2.1.0 · публичный репозиторий: https://github.com/sunpole/uFauna (ветка `main`)**
 
-Текстовые веб-карточки и детская игра-квиз для занятий с детьми **4–10 лет**: 136 животных, в каждой карточке ровно **самец + самка + детёныш** (408 ролей), **6 групп вопросов** (816 вопросов с вариантами и ответами) и **озвучка голосом Ксении** (Silero v5.6, `kseniya`). Картинок в версии 2.0.0 нет — только текст, база и звук; в базе предусмотрены пустые слоты `image_file` / `image_source_url` под будущие картинки.
+Веб-карточки и детская игра-квиз для занятий с детьми **4–10 лет**: 136 животных, в каждой карточке ровно **самец + самка + детёныш** (408 ролей), **408 ролевых SVG-картинок**, **6 групп вопросов** (816 вопросов с вариантами и ответами) и **озвучка голосом Ксении** (Silero v5.6, `kseniya`).
+
+**Что нового в 2.1.0 — картинки:** для каждой из 408 ролевых ячеек сгенерирована SVG-карточка 256×256 (`assets/cards/<id>-<role>.svg`): животное в **полный рост, вид сбоку**, без «мордочек»-эмодзи; детские схематичные иллюстрации на основе **Microsoft Fluent Emoji Flat (MIT)**. Роли отличаются у всех видов: **самец** — голубой фон, бейдж ♂ и 100 % размера иконки; **самка** — розовый фон, бейдж ♀ и 90 %; **детёныш** — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для похожих видов (певчие птицы, куньи, олени и т. п.) добавлены различия оттенка/направления/масштаба. Это не фотографии и не строгая биологическая реконструкция — для научной точности картинки можно заменить, сохранив имена файлов. Источник каждой роли зафиксирован в `data/images_manifest.json`, `export/images_manifest.json` и `card_roles.image_source_url`.
 
 ## Быстрый запуск
 
 ```powershell
-git clone https://github.com/sunpole/uFauna.git
 cd uFauna
 node server.mjs
 ```
 
-Если проект уже скачан — просто перейди в его папку и выполни `node server.mjs`. Или двойной клик по `start.cmd` — запустит сервер и откроет браузер. Адрес: **http://localhost:4173**. Если порт занят: `$env:PORT=4180; node server.mjs`.
+или двойной клик по `start.cmd` — запустит сервер и откроет браузер. Адрес: **http://localhost:4173**.
 
 Требования: Node.js 22.5+ (используется встроенный `node:sqlite`), внешние npm-зависимости не нужны. Если `node:sqlite` недоступен, сервер автоматически читает `export/animals.json` и `export/questions.json`.
 
@@ -21,7 +22,8 @@ node server.mjs
 ### Режим «Карточки»
 
 - 136 карточек-прямоугольников: **Домашние животные (22)**, **Дикие звери (44)**, **Птицы (45)**, **Водный мир (25)**.
-- В каждой карточке три цветных блока: **Самец**, **Самка**, **Детёныш**; клик по блоку произносит «Самец: лев», «Самка: львица» и т. д.
+- В каждой карточке три цветных блока: **Самец**, **Самка**, **Детёныш**; в каждом блоке — картинка роли в полный рост (вид сбоку), подпись и кнопка звука; клик по блоку произносит «Самец: лев», «Самка: львица» и т. д.
+- Все 408 ролевых карточек можно посмотреть одной страницей: `assets/cards/preview.html` (локально или на запущенном сервере: `http://localhost:4173/assets/cards/preview.html`).
 - Кнопка «🔊» у названия произносит название животного, «Озвучить всё» последовательно читает название и три роли.
 - Поиск по названиям, словам и синонимам (например, «лисица», «белёк», «кенар»), фильтр по категории и подразделу, перемешивание, «Показать ещё».
 
@@ -53,6 +55,7 @@ uFauna/
 │  ├─ lexicon.psv           # 136 строк: по 1 самцу/самке/детёнышу, ударения знаком +
 │  ├─ lexicon.json          # разобранный лексикон
 │  ├─ audio_manifest.json   # 544 аудиоклипа карточек
+│  ├─ images_manifest.json  # 408 SVG-карточек: файл, иконка Fluent Emoji Flat, URL источника
 │  ├─ quiz_audio_manifest.json   # 816 аудиоклипов вопросов
 │  ├─ feedback_audio_manifest.json # 7 клипов откликов
 │  ├─ quiz_manifest.json    # краткий манифест 816 вопросов
@@ -62,22 +65,32 @@ uFauna/
 │  ├─ *.mp3                 # 544 клипа карточек (408 ролей + 136 названий)
 │  ├─ quiz/*.mp3            # 816 озвученных вопросов
 │  └─ feedback/*.mp3        # 7 клипов похвалы/подсказок/финала
+├─ assets/cards/
+│  ├─ <id>-male.svg         # 136 карточек самца (голубой фон, ♂)
+│  ├─ <id>-female.svg       # 136 карточек самки (розовый фон, ♀)
+│  ├─ <id>-young.svg        # 136 карточек детёныша (жёлтый фон, бутылочка)
+│  └─ preview.html          # превью всех 408 карточек одной страницей
 ├─ scripts/
+│  ├─ generate_images.py    # генерация 408 SVG-карточек из Fluent Emoji Flat (MIT)
+│  ├─ .icon_cache/          # кэш скачанных иконок Fluent Emoji Flat (для офлайн-пересборки)
 │  ├─ build_lexicon.py      # парсинг и строгая валидация lexicon.psv
 │  ├─ generate_audio.py     # синтез 544 клипов карточек (голос kseniya, tts-kit)
 │  ├─ build_quiz.py         # генерация 816 вопросов из карточек + 6 групп + проверки
 │  ├─ generate_quiz_audio.py# синтез 816 вопросов
-│  └─ build_db.py           # сборка SQLite/JSON/CSV + проверки контрактов
+│  ├─ build_db.py           # сборка SQLite/JSON/CSV + проверки контрактов (включая 408 картинок)
+│  └─ package_export.py     # упаковка export/ + assets/audio/ + assets/cards/ в dist/uFauna-v2.1.0.zip
 ├─ export/                  # ГОТОВЫЙ КОМПЛЕКТ ДЛЯ ИМПОРТА
 │  ├─ animals.db, animals.json, animals.csv, schema.sql
 │  ├─ questions.json, questions.csv, quiz_templates.json
+│  ├─ images_manifest.json  # источники и лицензии всех 408 картинок
 │  ├─ README_IMPORT.md      # инструкция для любого проекта
 │  └─ examples/             # Python, Node.js, Java, C#, TypeScript, C++, Web
 ├─ dist/
 │  ├─ animal-cards-audio-text-v1.zip  # прошлая версия (только карточки)
-│  └─ uFauna-v2.0.0.zip     # актуальный комплект: база + вопросы + всё аудио + примеры
-├─ LICENSE                  # MIT для кода; CC BY-NC-SA 4.0 для текстов/данных/аудио
-├─ THIRD_PARTY_NOTICES.md   # атрибуция Silero Models
+│  ├─ uFauna-v2.0.0.zip     # предыдущий комплект: база + вопросы + аудио (без картинок)
+│  └─ uFauna-v2.1.0.zip     # актуальный комплект: база + вопросы + аудио + 408 SVG-картинок + примеры
+├─ LICENSE                  # MIT для кода; CC BY-NC-SA 4.0 для текстов/данных/аудио; иконки Fluent Emoji Flat — MIT
+├─ THIRD_PARTY_NOTICES.md   # атрибуция Silero Models и Microsoft Fluent Emoji Flat (MIT)
 ├─ AGENTS.md                # правила проекта для ИИ-агентов
 ├─ CONTINUE_HERE.md         # передача контекста следующему агенту
 └─ package.json, start.cmd
@@ -85,17 +98,12 @@ uFauna/
 
 ## Интеграция в другие проекты
 
-**Три способа передать базу в другой проект:**
+Всё, что нужно для переноса в веб / Python / JS / TS / Java / C# / C++ / другой язык — в папке **`export/`** и архиве **`dist/uFauna-v2.1.0.zip`**:
 
-1. **Архив или `git clone`:** скачайте `dist/uFauna-v2.0.0.zip` (20,38 МБ; внутри `export/` + все 1367 MP3) или клонируйте репозиторий и возьмите папку `export/` вместе с `assets/audio/`.
-2. **Нужный формат вручную:** из `export/` взять JSON / CSV / SQLite, а аудио — из `assets/audio/` корня проекта (в `export/` аудио не дублируется; пути в базах относительные — `assets/audio/...`).
-3. **HTTP API запущенного uFauna:** `GET /api/cards`, `/api/quiz`, `/api/quiz/meta`, `/api/cards/:id`, `/api/health`; звук — `http://localhost:4173/assets/audio/...`; CORS `*`. Подходит для сторонних веб-приложений и телефонов в той же сети (LAN-адрес печатает сервер при запуске).
-
-Всё, что нужно для переноса в веб / Python / JS / TS / Java / C# / C++ / другой язык — в папке **`export/`** и архиве **`dist/uFauna-v2.0.0.zip`**:
-
-- **JSON:** `animals.json` (карточки) + `questions.json` (816 вопросов с `options`, `answer`, `answerIndex`, `promptAudio`, `explanation`).
-- **SQLite:** `animals.db` (таблицы `cards`, `card_roles`, `question_types`, `questions`, `question_options`, представления `v_cards_flat`, `v_question_options`) + `schema.sql`.
-- **CSV:** `animals.csv` (20 колонок) и `questions.csv` (19 колонок), разделитель `;`, UTF-8 с BOM.
+- **JSON:** `animals.json` (карточки; у каждой роли `image` — путь `assets/cards/...svg` и `imageSourceUrl`) + `questions.json` (816 вопросов с `options`, `answer`, `answerIndex`, `promptAudio`, `explanation`).
+- **SQLite:** `animals.db` (таблицы `cards`, `card_roles` с `image_file`/`image_source_url`, `question_types`, `questions`, `question_options`, представления `v_cards_flat`, `v_question_options`) + `schema.sql`.
+- **CSV:** `animals.csv` (23 колонки: 20 прежних + `male_image`, `female_image`, `young_image`) и `questions.csv` (19 колонок), разделитель `;`, UTF-8 с BOM.
+- **Картинки:** `assets/cards/*.svg` — 408 файлов 256×256 (136 животных × 3 роли) + `images_manifest.json` с источниками (Fluent Emoji Flat, MIT) и превью `assets/cards/preview.html`.
 - **Шаблоны вопросов:** `quiz_templates.json` — 6 групп с формулировками и пояснением заполнителей.
 - **Примеры:** `examples/load_quiz_and_cards.py`, `examples/load_quiz.mjs`, `examples/load_cards.mjs`, `examples/java/AnimalCards.java`, `examples/csharp/`, `examples/typescript/animal-cards.ts`, `examples/cpp/animal_cards.cpp`, `examples/web/index.html`.
 - Подробности, контракты, SQL-запросы и логика квиза — в [`export/README_IMPORT.md`](export/README_IMPORT.md).
@@ -106,23 +114,28 @@ uFauna/
 |---|---|
 | `python scripts/build_lexicon.py` | PASS: 136 карточек, 408 ролей, по 136 male/female/young, ударения корректны, запрещённых слов 0 |
 | `python scripts/build_quiz.py` | PASS: 816 вопросов, 6 групп × 136, 4 варианта, 1 правильный, 816 уникальных формулировок, 0 дублей/неоднозначностей |
-| `python scripts/build_db.py` | PASS: SQLite 136 карточек / 408 ролей / 816 вопросов / 3264 варианта; 544 + 816 аудио на месте; `ok: true` |
+| `python scripts/generate_images.py` | PASS: 408 SVG-карточек (136 × 3) в `assets/cards/`, 256×256, без «мордочек»; иконки Fluent Emoji Flat (MIT), 81 уникальная иконка + фильтры/отражение/масштаб; манифест и `preview.html` собраны |
+| `python scripts/build_db.py` | PASS: SQLite 136 карточек / 408 ролей / 816 вопросов / 3264 варианта; 544 + 816 аудио и **408 картинок** на месте (`imagesIncluded: true`); `ok: true` |
 | Аудио | PASS: 544 клипа карточек (9,03 МБ) + 816 вопросов (12,80 МБ) + 7 откликов; все 816 вопросных MP3 отдаются сервером (HTTP 200) |
-| Веб-карточки (Chrome headless) | PASS: 136 карточек, озвучка роли, «Озвучить всё», поиск, фильтры, перемешивание; ошибок JS нет |
+| Веб-карточки (Chrome headless/CDP) | PASS: 24 карточки и 72 картинки на странице (все загружаются, 0 битых), клик роли, озвучка, поиск, фильтры, перемешивание; 320 / 375 / 768 / 1280 px — без горизонтального переполнения; ошибок JS и CSP нет |
 | Квиз (Chrome headless, CDP) | PASS: 320 / 375 / 768 / 1280 px — без горизонтального переполнения; «Малыш» — 3 варианта; полный цикл 10 вопросов → результат; ошибок JS нет |
 | Контраст (WCAG 2.1, расчёт) | PASS: исправлены `--muted`/`--faint` и активные вкладки; обычный текст ≥ 4,5:1 (подробности в `AGENTS.md`) |
-| Примеры интеграции | PASS: Python, Node.js, Java 21, C# .NET 8, TypeScript (tsc 7.0.2), Web (Chrome); C++ — UNKNOWN (нет компилятора C++ на ПК) |
+| Примеры интеграции | PASS: Python (читает `image`/`imageSourceUrl` и проверяет 408 файлов), Node.js, Java 21, C# .NET 8, TypeScript (`tsc --noEmit --strict`), Web (Chrome); C++ — UNKNOWN (нет компилятора C++17) |
 
 ## Сборка и перегенерация
 
 ```powershell
+# 0. Перегенерировать 408 SVG-карточек (иконки Fluent Emoji Flat, MIT; кэш в scripts/.icon_cache,
+#    интернет нужен только если иконки ещё не скачаны; --refresh — перекачать иконки)
+python scripts\generate_images.py
+
 # 1. Проверить строки и ударения (136 × 3 = 408)
 python scripts\build_lexicon.py
 
 # 2. Пересобрать 816 вопросов (нужен lexicon.json)
 python scripts\build_quiz.py
 
-# 3. Пересобрать SQLite/JSON/CSV (нужны lexicon.json, questions.json, аудио-манифесты)
+# 3. Пересобрать SQLite/JSON/CSV (нужны lexicon.json, questions.json, аудио- и image-манифесты)
 python scripts\build_db.py
 
 # 4. Перегенерировать звук карточек (голос kseniya, ~80 с; нужен tts-kit и ffmpeg)
@@ -132,6 +145,9 @@ python scripts\build_db.py
 
 # 5. Перегенерировать звук вопросов (голос kseniya, ~2 мин)
 & "$HOME\Tools\tts-kit\venv\Scripts\python.exe" scripts\generate_quiz_audio.py
+
+# 6. Пересобрать архив dist/uFauna-v2.1.0.zip (export/ + audio + cards)
+python scripts\package_export.py
 ```
 
 Скрипты генерации **не удаляют** промежуточные WAV: они сохраняются во временной папке ОС (по умолчанию `%TEMP%\ufauna_card_wav` и `%TEMP%\ufauna_quiz_wav`, можно переопределить через `UFAUNA_TMP`).
@@ -158,7 +174,7 @@ python scripts\build_db.py
 - **Код** — MIT License (см. `LICENSE`, раздел 1).
 - **Тексты, база данных и аудио** — CC BY-NC-SA 4.0 (см. `LICENSE`, раздел 2).
 - **Аудио:** Silero Models v5.6 (`v5_6_ru`, голос `kseniya`), © Silero Team, https://github.com/snakers4/silero-models, CC BY-NC-SA 4.0 — **некоммерческое использование с атрибуцией**; для коммерческого использования нужно отдельное разрешение Silero или переозвучка другим движком (см. `THIRD_PARTY_NOTICES.md`).
-- **Картинок нет**; слоты `image_file` / `image_source_url` зарезервированы.
+- **Картинки:** 408 SVG-карточек `assets/cards/` на основе **Microsoft Fluent Emoji Flat** — лицензия **MIT** (© Microsoft Corporation, https://github.com/microsoft/fluentui-emoji); полный текст уведомления и состав — в `THIRD_PARTY_NOTICES.md`, источники по ролям — в `images_manifest.json`. Иконки схематичные (не фото); при замене картинок фиксируйте источник и лицензию каждого файла.
 
 ## Правила проекта
 

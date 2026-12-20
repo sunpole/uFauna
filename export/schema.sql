@@ -1,4 +1,4 @@
--- Животные: самец, самка, детёныш. Схема v1 (текст + аудио, без картинок)
+-- Животные: самец, самка, детёныш. Схема v1.1 (текст + аудио + SVG-картинки ролей)
 -- Совместимо с SQLite 3.35+ (JSON-функции не обязательны).
 PRAGMA foreign_keys = ON;
 
@@ -33,8 +33,8 @@ CREATE TABLE IF NOT EXISTS card_roles (
   audio_text TEXT NOT NULL,
   audio_file TEXT NOT NULL,
   audio_duration_sec REAL,
-  image_file TEXT DEFAULT NULL,        -- слот на будущее; в этой версии картинок нет
-  image_source_url TEXT DEFAULT NULL,  -- слот на будущее
+  image_file TEXT DEFAULT NULL,        -- assets/cards/<card_id>-<role>.svg (относительно корня комплекта)
+  image_source_url TEXT DEFAULT NULL,  -- страница иконки-источника (Fluent Emoji Flat, MIT)
   PRIMARY KEY (card_id, role)
 );
 
@@ -104,7 +104,8 @@ SELECT c.id AS card_id, c.title AS title, c.category_id AS category_id, cat.titl
        c.group_title AS group_title, c.kind AS kind, c.title_audio AS title_audio,
        r.role AS role, r.role_title AS role_title, r.word AS word, r.stress AS stress,
        r.caption AS caption, r.audio_text AS audio_text, r.audio_file AS audio_file,
-       r.audio_duration_sec AS audio_duration_sec
+       r.audio_duration_sec AS audio_duration_sec, r.image_file AS image_file,
+       r.image_source_url AS image_source_url
 FROM cards c
 JOIN categories cat ON cat.id = c.category_id
 JOIN card_roles r ON r.card_id = c.id;

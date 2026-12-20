@@ -4,11 +4,11 @@
 
 ## Коротко
 
-- **Проект:** uFauna — 136 текстовых карточек «животные: самец — самка — детёныш» (408 ролей), 6 групп вопросов (816 вопросов-квизов), озвучка голосом **Kseniya** (Silero v5.6): 544 клипа карточек + 816 клипов вопросов + 7 клипов откликов = 1367 MP3.
+- **Проект:** uFauna — 136 веб-карточек «животные: самец — самка — детёныш» (408 ролей) с **408 SVG-картинками ролей**, 6 групп вопросов (816 вопросов-квизов), озвучка голосом **Kseniya** (Silero v5.6): 544 клипа карточек + 816 клипов вопросов + 7 клипов откликов = 1367 MP3. Версия **2.1.0**.
 - **Репозиторий:** https://github.com/sunpole/uFauna (**PUBLIC**, `main`).
 - **Запуск:** `node server.mjs` или `start.cmd` → `http://localhost:4173`.
 - **Стек:** Node.js 22.5+ (`node:http`, `node:sqlite`), vanilla JS/CSS, без npm-зависимостей; Python 3.14 для сборки; `tts-kit` — только для перегенерации звука.
-- **Картинки:** отсутствуют по решению владельца (сначала текст и звук); слоты `image_file` / `image_source_url` в БД пустые.
+- **Картинки (v2.1.0):** 408 SVG-карточек 256×256 в `assets/cards/<id>-<role>.svg` (136 видов × самец/самка/детёныш) + превью `assets/cards/preview.html`; иконки Microsoft Fluent Emoji Flat (MIT), источник каждой роли — в `data/images_manifest.json`, `export/images_manifest.json`, `card_roles.image_source_url`. Животные в полный рост, вид сбоку, без «мордочек»; роли отличаются у всех видов: самец — голубой фон, ♂, 100 % размера; самка — розовый фон, ♀, 90 %; детёныш — жёлтый фон, бутылочка, 62 %. Размер иконки вида условно отражает рост; похожие виды разведены оттенком/отражением/растяжением. Это схематичные детские иллюстрации, не фото.
 
 ## Что сделано
 
@@ -20,8 +20,9 @@
 4. **Звук вопросов:** `scripts/generate_quiz_audio.py` → 816 MP3 в `assets/audio/quiz/`; отклики — 7 MP3 в `assets/audio/feedback/`.
 5. **SQLite/экспорт:** `data/animals.db` (карточки, роли, вопросы, варианты, представления); `export/` — `animals.db`, `animals.json`, `animals.csv`, `questions.json`, `questions.csv`, `quiz_templates.json`, `schema.sql`, `README_IMPORT.md`, `LICENSE`, `THIRD_PARTY_NOTICES.md`, `examples/` для Python, Node.js, Java, C#, TypeScript, C++, Web.
 6. **Веб:** `public/` — два режима («Карточки» и «Играть»), фильтры/поиск/перемешивание, озвучка ролей и «Озвучить всё»; квиз с озвучкой вопроса, прослушиванием вариантов, подсветкой ✓/✗, разбором, счётом, звёздами и поддерживающим финалом. `server.mjs` — API `/api/cards`, `/api/quiz`, `/api/quiz/meta`, `/api/cards/:id`, `/api/health`, защитные заголовки и CSP.
-7. **Архив:** `dist/uFauna-v2.0.0.zip` (~20,38 МБ, 1387 записей) — весь `export/` + все 1367 MP3; прошлый `animal-cards-audio-text-v1.zip` оставлен без изменений.
-8. **Документы:** `README.md`, `AGENTS.md` (правила и реестр дефектов UF-01…UF-07), `LICENSE` (MIT для кода; CC BY-NC-SA 4.0 для текстов/данных/аудио), `THIRD_PARTY_NOTICES.md` (Silero).
+7. **Архивы:** `dist/uFauna-v2.1.0.zip` (актуальный: `export/` + 1367 MP3 + 408 SVG-карточек + `preview.html`, ~21,1 МБ, 1797 записей); `dist/uFauna-v2.0.0.zip` (~20,38 МБ, 1387 записей, без картинок) и `animal-cards-audio-text-v1.zip` оставлены без изменений.
+8. **Документы:** `README.md`, `AGENTS.md` (правила и реестр дефектов UF-01…UF-08), `LICENSE` (MIT для кода; CC BY-NC-SA 4.0 для текстов/данных/аудио; иконки Fluent Emoji Flat — MIT), `THIRD_PARTY_NOTICES.md` (Silero + Fluent Emoji Flat).
+9. **Картинки (v2.1.0):** `scripts/generate_images.py` → 408 SVG-карточек (`assets/cards/`), `data/images_manifest.json`, `export/images_manifest.json`, кэш иконок `scripts/.icon_cache/fluent-emoji-flat/`; `scripts/build_db.py` заполняет `card_roles.image_file`/`image_source_url`, добавляет `image`/`imageSourceUrl` в `export/animals.json` и 3 колонки в `animals.csv` (23 колонки); UI `public/app.js` + `styles.css` показывают картинку в каждом ролевом блоке; `scripts/package_export.py` собирает `dist/uFauna-v2.1.0.zip`; примеры Python/Node/Web обновлены и проверены.
 
 ## Проверки (20.12.2026)
 
@@ -29,13 +30,14 @@
 |---|---|
 | `python scripts/build_lexicon.py` | PASS: 136 карточек, 408 ролей, по 136 male/female/young, 0 ошибок ударений/запрещённых слов |
 | `python scripts/build_quiz.py` | PASS: 816 вопросов, 6×136, 4 варианта/1 правильный, 816 уникальных формулировок, 0 дублей |
-| `python scripts/build_db.py` | PASS: 136/408/816/3264, 544+816 аудио, `ok: true` |
-| API | PASS: `/api/health` — 136 карточек / 408 ролей / 816 вопросов / 816 аудио вопросов; все 816 `promptAudio` → HTTP 200 |
-| UI карточки (Chrome headless/CDP) | PASS: 24 карточки на странице, клик роли и «Озвучить всё», поиск, фильтры |
+| `python scripts/generate_images.py` | PASS (v2.1.0): 408 SVG-карточек (136 × 3) в `assets/cards/`, 256×256, полный рост/вид сбоку, без «мордочек»; 81 уникальная иконка Fluent Emoji Flat (MIT) + фильтры/отражение/растяжение/масштаб; манифест и `preview.html` собраны |
+| `python scripts/build_db.py` | PASS (v2.1.0): 136/408/816/3264, 544+816 аудио, **408 картинок** (`imagesIncluded: true`, `imageFilesPresent: 408`), `ok: true` |
+| API | PASS: `/api/health` — 136 карточек / 408 ролей / 816 вопросов / 816 аудио вопросов, `imagesIncluded: true`; все 816 `promptAudio` → HTTP 200 |
+| UI карточки (Chrome headless/CDP, v2.1.0) | PASS: 24 карточки и 72 картинки на странице (0 битых, `naturalWidth=256`), клик роли, «Озвучить всё», поиск, фильтры; 320/375/768/1280 px — `scrollWidth == innerWidth`, горизонтального переполнения нет; 0 ошибок JS/CSP |
 | UI квиз (Chrome headless/CDP) | PASS: 320/375/768/1280 px без горизонтального переполнения, «Малыш» — 3 варианта, полный цикл 10 вопросов → результат, 0 ошибок JS; бейдж «Кто мама?» |
 | Контраст (WCAG) | PASS после исправления UF-01 (muted 6.11/5.63, faint 5.34/4.92, вкладки 5.33–6.45) |
-| Примеры интеграции | PASS: Python, Node.js, Java 21 (javac 21.0.13.1), C# .NET 8 (SDK 8.0.428), TypeScript (tsc 7.0.2), Web (Chrome); C++ — UNKNOWN (компилятор не найден) |
-| Архив | PASS: zip прочитан, `testzip() = None`, 544+816+7 MP3, все ключевые файлы внутри |
+| Примеры интеграции | PASS: Python (`load_cards.py`, `load_quiz_and_cards.py` — проверяют 408 картинок), Node.js (`load_cards.mjs`, `load_quiz.mjs`), Java 21 (`javac`/`java` на `export`), C# .NET 8 (`dotnet run` на `export`), TypeScript (`tsc --noEmit --strict`), Web (Chrome); C++ — UNKNOWN (нет компилятора C++17) |
+| Архив | PASS: `dist/uFauna-v2.1.0.zip` (21,11 МБ, 1797 записей, `testzip() = None`, 408 SVG + 1367 MP3); старые архивы не изменены |
 
 ## Реестр дефектов (кратко; подробно — в `AGENTS.md`)
 
@@ -50,7 +52,7 @@
 ## Что осталось / возможные следующие шаги
 
 1. **C++ пример:** собрать `export/examples/cpp/animal_cards.cpp` компилятором C++17 (`g++ -std=c++17 -O2 animal_cards.cpp`) и прогнать на `export/`; после проверки обновить статус UF-07 в `AGENTS.md`/README.
-2. **Картинки (по желанию владельца):** добавить в `card_roles.image_file`/`image_source_url`, обновить UI и пересобрать архив; фиксировать источник и лицензию каждой картинки.
+2. **Картинки:** базовые 408 SVG-карточек сделаны (v2.1.0, Fluent Emoji Flat, MIT) и встроены в UI/экспорт/архив. При желании владельца можно заменить схематичные иллюстрации на фото или индивидуальные детские рисунки — сохраняя имена файлов `assets/cards/<id>-<role>.svg` (или обновив `images_manifest.json` и пересобрав `build_db.py`/`package_export.py`), с фиксацией источника и лицензии.
 3. **Проверка на физических устройствах:** UI проверен в headless Chrome; при необходимости — ручной прогон на телефоне/планшете (320–1280 px, 200% масштаб).
 4. **Аудио вопросов:** озвучено встроенным акцентором Silero; при желании — выборочно проверить/поправить ударения в `questions.json` и перегенерировать `generate_quiz_audio.py`.
 5. **Коммерческое использование:** аудио Silero — только некоммерчески (CC BY-NC-SA 4.0); для коммерции переозвучить другие проекты/движок.
@@ -65,4 +67,5 @@
 ## Коммиты
 
 - `908c74b` — `feat: uFauna v2.0.0 — 136 карточек, 816 вопросов-квиза, озвучка Kseniya и интеграции` (1415 файлов; `main...origin/main`).
-- Последующие коммиты — см. `git log --oneline` в `main`; remote `origin` → `https://github.com/sunpole/uFauna.git`.
+- `40ccc76` — `docs: аудит по правилам и передача контекста`.
+- Изменения v2.1.0 (408 SVG-картинок, UI, экспорт, архив `uFauna-v2.1.0.zip`, документация) закоммичены в `main` отдельным коммитом (см. `git log --oneline -3`); пуш в `origin` (`https://github.com/sunpole/uFauna.git`) — по решению владельца.

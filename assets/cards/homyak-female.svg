@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Хомяк — самка: самка хомяка">
+  <title>Хомяк — самка: самка хомяка</title>
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=hamster -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFECF5"/>
+      <stop offset="1" stop-color="#FFD1E6"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="48" fill="url(#bg)" stroke="#F29BC6" stroke-width="6"/>
+  <circle cx="46" cy="48" r="22" fill="#FFFFFF" opacity=".30"/>
+  <circle cx="36" cy="198" r="12" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
+  <circle cx="128" cy="136" r="90" fill="none" stroke="#F29BC6" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(128 136) scale(4.0095 4.0095) translate(-16 -16)">
+    <g fill="none"><path fill="#f3ad61" d="M13.36 10.66q.077-.46.078-.941a5.719 5.719 0 1 0-6.123 5.705c-1.97 2.42-3.284 5.165-3.284 7.092c0 4.484 4.063 7.422 7.063 7.422c2.257 0 3.27-.397 3.978-.675c.38-.149.672-.263 1.022-.263c.383 0 .683.138 1.054.307c.597.274 1.377.63 2.977.63c2.828 0 7.828-2.125 7.828-7.421c0-1.897-1.22-4.664-3.123-7.104a5.72 5.72 0 1 0-6.207-4.86a7.5 7.5 0 0 0-2.53-.458c-.904 0-1.824.205-2.733.566"/><path fill="#ff8687" d="M6.86 13.875a4.266 4.266 0 1 0 0-8.531a4.266 4.266 0 0 0 0 8.531m18.25 0a4.266 4.266 0 1 0 0-8.531a4.266 4.266 0 0 0 0 8.531"/><path fill="#1c1c1c" d="M12 17.969a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1m8 0a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1"/><path fill="#f70a8d" d="M17.586 22.64c0 .488-.93 1.704-1.578 1.704c-.694 0-1.594-1.11-1.594-1.703c0-.594.703-.649 1.594-.649c.89 0 1.578.04 1.578.649"/><path fill="#1c1c1c" d="M16 26.395c-.396.555-.95.828-1.535.787c-.832-.057-1.53-.77-1.462-1.733a.5.5 0 0 1 .997.07c-.028.398.24.645.534.666c.247.017.724-.141.957-1.072a.5.5 0 0 1 .509-.378a.5.5 0 0 1 .51.378c.231.93.707 1.083.952 1.064c.296-.022.566-.274.538-.673a.5.5 0 1 1 .997-.07c.068.96-.628 1.677-1.458 1.74c-.587.045-1.142-.226-1.539-.779"/></g>
+  </g>
+  <g transform="rotate(7 211 48)">
+    <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>
+    <g transform="translate(185 22) scale(1.625)">
+      <g fill="none"><path fill="#f70a8d" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M8.33 12.67A7.67 7.67 0 1 1 17 20.275V21.7h2.33a1 1 0 1 1 0 2H17V26a1 1 0 1 1-2 0v-2.3h-2.33a1 1 0 0 1 0-2H15v-1.425a7.67 7.67 0 0 1-6.67-7.605M16 7a5.67 5.67 0 1 0 0 11.34A5.67 5.67 0 0 0 16 7"/></g>
+    </g>
+  </g>
+</svg>

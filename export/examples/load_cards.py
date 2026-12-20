@@ -7,7 +7,8 @@ import sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent  # корень комплекта (рядом лежат animals.db и assets/)
-AUDIO_BASE = BASE if (BASE / "assets" / "audio").exists() else BASE.parent  # в проекте аудио лежит в корне проекта
+ASSET_BASE = BASE if (BASE / "assets" / "audio").exists() else BASE.parent  # в проекте assets лежит в корне проекта
+AUDIO_BASE = ASSET_BASE
 DB = BASE / "animals.db"
 
 
@@ -18,7 +19,7 @@ def load_cards():
     rows = con.execute("""
         SELECT c.id, c.title, c.category_id, cat.title AS category_title, c.group_title, c.kind,
                c.title_audio, r.role, r.role_title, r.word, r.stress, r.caption, r.audio_text,
-               r.audio_file, r.audio_duration_sec
+               r.audio_file, r.audio_duration_sec, r.image_file, r.image_source_url
         FROM cards c
         JOIN categories cat ON cat.id = c.category_id
         JOIN card_roles r ON r.card_id = c.id
@@ -33,7 +34,8 @@ def load_cards():
         c["roles"][r["role"]] = {
             "role": r["role"], "roleTitle": r["role_title"], "word": r["word"], "stress": r["stress"],
             "caption": r["caption"], "audioText": r["audio_text"], "audio": r["audio_file"],
-            "audioDurationSec": r["audio_duration_sec"], "image": None,
+            "audioDurationSec": r["audio_duration_sec"], "image": r["image_file"],
+            "imageSourceUrl": r["image_source_url"],
         }
     con.close()
     return list(cards.values())
@@ -45,8 +47,11 @@ def main():
     for c in cards:
         assert set(c["roles"]) == {"male", "female", "young"}, c["id"]
         for role in ("male", "female", "young"):
-            assert (AUDIO_BASE / c["roles"][role]["audio"]).exists(), c["roles"][role]["audio"]
-    print(f"OK: {len(cards)} карточек, {len(cards) * 3} ролей, все аудиофайлы на месте")
+            r = c["roles"][role]
+            assert (AUDIO_BASE / r["audio"]).exists(), r["audio"]
+            assert r["image"] and (ASSET_BASE / r["image"]).exists(), r["image"]
+    n_images = sum(1 for c in cards for r in c["roles"].values() if r["image"])
+    print(f"OK: {len(cards)} карточек, {len(cards) * 3} ролей, все аудиофайлы и картинки ({n_images}) на месте")
     for cid in ("lev", "sobaka", "sova", "akula"):
         c = next(x for x in cards if x["id"] == cid)
         print(c["title"], "|", " · ".join(f'{c["roles"][r]["caption"]}' for r in ("male", "female", "young")))

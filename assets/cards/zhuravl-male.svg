@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Журавль — самец: журавль">
+  <title>Журавль — самец: журавль</title>
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=flamingo -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#C9E0FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="48" fill="url(#bg)" stroke="#8BB7F2" stroke-width="6"/>
+  <circle cx="46" cy="48" r="22" fill="#FFFFFF" opacity=".30"/>
+  <circle cx="36" cy="198" r="12" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
+  <circle cx="128" cy="136" r="90" fill="none" stroke="#8BB7F2" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(128 136) scale(5.0625 5.0625) translate(-16 -16)" style="filter:saturate(0.16) brightness(1.08)">
+    <g transform="translate(32.0 0) scale(-1 1)"><g fill="none"><path fill="#d73b9a" d="M15.94 30.01h-1.19a.749.749 0 1 1 0-1.5h.75V19c0-.41.34-.75.75-.75s.75.34.75.76v9.95c0 .58-.48 1.05-1.06 1.05"/><path fill="#f837a2" d="M11.25 24.5c-.41 0-.75-.34-.75-.75v-.37c0-.76.62-1.38 1.38-1.38h8.44c.1 0 .15-.06.17-.11s.04-.12-.02-.2l-3.92-5.02l1.18-.92l3.92 5.02c.4.51.47 1.19.19 1.77c-.28.59-.9.96-1.56.96H12v.24c0 .43-.34.76-.75.76"/><path fill="#ff6dc6" d="M16.26 8h.14c5.51.07 10.14 4.36 10.57 9.77c.06.67-.47 1.23-1.13 1.23H10.71a5.702 5.702 0 0 1-4.12-9.65L10.75 5H10l-.5-1.5L10 2h1.28a2.723 2.723 0 0 1 1.92 4.65l-4.98 4.98c-.29.29-.29.77 0 1.06s.77.29 1.06 0l2.99-2.98C13.15 8.74 14.79 8 16.26 8"/><path fill="#ffb2ff" d="M24.76 16.71c-.34-3.99-3.53-7.12-7.61-7.12a3.91 3.91 0 1 0 0 7.82l6.96-.01c.38.01.68-.31.65-.69"/><path fill="#636363" d="M8.19 2C6.98 2 6 2.98 6 4.19v1.15c0 .28.32.45.55.3l.6-.39c.24-.16.53-.25.82-.25H9l.5-1.5L9 2z"/><path fill="#1c1c1c" d="M11.5 4a.5.5 0 1 0 0-1a.5.5 0 0 0 0 1"/><path fill="#d3d3d3" d="M10 2H9v3h1z"/></g></g>
+  </g>
+  <g transform="rotate(7 211 48)">
+    <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>
+    <g transform="translate(185 22) scale(1.625)">
+      <g fill="none"><path fill="#00a6ed" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M20.781 6a1 1 0 0 0 0 2h1.913l-3.57 3.614a8 8 0 1 0 1.41 1.418L24 9.522v1.774a1 1 0 1 0 2 0V7a1 1 0 0 0-1-1zm-6.578 5.922a6 6 0 1 1 0 12a6 6 0 0 1 0-12"/></g>
+    </g>
+  </g>
+</svg>

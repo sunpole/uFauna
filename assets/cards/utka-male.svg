@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Утка — самец: селезень">
+  <title>Утка — самец: селезень</title>
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=duck -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#C9E0FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="48" fill="url(#bg)" stroke="#8BB7F2" stroke-width="6"/>
+  <circle cx="46" cy="48" r="22" fill="#FFFFFF" opacity=".30"/>
+  <circle cx="36" cy="198" r="12" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
+  <circle cx="128" cy="136" r="90" fill="none" stroke="#8BB7F2" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(128 136) scale(4.7588 4.7588) translate(-16 -16)">
+    <g fill="none"><path fill="#44911b" d="M14.668 8.32a4.52 4.52 0 1 0-8.413-.302L6 8l1 2c.27 0 .45.27.34.52L6.245 13L9 14l3.601-1l2.069-4.68z"/><path fill="#f9c23c" d="M7 3.68L4.79 6.15c-.5.54-1.21.85-1.95.85h-.33c-.28 0-.51.23-.51.51C2 8.88 3.12 10 4.49 10H7z"/><path fill="#212121" d="M10.52 7.52a1 1 0 1 0 0-2a1 1 0 0 0 0 2"/><path fill="#d3d3d3" d="m11.71 15l.88-2H6.24l-.88 2L8 16l3.45-.93L6.5 22l2.416 7.726A8 8 0 0 0 11 30h8c5 0 8-4.92 8-11l-3.02-4z"/><path fill="#9b9b9b" d="M23.98 15c1.29 0 2.53-.51 3.45-1.43c.95-.94 2.57-.27 2.57 1.07V19q0 .107-.002.213A10.994 10.994 0 0 1 19 30h-3c2.926 0 5.584-1.14 7.554-3H16.6c-4.2 0-7.319-2.831-7.319-7.031c0 0 2.169 3.906 7.319 3.906c9.15 0 7.38-8.875 7.38-8.875"/><path fill="#a56953" d="M5.36 15C4.25 17.51 3 19.54 3 22c0 3.73 2.55 6.86 6 7.75V22.4c0-1.41.34-2.81.99-4.06L11.71 15z"/></g>
+  </g>
+  <g transform="rotate(7 211 48)">
+    <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>
+    <g transform="translate(185 22) scale(1.625)">
+      <g fill="none"><path fill="#00a6ed" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M20.781 6a1 1 0 0 0 0 2h1.913l-3.57 3.614a8 8 0 1 0 1.41 1.418L24 9.522v1.774a1 1 0 1 0 2 0V7a1 1 0 0 0-1-1zm-6.578 5.922a6 6 0 1 1 0 12a6 6 0 0 1 0-12"/></g>
+    </g>
+  </g>
+</svg>

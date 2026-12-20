@@ -1,0 +1,2879 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "generator": "scripts/generate_images.py",
+    "iconSet": "fluent-emoji-flat",
+    "iconSetTitle": "Microsoft Fluent Emoji Flat",
+    "iconLicense": "MIT",
+    "iconSource": "https://icon-sets.iconify.design/fluent-emoji-flat/",
+    "canvas": "256x256 SVG",
+    "roles": [
+      "male",
+      "female",
+      "young"
+    ],
+    "counts": {
+      "cards": 136,
+      "roles": 408
+    },
+    "note": "Детские схематичные ролевые карточки: иконка вида в полный рост (вид сбоку) + отличия ролей у всех видов: самец — голубой фон, бейдж ♂ и 100 % размера; самка — розовый фон, бейдж ♀ и 90 %; детёныш — жёлтый фон, бутылочка и 62 %. Размер иконки вида условно отражает рост (крупные птицы/звери больше, мелкие меньше). Не фотографии; для строгой биологической точности замените файлы в assets/cards/."
+  },
+  "cards": {
+    "korova": {
+      "id": "korova",
+      "title": "Корова",
+      "roles": {
+        "male": {
+          "file": "assets/cards/korova-male.svg",
+          "icon": "fluent-emoji-flat:ox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
+        },
+        "female": {
+          "file": "assets/cards/korova-female.svg",
+          "icon": "fluent-emoji-flat:cow",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cow/"
+        },
+        "young": {
+          "file": "assets/cards/korova-young.svg",
+          "icon": "fluent-emoji-flat:cow",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cow/"
+        }
+      }
+    },
+    "loshad": {
+      "id": "loshad",
+      "title": "Лошадь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/loshad-male.svg",
+          "icon": "fluent-emoji-flat:horse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/horse/"
+        },
+        "female": {
+          "file": "assets/cards/loshad-female.svg",
+          "icon": "fluent-emoji-flat:horse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/horse/"
+        },
+        "young": {
+          "file": "assets/cards/loshad-young.svg",
+          "icon": "fluent-emoji-flat:horse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/horse/"
+        }
+      }
+    },
+    "svinya": {
+      "id": "svinya",
+      "title": "Свинья",
+      "roles": {
+        "male": {
+          "file": "assets/cards/svinya-male.svg",
+          "icon": "fluent-emoji-flat:pig",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/pig/"
+        },
+        "female": {
+          "file": "assets/cards/svinya-female.svg",
+          "icon": "fluent-emoji-flat:pig",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/pig/"
+        },
+        "young": {
+          "file": "assets/cards/svinya-young.svg",
+          "icon": "fluent-emoji-flat:pig",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/pig/"
+        }
+      }
+    },
+    "ovtsa": {
+      "id": "ovtsa",
+      "title": "Овца",
+      "roles": {
+        "male": {
+          "file": "assets/cards/ovtsa-male.svg",
+          "icon": "fluent-emoji-flat:ram",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ram/"
+        },
+        "female": {
+          "file": "assets/cards/ovtsa-female.svg",
+          "icon": "fluent-emoji-flat:ewe",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ewe/"
+        },
+        "young": {
+          "file": "assets/cards/ovtsa-young.svg",
+          "icon": "fluent-emoji-flat:ewe",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ewe/"
+        }
+      }
+    },
+    "koza": {
+      "id": "koza",
+      "title": "Коза",
+      "roles": {
+        "male": {
+          "file": "assets/cards/koza-male.svg",
+          "icon": "fluent-emoji-flat:goat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goat/"
+        },
+        "female": {
+          "file": "assets/cards/koza-female.svg",
+          "icon": "fluent-emoji-flat:goat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goat/"
+        },
+        "young": {
+          "file": "assets/cards/koza-young.svg",
+          "icon": "fluent-emoji-flat:goat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goat/"
+        }
+      }
+    },
+    "krolik": {
+      "id": "krolik",
+      "title": "Кролик",
+      "roles": {
+        "male": {
+          "file": "assets/cards/krolik-male.svg",
+          "icon": "fluent-emoji-flat:rabbit",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
+        },
+        "female": {
+          "file": "assets/cards/krolik-female.svg",
+          "icon": "fluent-emoji-flat:rabbit",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
+        },
+        "young": {
+          "file": "assets/cards/krolik-young.svg",
+          "icon": "fluent-emoji-flat:rabbit",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
+        }
+      }
+    },
+    "osyol": {
+      "id": "osyol",
+      "title": "Осёл",
+      "roles": {
+        "male": {
+          "file": "assets/cards/osyol-male.svg",
+          "icon": "fluent-emoji-flat:donkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/donkey/"
+        },
+        "female": {
+          "file": "assets/cards/osyol-female.svg",
+          "icon": "fluent-emoji-flat:donkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/donkey/"
+        },
+        "young": {
+          "file": "assets/cards/osyol-young.svg",
+          "icon": "fluent-emoji-flat:donkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/donkey/"
+        }
+      }
+    },
+    "verblyud": {
+      "id": "verblyud",
+      "title": "Верблюд",
+      "roles": {
+        "male": {
+          "file": "assets/cards/verblyud-male.svg",
+          "icon": "fluent-emoji-flat:two-hump-camel",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/two-hump-camel/"
+        },
+        "female": {
+          "file": "assets/cards/verblyud-female.svg",
+          "icon": "fluent-emoji-flat:two-hump-camel",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/two-hump-camel/"
+        },
+        "young": {
+          "file": "assets/cards/verblyud-young.svg",
+          "icon": "fluent-emoji-flat:two-hump-camel",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/two-hump-camel/"
+        }
+      }
+    },
+    "severnyy_olen": {
+      "id": "severnyy_olen",
+      "title": "Северный олень",
+      "roles": {
+        "male": {
+          "file": "assets/cards/severnyy_olen-male.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "female": {
+          "file": "assets/cards/severnyy_olen-female.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "young": {
+          "file": "assets/cards/severnyy_olen-young.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        }
+      }
+    },
+    "buyvol": {
+      "id": "buyvol",
+      "title": "Буйвол",
+      "roles": {
+        "male": {
+          "file": "assets/cards/buyvol-male.svg",
+          "icon": "fluent-emoji-flat:water-buffalo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/water-buffalo/"
+        },
+        "female": {
+          "file": "assets/cards/buyvol-female.svg",
+          "icon": "fluent-emoji-flat:water-buffalo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/water-buffalo/"
+        },
+        "young": {
+          "file": "assets/cards/buyvol-young.svg",
+          "icon": "fluent-emoji-flat:water-buffalo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/water-buffalo/"
+        }
+      }
+    },
+    "yak": {
+      "id": "yak",
+      "title": "Як",
+      "roles": {
+        "male": {
+          "file": "assets/cards/yak-male.svg",
+          "icon": "fluent-emoji-flat:ox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
+        },
+        "female": {
+          "file": "assets/cards/yak-female.svg",
+          "icon": "fluent-emoji-flat:ox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
+        },
+        "young": {
+          "file": "assets/cards/yak-young.svg",
+          "icon": "fluent-emoji-flat:ox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
+        }
+      }
+    },
+    "lama": {
+      "id": "lama",
+      "title": "Лама",
+      "roles": {
+        "male": {
+          "file": "assets/cards/lama-male.svg",
+          "icon": "fluent-emoji-flat:llama",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
+        },
+        "female": {
+          "file": "assets/cards/lama-female.svg",
+          "icon": "fluent-emoji-flat:llama",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
+        },
+        "young": {
+          "file": "assets/cards/lama-young.svg",
+          "icon": "fluent-emoji-flat:llama",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
+        }
+      }
+    },
+    "alpaka": {
+      "id": "alpaka",
+      "title": "Альпака",
+      "roles": {
+        "male": {
+          "file": "assets/cards/alpaka-male.svg",
+          "icon": "fluent-emoji-flat:llama",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
+        },
+        "female": {
+          "file": "assets/cards/alpaka-female.svg",
+          "icon": "fluent-emoji-flat:llama",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
+        },
+        "young": {
+          "file": "assets/cards/alpaka-young.svg",
+          "icon": "fluent-emoji-flat:llama",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
+        }
+      }
+    },
+    "sobaka": {
+      "id": "sobaka",
+      "title": "Собака",
+      "roles": {
+        "male": {
+          "file": "assets/cards/sobaka-male.svg",
+          "icon": "fluent-emoji-flat:dog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dog/"
+        },
+        "female": {
+          "file": "assets/cards/sobaka-female.svg",
+          "icon": "fluent-emoji-flat:dog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dog/"
+        },
+        "young": {
+          "file": "assets/cards/sobaka-young.svg",
+          "icon": "fluent-emoji-flat:dog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dog/"
+        }
+      }
+    },
+    "koshka": {
+      "id": "koshka",
+      "title": "Кошка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/koshka-male.svg",
+          "icon": "fluent-emoji-flat:cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
+        },
+        "female": {
+          "file": "assets/cards/koshka-female.svg",
+          "icon": "fluent-emoji-flat:cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
+        },
+        "young": {
+          "file": "assets/cards/koshka-young.svg",
+          "icon": "fluent-emoji-flat:cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
+        }
+      }
+    },
+    "horyok": {
+      "id": "horyok",
+      "title": "Хорёк",
+      "roles": {
+        "male": {
+          "file": "assets/cards/horyok-male.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "female": {
+          "file": "assets/cards/horyok-female.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "young": {
+          "file": "assets/cards/horyok-young.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        }
+      }
+    },
+    "krysa": {
+      "id": "krysa",
+      "title": "Крыса",
+      "roles": {
+        "male": {
+          "file": "assets/cards/krysa-male.svg",
+          "icon": "fluent-emoji-flat:rat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rat/"
+        },
+        "female": {
+          "file": "assets/cards/krysa-female.svg",
+          "icon": "fluent-emoji-flat:rat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rat/"
+        },
+        "young": {
+          "file": "assets/cards/krysa-young.svg",
+          "icon": "fluent-emoji-flat:rat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rat/"
+        }
+      }
+    },
+    "mysh": {
+      "id": "mysh",
+      "title": "Мышь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/mysh-male.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        },
+        "female": {
+          "file": "assets/cards/mysh-female.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        },
+        "young": {
+          "file": "assets/cards/mysh-young.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        }
+      }
+    },
+    "homyak": {
+      "id": "homyak",
+      "title": "Хомяк",
+      "roles": {
+        "male": {
+          "file": "assets/cards/homyak-male.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        },
+        "female": {
+          "file": "assets/cards/homyak-female.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        },
+        "young": {
+          "file": "assets/cards/homyak-young.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        }
+      }
+    },
+    "morskaya_svinka": {
+      "id": "morskaya_svinka",
+      "title": "Морская свинка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/morskaya_svinka-male.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        },
+        "female": {
+          "file": "assets/cards/morskaya_svinka-female.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        },
+        "young": {
+          "file": "assets/cards/morskaya_svinka-young.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        }
+      }
+    },
+    "shinshilla": {
+      "id": "shinshilla",
+      "title": "Шиншилла",
+      "roles": {
+        "male": {
+          "file": "assets/cards/shinshilla-male.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        },
+        "female": {
+          "file": "assets/cards/shinshilla-female.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        },
+        "young": {
+          "file": "assets/cards/shinshilla-young.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        }
+      }
+    },
+    "pchela": {
+      "id": "pchela",
+      "title": "Пчела",
+      "roles": {
+        "male": {
+          "file": "assets/cards/pchela-male.svg",
+          "icon": "fluent-emoji-flat:honeybee",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/honeybee/"
+        },
+        "female": {
+          "file": "assets/cards/pchela-female.svg",
+          "icon": "fluent-emoji-flat:honeybee",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/honeybee/"
+        },
+        "young": {
+          "file": "assets/cards/pchela-young.svg",
+          "icon": "fluent-emoji-flat:honeybee",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/honeybee/"
+        }
+      }
+    },
+    "volk": {
+      "id": "volk",
+      "title": "Волк",
+      "roles": {
+        "male": {
+          "file": "assets/cards/volk-male.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        },
+        "female": {
+          "file": "assets/cards/volk-female.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        },
+        "young": {
+          "file": "assets/cards/volk-young.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        }
+      }
+    },
+    "lisa": {
+      "id": "lisa",
+      "title": "Лиса",
+      "roles": {
+        "male": {
+          "file": "assets/cards/lisa-male.svg",
+          "icon": "fluent-emoji-flat:fox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+        },
+        "female": {
+          "file": "assets/cards/lisa-female.svg",
+          "icon": "fluent-emoji-flat:fox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+        },
+        "young": {
+          "file": "assets/cards/lisa-young.svg",
+          "icon": "fluent-emoji-flat:fox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+        }
+      }
+    },
+    "medved": {
+      "id": "medved",
+      "title": "Медведь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/medved-male.svg",
+          "icon": "fluent-emoji-flat:bear",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+        },
+        "female": {
+          "file": "assets/cards/medved-female.svg",
+          "icon": "fluent-emoji-flat:bear",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+        },
+        "young": {
+          "file": "assets/cards/medved-young.svg",
+          "icon": "fluent-emoji-flat:bear",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
+        }
+      }
+    },
+    "belyy_medved": {
+      "id": "belyy_medved",
+      "title": "Белый медведь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/belyy_medved-male.svg",
+          "icon": "fluent-emoji-flat:polar-bear",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+        },
+        "female": {
+          "file": "assets/cards/belyy_medved-female.svg",
+          "icon": "fluent-emoji-flat:polar-bear",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+        },
+        "young": {
+          "file": "assets/cards/belyy_medved-young.svg",
+          "icon": "fluent-emoji-flat:polar-bear",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
+        }
+      }
+    },
+    "rys": {
+      "id": "rys",
+      "title": "Рысь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/rys-male.svg",
+          "icon": "fluent-emoji-flat:cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
+        },
+        "female": {
+          "file": "assets/cards/rys-female.svg",
+          "icon": "fluent-emoji-flat:cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
+        },
+        "young": {
+          "file": "assets/cards/rys-young.svg",
+          "icon": "fluent-emoji-flat:cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
+        }
+      }
+    },
+    "zayats": {
+      "id": "zayats",
+      "title": "Заяц",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zayats-male.svg",
+          "icon": "fluent-emoji-flat:rabbit",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
+        },
+        "female": {
+          "file": "assets/cards/zayats-female.svg",
+          "icon": "fluent-emoji-flat:rabbit",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
+        },
+        "young": {
+          "file": "assets/cards/zayats-young.svg",
+          "icon": "fluent-emoji-flat:rabbit",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
+        }
+      }
+    },
+    "yozh": {
+      "id": "yozh",
+      "title": "Ёж",
+      "roles": {
+        "male": {
+          "file": "assets/cards/yozh-male.svg",
+          "icon": "fluent-emoji-flat:hedgehog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
+        },
+        "female": {
+          "file": "assets/cards/yozh-female.svg",
+          "icon": "fluent-emoji-flat:hedgehog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
+        },
+        "young": {
+          "file": "assets/cards/yozh-young.svg",
+          "icon": "fluent-emoji-flat:hedgehog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
+        }
+      }
+    },
+    "belka": {
+      "id": "belka",
+      "title": "Белка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/belka-male.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        },
+        "female": {
+          "file": "assets/cards/belka-female.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        },
+        "young": {
+          "file": "assets/cards/belka-young.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        }
+      }
+    },
+    "los": {
+      "id": "los",
+      "title": "Лось",
+      "roles": {
+        "male": {
+          "file": "assets/cards/los-male.svg",
+          "icon": "fluent-emoji-flat:moose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/moose/"
+        },
+        "female": {
+          "file": "assets/cards/los-female.svg",
+          "icon": "fluent-emoji-flat:moose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/moose/"
+        },
+        "young": {
+          "file": "assets/cards/los-young.svg",
+          "icon": "fluent-emoji-flat:moose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/moose/"
+        }
+      }
+    },
+    "olen": {
+      "id": "olen",
+      "title": "Олень",
+      "roles": {
+        "male": {
+          "file": "assets/cards/olen-male.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "female": {
+          "file": "assets/cards/olen-female.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "young": {
+          "file": "assets/cards/olen-young.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        }
+      }
+    },
+    "kosulya": {
+      "id": "kosulya",
+      "title": "Косуля",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kosulya-male.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "female": {
+          "file": "assets/cards/kosulya-female.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "young": {
+          "file": "assets/cards/kosulya-young.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        }
+      }
+    },
+    "kaban": {
+      "id": "kaban",
+      "title": "Кабан",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kaban-male.svg",
+          "icon": "fluent-emoji-flat:boar",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/boar/"
+        },
+        "female": {
+          "file": "assets/cards/kaban-female.svg",
+          "icon": "fluent-emoji-flat:boar",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/boar/"
+        },
+        "young": {
+          "file": "assets/cards/kaban-young.svg",
+          "icon": "fluent-emoji-flat:boar",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/boar/"
+        }
+      }
+    },
+    "bobr": {
+      "id": "bobr",
+      "title": "Бобр",
+      "roles": {
+        "male": {
+          "file": "assets/cards/bobr-male.svg",
+          "icon": "fluent-emoji-flat:beaver",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/beaver/"
+        },
+        "female": {
+          "file": "assets/cards/bobr-female.svg",
+          "icon": "fluent-emoji-flat:beaver",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/beaver/"
+        },
+        "young": {
+          "file": "assets/cards/bobr-young.svg",
+          "icon": "fluent-emoji-flat:beaver",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/beaver/"
+        }
+      }
+    },
+    "barsuk": {
+      "id": "barsuk",
+      "title": "Барсук",
+      "roles": {
+        "male": {
+          "file": "assets/cards/barsuk-male.svg",
+          "icon": "fluent-emoji-flat:badger",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/badger/"
+        },
+        "female": {
+          "file": "assets/cards/barsuk-female.svg",
+          "icon": "fluent-emoji-flat:badger",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/badger/"
+        },
+        "young": {
+          "file": "assets/cards/barsuk-young.svg",
+          "icon": "fluent-emoji-flat:badger",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/badger/"
+        }
+      }
+    },
+    "sobol": {
+      "id": "sobol",
+      "title": "Соболь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/sobol-male.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "female": {
+          "file": "assets/cards/sobol-female.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "young": {
+          "file": "assets/cards/sobol-young.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        }
+      }
+    },
+    "kunica": {
+      "id": "kunica",
+      "title": "Куница",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kunica-male.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "female": {
+          "file": "assets/cards/kunica-female.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "young": {
+          "file": "assets/cards/kunica-young.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        }
+      }
+    },
+    "vydra": {
+      "id": "vydra",
+      "title": "Выдра",
+      "roles": {
+        "male": {
+          "file": "assets/cards/vydra-male.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "female": {
+          "file": "assets/cards/vydra-female.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "young": {
+          "file": "assets/cards/vydra-young.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        }
+      }
+    },
+    "pesets": {
+      "id": "pesets",
+      "title": "Песец",
+      "roles": {
+        "male": {
+          "file": "assets/cards/pesets-male.svg",
+          "icon": "fluent-emoji-flat:fox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+        },
+        "female": {
+          "file": "assets/cards/pesets-female.svg",
+          "icon": "fluent-emoji-flat:fox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+        },
+        "young": {
+          "file": "assets/cards/pesets-young.svg",
+          "icon": "fluent-emoji-flat:fox",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
+        }
+      }
+    },
+    "enot": {
+      "id": "enot",
+      "title": "Енот",
+      "roles": {
+        "male": {
+          "file": "assets/cards/enot-male.svg",
+          "icon": "fluent-emoji-flat:raccoon",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+        },
+        "female": {
+          "file": "assets/cards/enot-female.svg",
+          "icon": "fluent-emoji-flat:raccoon",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+        },
+        "young": {
+          "file": "assets/cards/enot-young.svg",
+          "icon": "fluent-emoji-flat:raccoon",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
+        }
+      }
+    },
+    "krot": {
+      "id": "krot",
+      "title": "Крот",
+      "roles": {
+        "male": {
+          "file": "assets/cards/krot-male.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        },
+        "female": {
+          "file": "assets/cards/krot-female.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        },
+        "young": {
+          "file": "assets/cards/krot-young.svg",
+          "icon": "fluent-emoji-flat:mouse",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
+        }
+      }
+    },
+    "surok": {
+      "id": "surok",
+      "title": "Сурок",
+      "roles": {
+        "male": {
+          "file": "assets/cards/surok-male.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        },
+        "female": {
+          "file": "assets/cards/surok-female.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        },
+        "young": {
+          "file": "assets/cards/surok-young.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        }
+      }
+    },
+    "suslik": {
+      "id": "suslik",
+      "title": "Суслик",
+      "roles": {
+        "male": {
+          "file": "assets/cards/suslik-male.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        },
+        "female": {
+          "file": "assets/cards/suslik-female.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        },
+        "young": {
+          "file": "assets/cards/suslik-young.svg",
+          "icon": "fluent-emoji-flat:hamster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
+        }
+      }
+    },
+    "burunduk": {
+      "id": "burunduk",
+      "title": "Бурундук",
+      "roles": {
+        "male": {
+          "file": "assets/cards/burunduk-male.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        },
+        "female": {
+          "file": "assets/cards/burunduk-female.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        },
+        "young": {
+          "file": "assets/cards/burunduk-young.svg",
+          "icon": "fluent-emoji-flat:chipmunk",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
+        }
+      }
+    },
+    "dikobraz": {
+      "id": "dikobraz",
+      "title": "Дикобраз",
+      "roles": {
+        "male": {
+          "file": "assets/cards/dikobraz-male.svg",
+          "icon": "fluent-emoji-flat:hedgehog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
+        },
+        "female": {
+          "file": "assets/cards/dikobraz-female.svg",
+          "icon": "fluent-emoji-flat:hedgehog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
+        },
+        "young": {
+          "file": "assets/cards/dikobraz-young.svg",
+          "icon": "fluent-emoji-flat:hedgehog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
+        }
+      }
+    },
+    "letuchaya_mysh": {
+      "id": "letuchaya_mysh",
+      "title": "Летучая мышь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/letuchaya_mysh-male.svg",
+          "icon": "fluent-emoji-flat:bat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bat/"
+        },
+        "female": {
+          "file": "assets/cards/letuchaya_mysh-female.svg",
+          "icon": "fluent-emoji-flat:bat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bat/"
+        },
+        "young": {
+          "file": "assets/cards/letuchaya_mysh-young.svg",
+          "icon": "fluent-emoji-flat:bat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bat/"
+        }
+      }
+    },
+    "lev": {
+      "id": "lev",
+      "title": "Лев",
+      "roles": {
+        "male": {
+          "file": "assets/cards/lev-male.svg",
+          "icon": "fluent-emoji-flat:lion",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+        },
+        "female": {
+          "file": "assets/cards/lev-female.svg",
+          "icon": "fluent-emoji-flat:lion",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+        },
+        "young": {
+          "file": "assets/cards/lev-young.svg",
+          "icon": "fluent-emoji-flat:lion",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
+        }
+      }
+    },
+    "tigr": {
+      "id": "tigr",
+      "title": "Тигр",
+      "roles": {
+        "male": {
+          "file": "assets/cards/tigr-male.svg",
+          "icon": "fluent-emoji-flat:tiger",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tiger/"
+        },
+        "female": {
+          "file": "assets/cards/tigr-female.svg",
+          "icon": "fluent-emoji-flat:tiger",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tiger/"
+        },
+        "young": {
+          "file": "assets/cards/tigr-young.svg",
+          "icon": "fluent-emoji-flat:tiger",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tiger/"
+        }
+      }
+    },
+    "leopard": {
+      "id": "leopard",
+      "title": "Леопард",
+      "roles": {
+        "male": {
+          "file": "assets/cards/leopard-male.svg",
+          "icon": "fluent-emoji-flat:leopard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
+        },
+        "female": {
+          "file": "assets/cards/leopard-female.svg",
+          "icon": "fluent-emoji-flat:leopard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
+        },
+        "young": {
+          "file": "assets/cards/leopard-young.svg",
+          "icon": "fluent-emoji-flat:leopard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
+        }
+      }
+    },
+    "gepard": {
+      "id": "gepard",
+      "title": "Гепард",
+      "roles": {
+        "male": {
+          "file": "assets/cards/gepard-male.svg",
+          "icon": "fluent-emoji-flat:leopard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
+        },
+        "female": {
+          "file": "assets/cards/gepard-female.svg",
+          "icon": "fluent-emoji-flat:leopard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
+        },
+        "young": {
+          "file": "assets/cards/gepard-young.svg",
+          "icon": "fluent-emoji-flat:leopard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
+        }
+      }
+    },
+    "puma": {
+      "id": "puma",
+      "title": "Пума",
+      "roles": {
+        "male": {
+          "file": "assets/cards/puma-male.svg",
+          "icon": "fluent-emoji-flat:black-cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/black-cat/"
+        },
+        "female": {
+          "file": "assets/cards/puma-female.svg",
+          "icon": "fluent-emoji-flat:black-cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/black-cat/"
+        },
+        "young": {
+          "file": "assets/cards/puma-young.svg",
+          "icon": "fluent-emoji-flat:black-cat",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/black-cat/"
+        }
+      }
+    },
+    "shakal": {
+      "id": "shakal",
+      "title": "Шакал",
+      "roles": {
+        "male": {
+          "file": "assets/cards/shakal-male.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        },
+        "female": {
+          "file": "assets/cards/shakal-female.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        },
+        "young": {
+          "file": "assets/cards/shakal-young.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        }
+      }
+    },
+    "giena": {
+      "id": "giena",
+      "title": "Гиена",
+      "roles": {
+        "male": {
+          "file": "assets/cards/giena-male.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        },
+        "female": {
+          "file": "assets/cards/giena-female.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        },
+        "young": {
+          "file": "assets/cards/giena-young.svg",
+          "icon": "fluent-emoji-flat:wolf",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
+        }
+      }
+    },
+    "slon": {
+      "id": "slon",
+      "title": "Слон",
+      "roles": {
+        "male": {
+          "file": "assets/cards/slon-male.svg",
+          "icon": "fluent-emoji-flat:elephant",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/elephant/"
+        },
+        "female": {
+          "file": "assets/cards/slon-female.svg",
+          "icon": "fluent-emoji-flat:elephant",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/elephant/"
+        },
+        "young": {
+          "file": "assets/cards/slon-young.svg",
+          "icon": "fluent-emoji-flat:elephant",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/elephant/"
+        }
+      }
+    },
+    "nosorog": {
+      "id": "nosorog",
+      "title": "Носорог",
+      "roles": {
+        "male": {
+          "file": "assets/cards/nosorog-male.svg",
+          "icon": "fluent-emoji-flat:rhinoceros",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rhinoceros/"
+        },
+        "female": {
+          "file": "assets/cards/nosorog-female.svg",
+          "icon": "fluent-emoji-flat:rhinoceros",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rhinoceros/"
+        },
+        "young": {
+          "file": "assets/cards/nosorog-young.svg",
+          "icon": "fluent-emoji-flat:rhinoceros",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rhinoceros/"
+        }
+      }
+    },
+    "begemot": {
+      "id": "begemot",
+      "title": "Бегемот",
+      "roles": {
+        "male": {
+          "file": "assets/cards/begemot-male.svg",
+          "icon": "fluent-emoji-flat:hippopotamus",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hippopotamus/"
+        },
+        "female": {
+          "file": "assets/cards/begemot-female.svg",
+          "icon": "fluent-emoji-flat:hippopotamus",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hippopotamus/"
+        },
+        "young": {
+          "file": "assets/cards/begemot-young.svg",
+          "icon": "fluent-emoji-flat:hippopotamus",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hippopotamus/"
+        }
+      }
+    },
+    "zhiraf": {
+      "id": "zhiraf",
+      "title": "Жираф",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zhiraf-male.svg",
+          "icon": "fluent-emoji-flat:giraffe",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/giraffe/"
+        },
+        "female": {
+          "file": "assets/cards/zhiraf-female.svg",
+          "icon": "fluent-emoji-flat:giraffe",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/giraffe/"
+        },
+        "young": {
+          "file": "assets/cards/zhiraf-young.svg",
+          "icon": "fluent-emoji-flat:giraffe",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/giraffe/"
+        }
+      }
+    },
+    "zebra": {
+      "id": "zebra",
+      "title": "Зебра",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zebra-male.svg",
+          "icon": "fluent-emoji-flat:zebra",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/zebra/"
+        },
+        "female": {
+          "file": "assets/cards/zebra-female.svg",
+          "icon": "fluent-emoji-flat:zebra",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/zebra/"
+        },
+        "young": {
+          "file": "assets/cards/zebra-young.svg",
+          "icon": "fluent-emoji-flat:zebra",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/zebra/"
+        }
+      }
+    },
+    "kenguru": {
+      "id": "kenguru",
+      "title": "Кенгуру",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kenguru-male.svg",
+          "icon": "fluent-emoji-flat:kangaroo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/kangaroo/"
+        },
+        "female": {
+          "file": "assets/cards/kenguru-female.svg",
+          "icon": "fluent-emoji-flat:kangaroo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/kangaroo/"
+        },
+        "young": {
+          "file": "assets/cards/kenguru-young.svg",
+          "icon": "fluent-emoji-flat:kangaroo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/kangaroo/"
+        }
+      }
+    },
+    "koala": {
+      "id": "koala",
+      "title": "Коала",
+      "roles": {
+        "male": {
+          "file": "assets/cards/koala-male.svg",
+          "icon": "fluent-emoji-flat:koala",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+        },
+        "female": {
+          "file": "assets/cards/koala-female.svg",
+          "icon": "fluent-emoji-flat:koala",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+        },
+        "young": {
+          "file": "assets/cards/koala-young.svg",
+          "icon": "fluent-emoji-flat:koala",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
+        }
+      }
+    },
+    "obizyana": {
+      "id": "obizyana",
+      "title": "Обезьяна",
+      "roles": {
+        "male": {
+          "file": "assets/cards/obizyana-male.svg",
+          "icon": "fluent-emoji-flat:monkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/monkey/"
+        },
+        "female": {
+          "file": "assets/cards/obizyana-female.svg",
+          "icon": "fluent-emoji-flat:monkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/monkey/"
+        },
+        "young": {
+          "file": "assets/cards/obizyana-young.svg",
+          "icon": "fluent-emoji-flat:monkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/monkey/"
+        }
+      }
+    },
+    "panda": {
+      "id": "panda",
+      "title": "Панда",
+      "roles": {
+        "male": {
+          "file": "assets/cards/panda-male.svg",
+          "icon": "fluent-emoji-flat:panda",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+        },
+        "female": {
+          "file": "assets/cards/panda-female.svg",
+          "icon": "fluent-emoji-flat:panda",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+        },
+        "young": {
+          "file": "assets/cards/panda-young.svg",
+          "icon": "fluent-emoji-flat:panda",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
+        }
+      }
+    },
+    "saygak": {
+      "id": "saygak",
+      "title": "Сайгак",
+      "roles": {
+        "male": {
+          "file": "assets/cards/saygak-male.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "female": {
+          "file": "assets/cards/saygak-female.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        },
+        "young": {
+          "file": "assets/cards/saygak-young.svg",
+          "icon": "fluent-emoji-flat:deer",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
+        }
+      }
+    },
+    "zubr": {
+      "id": "zubr",
+      "title": "Зубр",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zubr-male.svg",
+          "icon": "fluent-emoji-flat:bison",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
+        },
+        "female": {
+          "file": "assets/cards/zubr-female.svg",
+          "icon": "fluent-emoji-flat:bison",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
+        },
+        "young": {
+          "file": "assets/cards/zubr-young.svg",
+          "icon": "fluent-emoji-flat:bison",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
+        }
+      }
+    },
+    "bizon": {
+      "id": "bizon",
+      "title": "Бизон",
+      "roles": {
+        "male": {
+          "file": "assets/cards/bizon-male.svg",
+          "icon": "fluent-emoji-flat:bison",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
+        },
+        "female": {
+          "file": "assets/cards/bizon-female.svg",
+          "icon": "fluent-emoji-flat:bison",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
+        },
+        "young": {
+          "file": "assets/cards/bizon-young.svg",
+          "icon": "fluent-emoji-flat:bison",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
+        }
+      }
+    },
+    "kurica": {
+      "id": "kurica",
+      "title": "Курица",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kurica-male.svg",
+          "icon": "fluent-emoji-flat:rooster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rooster/"
+        },
+        "female": {
+          "file": "assets/cards/kurica-female.svg",
+          "icon": "fluent-emoji-flat:chicken",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
+        },
+        "young": {
+          "file": "assets/cards/kurica-young.svg",
+          "icon": "fluent-emoji-flat:baby-chick",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/baby-chick/"
+        }
+      }
+    },
+    "utka": {
+      "id": "utka",
+      "title": "Утка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/utka-male.svg",
+          "icon": "fluent-emoji-flat:duck",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/duck/"
+        },
+        "female": {
+          "file": "assets/cards/utka-female.svg",
+          "icon": "fluent-emoji-flat:duck",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/duck/"
+        },
+        "young": {
+          "file": "assets/cards/utka-young.svg",
+          "icon": "fluent-emoji-flat:duck",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/duck/"
+        }
+      }
+    },
+    "gus": {
+      "id": "gus",
+      "title": "Гусь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/gus-male.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        },
+        "female": {
+          "file": "assets/cards/gus-female.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        },
+        "young": {
+          "file": "assets/cards/gus-young.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        }
+      }
+    },
+    "indeyka": {
+      "id": "indeyka",
+      "title": "Индейка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/indeyka-male.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        },
+        "female": {
+          "file": "assets/cards/indeyka-female.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        },
+        "young": {
+          "file": "assets/cards/indeyka-young.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        }
+      }
+    },
+    "perepyolka": {
+      "id": "perepyolka",
+      "title": "Перепёлка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/perepyolka-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/perepyolka-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/perepyolka-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "fazan": {
+      "id": "fazan",
+      "title": "Фазан",
+      "roles": {
+        "male": {
+          "file": "assets/cards/fazan-male.svg",
+          "icon": "fluent-emoji-flat:peacock",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
+        },
+        "female": {
+          "file": "assets/cards/fazan-female.svg",
+          "icon": "fluent-emoji-flat:peacock",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
+        },
+        "young": {
+          "file": "assets/cards/fazan-young.svg",
+          "icon": "fluent-emoji-flat:peacock",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
+        }
+      }
+    },
+    "pavlin": {
+      "id": "pavlin",
+      "title": "Павлин",
+      "roles": {
+        "male": {
+          "file": "assets/cards/pavlin-male.svg",
+          "icon": "fluent-emoji-flat:peacock",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
+        },
+        "female": {
+          "file": "assets/cards/pavlin-female.svg",
+          "icon": "fluent-emoji-flat:peacock",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
+        },
+        "young": {
+          "file": "assets/cards/pavlin-young.svg",
+          "icon": "fluent-emoji-flat:peacock",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
+        }
+      }
+    },
+    "golub": {
+      "id": "golub",
+      "title": "Голубь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/golub-male.svg",
+          "icon": "fluent-emoji-flat:dove",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
+        },
+        "female": {
+          "file": "assets/cards/golub-female.svg",
+          "icon": "fluent-emoji-flat:dove",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
+        },
+        "young": {
+          "file": "assets/cards/golub-young.svg",
+          "icon": "fluent-emoji-flat:dove",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
+        }
+      }
+    },
+    "cesarka": {
+      "id": "cesarka",
+      "title": "Цесарка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/cesarka-male.svg",
+          "icon": "fluent-emoji-flat:chicken",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
+        },
+        "female": {
+          "file": "assets/cards/cesarka-female.svg",
+          "icon": "fluent-emoji-flat:chicken",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
+        },
+        "young": {
+          "file": "assets/cards/cesarka-young.svg",
+          "icon": "fluent-emoji-flat:chicken",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
+        }
+      }
+    },
+    "kanareyka": {
+      "id": "kanareyka",
+      "title": "Канарейка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kanareyka-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/kanareyka-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/kanareyka-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "volnistyy_popugay": {
+      "id": "volnistyy_popugay",
+      "title": "Волнистый попугай",
+      "roles": {
+        "male": {
+          "file": "assets/cards/volnistyy_popugay-male.svg",
+          "icon": "fluent-emoji-flat:parrot",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/parrot/"
+        },
+        "female": {
+          "file": "assets/cards/volnistyy_popugay-female.svg",
+          "icon": "fluent-emoji-flat:parrot",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/parrot/"
+        },
+        "young": {
+          "file": "assets/cards/volnistyy_popugay-young.svg",
+          "icon": "fluent-emoji-flat:parrot",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/parrot/"
+        }
+      }
+    },
+    "straus": {
+      "id": "straus",
+      "title": "Страус",
+      "roles": {
+        "male": {
+          "file": "assets/cards/straus-male.svg",
+          "icon": "fluent-emoji-flat:dodo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dodo/"
+        },
+        "female": {
+          "file": "assets/cards/straus-female.svg",
+          "icon": "fluent-emoji-flat:dodo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dodo/"
+        },
+        "young": {
+          "file": "assets/cards/straus-young.svg",
+          "icon": "fluent-emoji-flat:dodo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dodo/"
+        }
+      }
+    },
+    "oryol": {
+      "id": "oryol",
+      "title": "Орёл",
+      "roles": {
+        "male": {
+          "file": "assets/cards/oryol-male.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        },
+        "female": {
+          "file": "assets/cards/oryol-female.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        },
+        "young": {
+          "file": "assets/cards/oryol-young.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        }
+      }
+    },
+    "sokol": {
+      "id": "sokol",
+      "title": "Сокол",
+      "roles": {
+        "male": {
+          "file": "assets/cards/sokol-male.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        },
+        "female": {
+          "file": "assets/cards/sokol-female.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        },
+        "young": {
+          "file": "assets/cards/sokol-young.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        }
+      }
+    },
+    "yastreb": {
+      "id": "yastreb",
+      "title": "Ястреб",
+      "roles": {
+        "male": {
+          "file": "assets/cards/yastreb-male.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        },
+        "female": {
+          "file": "assets/cards/yastreb-female.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        },
+        "young": {
+          "file": "assets/cards/yastreb-young.svg",
+          "icon": "fluent-emoji-flat:eagle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
+        }
+      }
+    },
+    "filin": {
+      "id": "filin",
+      "title": "Филин",
+      "roles": {
+        "male": {
+          "file": "assets/cards/filin-male.svg",
+          "icon": "fluent-emoji-flat:owl",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+        },
+        "female": {
+          "file": "assets/cards/filin-female.svg",
+          "icon": "fluent-emoji-flat:owl",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+        },
+        "young": {
+          "file": "assets/cards/filin-young.svg",
+          "icon": "fluent-emoji-flat:owl",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+        }
+      }
+    },
+    "sova": {
+      "id": "sova",
+      "title": "Сова",
+      "roles": {
+        "male": {
+          "file": "assets/cards/sova-male.svg",
+          "icon": "fluent-emoji-flat:owl",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+        },
+        "female": {
+          "file": "assets/cards/sova-female.svg",
+          "icon": "fluent-emoji-flat:owl",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+        },
+        "young": {
+          "file": "assets/cards/sova-young.svg",
+          "icon": "fluent-emoji-flat:owl",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
+        }
+      }
+    },
+    "voron": {
+      "id": "voron",
+      "title": "Ворон",
+      "roles": {
+        "male": {
+          "file": "assets/cards/voron-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/voron-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/voron-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "vorona": {
+      "id": "vorona",
+      "title": "Ворона",
+      "roles": {
+        "male": {
+          "file": "assets/cards/vorona-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/vorona-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/vorona-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "soroka": {
+      "id": "soroka",
+      "title": "Сорока",
+      "roles": {
+        "male": {
+          "file": "assets/cards/soroka-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/soroka-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/soroka-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "galka": {
+      "id": "galka",
+      "title": "Галка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/galka-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/galka-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/galka-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "grach": {
+      "id": "grach",
+      "title": "Грач",
+      "roles": {
+        "male": {
+          "file": "assets/cards/grach-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/grach-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/grach-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "skvorec": {
+      "id": "skvorec",
+      "title": "Скворец",
+      "roles": {
+        "male": {
+          "file": "assets/cards/skvorec-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/skvorec-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/skvorec-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "vorobey": {
+      "id": "vorobey",
+      "title": "Воробей",
+      "roles": {
+        "male": {
+          "file": "assets/cards/vorobey-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/vorobey-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/vorobey-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "sinica": {
+      "id": "sinica",
+      "title": "Синица",
+      "roles": {
+        "male": {
+          "file": "assets/cards/sinica-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/sinica-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/sinica-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "snegir": {
+      "id": "snegir",
+      "title": "Снегирь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/snegir-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/snegir-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/snegir-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "dyatel": {
+      "id": "dyatel",
+      "title": "Дятел",
+      "roles": {
+        "male": {
+          "file": "assets/cards/dyatel-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/dyatel-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/dyatel-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "kukushka": {
+      "id": "kukushka",
+      "title": "Кукушка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kukushka-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/kukushka-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/kukushka-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "solovey": {
+      "id": "solovey",
+      "title": "Соловей",
+      "roles": {
+        "male": {
+          "file": "assets/cards/solovey-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/solovey-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/solovey-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "drozd": {
+      "id": "drozd",
+      "title": "Дрозд",
+      "roles": {
+        "male": {
+          "file": "assets/cards/drozd-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/drozd-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/drozd-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "chizh": {
+      "id": "chizh",
+      "title": "Чиж",
+      "roles": {
+        "male": {
+          "file": "assets/cards/chizh-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/chizh-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/chizh-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "schegol": {
+      "id": "schegol",
+      "title": "Щегол",
+      "roles": {
+        "male": {
+          "file": "assets/cards/schegol-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/schegol-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/schegol-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "aist": {
+      "id": "aist",
+      "title": "Аист",
+      "roles": {
+        "male": {
+          "file": "assets/cards/aist-male.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        },
+        "female": {
+          "file": "assets/cards/aist-female.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        },
+        "young": {
+          "file": "assets/cards/aist-young.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        }
+      }
+    },
+    "tsaplya": {
+      "id": "tsaplya",
+      "title": "Цапля",
+      "roles": {
+        "male": {
+          "file": "assets/cards/tsaplya-male.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        },
+        "female": {
+          "file": "assets/cards/tsaplya-female.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        },
+        "young": {
+          "file": "assets/cards/tsaplya-young.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        }
+      }
+    },
+    "zhuravl": {
+      "id": "zhuravl",
+      "title": "Журавль",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zhuravl-male.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        },
+        "female": {
+          "file": "assets/cards/zhuravl-female.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        },
+        "young": {
+          "file": "assets/cards/zhuravl-young.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        }
+      }
+    },
+    "lebed": {
+      "id": "lebed",
+      "title": "Лебедь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/lebed-male.svg",
+          "icon": "fluent-emoji-flat:swan",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/swan/"
+        },
+        "female": {
+          "file": "assets/cards/lebed-female.svg",
+          "icon": "fluent-emoji-flat:swan",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/swan/"
+        },
+        "young": {
+          "file": "assets/cards/lebed-young.svg",
+          "icon": "fluent-emoji-flat:swan",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/swan/"
+        }
+      }
+    },
+    "teterev": {
+      "id": "teterev",
+      "title": "Тетерев",
+      "roles": {
+        "male": {
+          "file": "assets/cards/teterev-male.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        },
+        "female": {
+          "file": "assets/cards/teterev-female.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        },
+        "young": {
+          "file": "assets/cards/teterev-young.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        }
+      }
+    },
+    "gluhar": {
+      "id": "gluhar",
+      "title": "Глухарь",
+      "roles": {
+        "male": {
+          "file": "assets/cards/gluhar-male.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        },
+        "female": {
+          "file": "assets/cards/gluhar-female.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        },
+        "young": {
+          "file": "assets/cards/gluhar-young.svg",
+          "icon": "fluent-emoji-flat:turkey",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
+        }
+      }
+    },
+    "pingvin": {
+      "id": "pingvin",
+      "title": "Пингвин",
+      "roles": {
+        "male": {
+          "file": "assets/cards/pingvin-male.svg",
+          "icon": "fluent-emoji-flat:penguin",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+        },
+        "female": {
+          "file": "assets/cards/pingvin-female.svg",
+          "icon": "fluent-emoji-flat:penguin",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+        },
+        "young": {
+          "file": "assets/cards/pingvin-young.svg",
+          "icon": "fluent-emoji-flat:penguin",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
+        }
+      }
+    },
+    "flamingo": {
+      "id": "flamingo",
+      "title": "Фламинго",
+      "roles": {
+        "male": {
+          "file": "assets/cards/flamingo-male.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        },
+        "female": {
+          "file": "assets/cards/flamingo-female.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        },
+        "young": {
+          "file": "assets/cards/flamingo-young.svg",
+          "icon": "fluent-emoji-flat:flamingo",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
+        }
+      }
+    },
+    "pelikan": {
+      "id": "pelikan",
+      "title": "Пеликан",
+      "roles": {
+        "male": {
+          "file": "assets/cards/pelikan-male.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        },
+        "female": {
+          "file": "assets/cards/pelikan-female.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        },
+        "young": {
+          "file": "assets/cards/pelikan-young.svg",
+          "icon": "fluent-emoji-flat:goose",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
+        }
+      }
+    },
+    "lastochka": {
+      "id": "lastochka",
+      "title": "Ласточка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/lastochka-male.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "female": {
+          "file": "assets/cards/lastochka-female.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        },
+        "young": {
+          "file": "assets/cards/lastochka-young.svg",
+          "icon": "fluent-emoji-flat:blackbird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
+        }
+      }
+    },
+    "zyablik": {
+      "id": "zyablik",
+      "title": "Зяблик",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zyablik-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/zyablik-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/zyablik-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "zhavoronok": {
+      "id": "zhavoronok",
+      "title": "Жаворонок",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zhavoronok-male.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "female": {
+          "file": "assets/cards/zhavoronok-female.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        },
+        "young": {
+          "file": "assets/cards/zhavoronok-young.svg",
+          "icon": "fluent-emoji-flat:bird",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
+        }
+      }
+    },
+    "chayka": {
+      "id": "chayka",
+      "title": "Чайка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/chayka-male.svg",
+          "icon": "fluent-emoji-flat:dove",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
+        },
+        "female": {
+          "file": "assets/cards/chayka-female.svg",
+          "icon": "fluent-emoji-flat:dove",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
+        },
+        "young": {
+          "file": "assets/cards/chayka-young.svg",
+          "icon": "fluent-emoji-flat:dove",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
+        }
+      }
+    },
+    "kit": {
+      "id": "kit",
+      "title": "Кит",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kit-male.svg",
+          "icon": "fluent-emoji-flat:spouting-whale",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/spouting-whale/"
+        },
+        "female": {
+          "file": "assets/cards/kit-female.svg",
+          "icon": "fluent-emoji-flat:spouting-whale",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/spouting-whale/"
+        },
+        "young": {
+          "file": "assets/cards/kit-young.svg",
+          "icon": "fluent-emoji-flat:spouting-whale",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/spouting-whale/"
+        }
+      }
+    },
+    "delfin": {
+      "id": "delfin",
+      "title": "Дельфин",
+      "roles": {
+        "male": {
+          "file": "assets/cards/delfin-male.svg",
+          "icon": "fluent-emoji-flat:dolphin",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dolphin/"
+        },
+        "female": {
+          "file": "assets/cards/delfin-female.svg",
+          "icon": "fluent-emoji-flat:dolphin",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dolphin/"
+        },
+        "young": {
+          "file": "assets/cards/delfin-young.svg",
+          "icon": "fluent-emoji-flat:dolphin",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dolphin/"
+        }
+      }
+    },
+    "kosatka": {
+      "id": "kosatka",
+      "title": "Косатка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kosatka-male.svg",
+          "icon": "fluent-emoji-flat:whale",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/whale/"
+        },
+        "female": {
+          "file": "assets/cards/kosatka-female.svg",
+          "icon": "fluent-emoji-flat:whale",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/whale/"
+        },
+        "young": {
+          "file": "assets/cards/kosatka-young.svg",
+          "icon": "fluent-emoji-flat:whale",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/whale/"
+        }
+      }
+    },
+    "morzh": {
+      "id": "morzh",
+      "title": "Морж",
+      "roles": {
+        "male": {
+          "file": "assets/cards/morzh-male.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        },
+        "female": {
+          "file": "assets/cards/morzh-female.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        },
+        "young": {
+          "file": "assets/cards/morzh-young.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        }
+      }
+    },
+    "tyulen": {
+      "id": "tyulen",
+      "title": "Тюлень",
+      "roles": {
+        "male": {
+          "file": "assets/cards/tyulen-male.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        },
+        "female": {
+          "file": "assets/cards/tyulen-female.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        },
+        "young": {
+          "file": "assets/cards/tyulen-young.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        }
+      }
+    },
+    "morskoy_kotik": {
+      "id": "morskoy_kotik",
+      "title": "Морской котик",
+      "roles": {
+        "male": {
+          "file": "assets/cards/morskoy_kotik-male.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        },
+        "female": {
+          "file": "assets/cards/morskoy_kotik-female.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        },
+        "young": {
+          "file": "assets/cards/morskoy_kotik-young.svg",
+          "icon": "fluent-emoji-flat:seal",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
+        }
+      }
+    },
+    "kalan": {
+      "id": "kalan",
+      "title": "Калан",
+      "roles": {
+        "male": {
+          "file": "assets/cards/kalan-male.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "female": {
+          "file": "assets/cards/kalan-female.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        },
+        "young": {
+          "file": "assets/cards/kalan-young.svg",
+          "icon": "fluent-emoji-flat:otter",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
+        }
+      }
+    },
+    "schuka": {
+      "id": "schuka",
+      "title": "Щука",
+      "roles": {
+        "male": {
+          "file": "assets/cards/schuka-male.svg",
+          "icon": "fluent-emoji-flat:fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
+        },
+        "female": {
+          "file": "assets/cards/schuka-female.svg",
+          "icon": "fluent-emoji-flat:fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
+        },
+        "young": {
+          "file": "assets/cards/schuka-young.svg",
+          "icon": "fluent-emoji-flat:fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
+        }
+      }
+    },
+    "som": {
+      "id": "som",
+      "title": "Сом",
+      "roles": {
+        "male": {
+          "file": "assets/cards/som-male.svg",
+          "icon": "fluent-emoji-flat:fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
+        },
+        "female": {
+          "file": "assets/cards/som-female.svg",
+          "icon": "fluent-emoji-flat:fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
+        },
+        "young": {
+          "file": "assets/cards/som-young.svg",
+          "icon": "fluent-emoji-flat:fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
+        }
+      }
+    },
+    "akula": {
+      "id": "akula",
+      "title": "Акула",
+      "roles": {
+        "male": {
+          "file": "assets/cards/akula-male.svg",
+          "icon": "fluent-emoji-flat:shark",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shark/"
+        },
+        "female": {
+          "file": "assets/cards/akula-female.svg",
+          "icon": "fluent-emoji-flat:shark",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shark/"
+        },
+        "young": {
+          "file": "assets/cards/akula-young.svg",
+          "icon": "fluent-emoji-flat:shark",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shark/"
+        }
+      }
+    },
+    "morskoy_konyok": {
+      "id": "morskoy_konyok",
+      "title": "Морской конёк",
+      "roles": {
+        "male": {
+          "file": "assets/cards/morskoy_konyok-male.svg",
+          "icon": "fluent-emoji-flat:tropical-fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+        },
+        "female": {
+          "file": "assets/cards/morskoy_konyok-female.svg",
+          "icon": "fluent-emoji-flat:tropical-fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+        },
+        "young": {
+          "file": "assets/cards/morskoy_konyok-young.svg",
+          "icon": "fluent-emoji-flat:tropical-fish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
+        }
+      }
+    },
+    "krab": {
+      "id": "krab",
+      "title": "Краб",
+      "roles": {
+        "male": {
+          "file": "assets/cards/krab-male.svg",
+          "icon": "fluent-emoji-flat:crab",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crab/"
+        },
+        "female": {
+          "file": "assets/cards/krab-female.svg",
+          "icon": "fluent-emoji-flat:crab",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crab/"
+        },
+        "young": {
+          "file": "assets/cards/krab-young.svg",
+          "icon": "fluent-emoji-flat:crab",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crab/"
+        }
+      }
+    },
+    "rak": {
+      "id": "rak",
+      "title": "Рак",
+      "roles": {
+        "male": {
+          "file": "assets/cards/rak-male.svg",
+          "icon": "fluent-emoji-flat:lobster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
+        },
+        "female": {
+          "file": "assets/cards/rak-female.svg",
+          "icon": "fluent-emoji-flat:lobster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
+        },
+        "young": {
+          "file": "assets/cards/rak-young.svg",
+          "icon": "fluent-emoji-flat:lobster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
+        }
+      }
+    },
+    "krevetka": {
+      "id": "krevetka",
+      "title": "Креветка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/krevetka-male.svg",
+          "icon": "fluent-emoji-flat:shrimp",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shrimp/"
+        },
+        "female": {
+          "file": "assets/cards/krevetka-female.svg",
+          "icon": "fluent-emoji-flat:shrimp",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shrimp/"
+        },
+        "young": {
+          "file": "assets/cards/krevetka-young.svg",
+          "icon": "fluent-emoji-flat:shrimp",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shrimp/"
+        }
+      }
+    },
+    "omar": {
+      "id": "omar",
+      "title": "Омар",
+      "roles": {
+        "male": {
+          "file": "assets/cards/omar-male.svg",
+          "icon": "fluent-emoji-flat:lobster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
+        },
+        "female": {
+          "file": "assets/cards/omar-female.svg",
+          "icon": "fluent-emoji-flat:lobster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
+        },
+        "young": {
+          "file": "assets/cards/omar-young.svg",
+          "icon": "fluent-emoji-flat:lobster",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
+        }
+      }
+    },
+    "osmynog": {
+      "id": "osmynog",
+      "title": "Осьминог",
+      "roles": {
+        "male": {
+          "file": "assets/cards/osmynog-male.svg",
+          "icon": "fluent-emoji-flat:octopus",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/octopus/"
+        },
+        "female": {
+          "file": "assets/cards/osmynog-female.svg",
+          "icon": "fluent-emoji-flat:octopus",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/octopus/"
+        },
+        "young": {
+          "file": "assets/cards/osmynog-young.svg",
+          "icon": "fluent-emoji-flat:octopus",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/octopus/"
+        }
+      }
+    },
+    "meduza": {
+      "id": "meduza",
+      "title": "Медуза",
+      "roles": {
+        "male": {
+          "file": "assets/cards/meduza-male.svg",
+          "icon": "fluent-emoji-flat:jellyfish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/jellyfish/"
+        },
+        "female": {
+          "file": "assets/cards/meduza-female.svg",
+          "icon": "fluent-emoji-flat:jellyfish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/jellyfish/"
+        },
+        "young": {
+          "file": "assets/cards/meduza-young.svg",
+          "icon": "fluent-emoji-flat:jellyfish",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/jellyfish/"
+        }
+      }
+    },
+    "morskaya_zvezda": {
+      "id": "morskaya_zvezda",
+      "title": "Морская звезда",
+      "roles": {
+        "male": {
+          "file": "assets/cards/morskaya_zvezda-male.svg",
+          "icon": "fluent-emoji-flat:star",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+        },
+        "female": {
+          "file": "assets/cards/morskaya_zvezda-female.svg",
+          "icon": "fluent-emoji-flat:star",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+        },
+        "young": {
+          "file": "assets/cards/morskaya_zvezda-young.svg",
+          "icon": "fluent-emoji-flat:star",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
+        }
+      }
+    },
+    "krokodil": {
+      "id": "krokodil",
+      "title": "Крокодил",
+      "roles": {
+        "male": {
+          "file": "assets/cards/krokodil-male.svg",
+          "icon": "fluent-emoji-flat:crocodile",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crocodile/"
+        },
+        "female": {
+          "file": "assets/cards/krokodil-female.svg",
+          "icon": "fluent-emoji-flat:crocodile",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crocodile/"
+        },
+        "young": {
+          "file": "assets/cards/krokodil-young.svg",
+          "icon": "fluent-emoji-flat:crocodile",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crocodile/"
+        }
+      }
+    },
+    "cherepaha": {
+      "id": "cherepaha",
+      "title": "Черепаха",
+      "roles": {
+        "male": {
+          "file": "assets/cards/cherepaha-male.svg",
+          "icon": "fluent-emoji-flat:turtle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turtle/"
+        },
+        "female": {
+          "file": "assets/cards/cherepaha-female.svg",
+          "icon": "fluent-emoji-flat:turtle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turtle/"
+        },
+        "young": {
+          "file": "assets/cards/cherepaha-young.svg",
+          "icon": "fluent-emoji-flat:turtle",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turtle/"
+        }
+      }
+    },
+    "uzh": {
+      "id": "uzh",
+      "title": "Уж",
+      "roles": {
+        "male": {
+          "file": "assets/cards/uzh-male.svg",
+          "icon": "fluent-emoji-flat:snake",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
+        },
+        "female": {
+          "file": "assets/cards/uzh-female.svg",
+          "icon": "fluent-emoji-flat:snake",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
+        },
+        "young": {
+          "file": "assets/cards/uzh-young.svg",
+          "icon": "fluent-emoji-flat:snake",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
+        }
+      }
+    },
+    "zmeya": {
+      "id": "zmeya",
+      "title": "Змея",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zmeya-male.svg",
+          "icon": "fluent-emoji-flat:snake",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
+        },
+        "female": {
+          "file": "assets/cards/zmeya-female.svg",
+          "icon": "fluent-emoji-flat:snake",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
+        },
+        "young": {
+          "file": "assets/cards/zmeya-young.svg",
+          "icon": "fluent-emoji-flat:snake",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
+        }
+      }
+    },
+    "lyagushka": {
+      "id": "lyagushka",
+      "title": "Лягушка",
+      "roles": {
+        "male": {
+          "file": "assets/cards/lyagushka-male.svg",
+          "icon": "fluent-emoji-flat:frog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+        },
+        "female": {
+          "file": "assets/cards/lyagushka-female.svg",
+          "icon": "fluent-emoji-flat:frog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+        },
+        "young": {
+          "file": "assets/cards/lyagushka-young.svg",
+          "icon": "fluent-emoji-flat:frog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+        }
+      }
+    },
+    "zhaba": {
+      "id": "zhaba",
+      "title": "Жаба",
+      "roles": {
+        "male": {
+          "file": "assets/cards/zhaba-male.svg",
+          "icon": "fluent-emoji-flat:frog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+        },
+        "female": {
+          "file": "assets/cards/zhaba-female.svg",
+          "icon": "fluent-emoji-flat:frog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+        },
+        "young": {
+          "file": "assets/cards/zhaba-young.svg",
+          "icon": "fluent-emoji-flat:frog",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
+        }
+      }
+    },
+    "triton": {
+      "id": "triton",
+      "title": "Тритон",
+      "roles": {
+        "male": {
+          "file": "assets/cards/triton-male.svg",
+          "icon": "fluent-emoji-flat:lizard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lizard/"
+        },
+        "female": {
+          "file": "assets/cards/triton-female.svg",
+          "icon": "fluent-emoji-flat:lizard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lizard/"
+        },
+        "young": {
+          "file": "assets/cards/triton-young.svg",
+          "icon": "fluent-emoji-flat:lizard",
+          "iconSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lizard/"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Верблюд — самец: верблюд">
+  <title>Верблюд — самец: верблюд</title>
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=two-hump-camel -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#C9E0FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="48" fill="url(#bg)" stroke="#8BB7F2" stroke-width="6"/>
+  <circle cx="46" cy="48" r="22" fill="#FFFFFF" opacity=".30"/>
+  <circle cx="36" cy="198" r="12" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
+  <circle cx="128" cy="136" r="90" fill="none" stroke="#8BB7F2" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(128 136) scale(5.0625 5.0625) translate(-16 -16)">
+    <g fill="none"><path fill="#d3883e" d="M13.34 18h3l2.58 11.62c.04.2-.11.38-.31.38H16.4c-.23 0-.44-.16-.49-.39zM25 19.27h-2.36c-.15 0-.28.1-.31.25l-2.25 10.1c-.04.19.11.38.31.38h2.21c.23 0 .44-.16.5-.39l2.21-9.96a.32.32 0 0 0-.31-.38"/><path fill="#a56953" d="m11 3.6l-2.81-.56A1.83 1.83 0 0 0 6 4.83v.8l5 .03zM9.26 10v3.63h1.06V19H8.96C7.33 19 6 17.67 6 16.04v-.68c0-.19-.08-.38-.22-.51C5.3 14.4 5 13.77 5 13.06V10.9c0-.5.4-.9.9-.9z"/><path fill="#f3ad61" d="m29.88 14.49l-3-4.03l-1.11-1.55a2.19 2.19 0 0 0-3.56 0L21 10.61c-.25.35-.77.35-1.02 0l-1.21-1.7a2.19 2.19 0 0 0-3.56 0l-2.27 3.17c-.28.42-.93.22-.94-.28V2.27c0-.15-.13-.27-.28-.27C10.77 2 10 3.27 10 4.23c0 .15-.13.27-.28.27H5.51C3.57 4.5 2 6.07 2 8.01v.87C2 9.5 2.5 10 3.12 10h2.94c.52-.01.94.41.94.93v2.38c0 2.67 1.47 5.01 3.64 6.25c.22.13.36.36.36.62v9.31c0 .28.22.51.5.51h2c.28 0 .5-.22.5-.5V21h8c.78 0 1.51-.18 2.17-.49c.17.88.45 1.73.85 2.53l.85 1.71c.09.16.13.35.13.53v4.15c0 .31.25.57.57.57h1.93c.28 0 .5-.22.5-.5l-.01-14.21c.37.31 1.01.08 1.01-.44c0-.13-.04-.26-.12-.36"/><path fill="#1c1c1c" d="M7.5 7.82c-.28 0-.5-.22-.5-.5v-.87c0-.28.22-.5.5-.5s.5.22.5.5v.88c0 .27-.22.49-.5.49"/><path fill="#d3883e" d="M3.5 9c-.28 0-.5-.22-.5-.5v-.44c0-.28.22-.5.5-.5s.5.22.5.5v.44c0 .28-.22.5-.5.5"/></g>
+  </g>
+  <g transform="rotate(7 211 48)">
+    <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>
+    <g transform="translate(185 22) scale(1.625)">
+      <g fill="none"><path fill="#00a6ed" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M20.781 6a1 1 0 0 0 0 2h1.913l-3.57 3.614a8 8 0 1 0 1.41 1.418L24 9.522v1.774a1 1 0 1 0 2 0V7a1 1 0 0 0-1-1zm-6.578 5.922a6 6 0 1 1 0 12a6 6 0 0 1 0-12"/></g>
+    </g>
+  </g>
+</svg>

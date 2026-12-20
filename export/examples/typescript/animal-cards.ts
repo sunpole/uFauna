@@ -13,8 +13,8 @@ export interface RoleEntry {
   audioText: string;       // текст для синтеза: «С+амка: льв+ица.»
   audio: string;           // путь относительно корня комплекта: assets/audio/lev-female.mp3
   audioDurationSec: number | null;
-  image: string | null;    // слот на будущее; в v1 картинок нет
-  imageSourceUrl: string | null;
+  image: string | null;    // путь относительно корня комплекта: assets/cards/lev-female.svg (или null, если картинок нет)
+  imageSourceUrl: string | null; // страница иконки-источника (Fluent Emoji Flat, MIT)
 }
 
 export interface Alias { role: RoleId; word: string; }
@@ -128,10 +128,20 @@ export async function loadFauna(baseUrl = './'): Promise<FaunaSource> {
   return { baseUrl: base, cards: animals.cards, quiz: { meta: quiz.meta, questions: quiz.questions } };
 }
 
-/** Абсолютный URL аудиофайла по относительному пути из базы. */
-export function audioUrl(source: FaunaSource, relativePath: string): string {
+/** Абсолютный URL файла (аудио или картинки) по относительному пути из базы. */
+export function assetUrl(source: FaunaSource, relativePath: string): string {
   const loc = (globalThis as { location?: { href: string } }).location;
   return new URL(relativePath, new URL(source.baseUrl, loc?.href ?? 'http://localhost/')).href;
+}
+
+/** Абсолютный URL аудиофайла по относительному пути из базы. */
+export function audioUrl(source: FaunaSource, relativePath: string): string {
+  return assetUrl(source, relativePath);
+}
+
+/** Абсолютный URL картинки роли (если картинки в комплекте есть). */
+export function imageUrl(source: FaunaSource, relativePath: string | null): string | null {
+  return relativePath ? assetUrl(source, relativePath) : null;
 }
 
 /** Варианты для показа: в «Малыше» — правильный + 2 любых неправильных, в остальных режимах — все 4. */

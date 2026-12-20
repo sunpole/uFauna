@@ -1,19 +1,21 @@
 {
   "name": "ufauna",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": false,
   "type": "module",
-  "description": "uFauna: животные «самец — самка — детёныш» — 136 текстовых карточек, 816 детских вопросов-квизов и озвучка голосом Kseniya; готовые SQLite/JSON/CSV и примеры интеграции для веба, Python, JS/TS, Java, C#, C++.",
+  "description": "uFauna: животные «самец — самка — детёныш» — 136 карточек с 408 SVG-картинками ролей, 816 детских вопросов-квизов и озвучка голосом Kseniya; готовые SQLite/JSON/CSV и примеры интеграции для веба, Python, JS/TS, Java, C#, C++.",
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "node server.mjs",
     "validate": "python scripts/build_lexicon.py",
+    "build:images": "python scripts/generate_images.py",
     "build:lexicon": "python scripts/build_lexicon.py",
     "build:quiz": "python scripts/build_quiz.py",
     "build:db": "python scripts/build_db.py",
     "build:audio:cards": "python scripts/generate_audio.py",
     "build:audio:quiz": "python scripts/generate_quiz_audio.py",
-    "build:all": "python scripts/build_lexicon.py && python scripts/build_quiz.py && python scripts/build_db.py"
+    "build:all": "python scripts/build_lexicon.py && python scripts/build_quiz.py && python scripts/build_db.py",
+    "package": "python scripts/package_export.py"
   },
   "engines": {
     "node": ">=22.5.0"

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Build SQLite DB + JSON/CSV exports from lexicon.json + audio_manifest.json, with strict row checks."""
+"""Build SQLite DB + JSON/CSV exports from lexicon.json + audio_manifest.json + images_manifest.json, with strict row checks."""
 import csv
 import json
 import shutil
@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LEXICON = ROOT / "data" / "lexicon.json"
 AUDIO_MANIFEST = ROOT / "data" / "audio_manifest.json"
+IMAGE_MANIFEST = ROOT / "data" / "images_manifest.json"
 QUESTIONS_JSON = ROOT / "export" / "questions.json"
 QUIZ_AUDIO_MANIFEST = ROOT / "data" / "quiz_audio_manifest.json"
 REPORT = ROOT / "data" / "validation_report.json"
@@ -22,7 +23,7 @@ DIST = ROOT / "dist"
 ROLES = ("male", "female", "young")
 ROLES_RU = {"male": "Самец", "female": "Самка", "young": "Детёныш"}
 
-SCHEMA_SQL = """-- Животные: самец, самка, детёныш. Схема v1 (текст + аудио, без картинок)
+SCHEMA_SQL = """-- Животные: самец, самка, детёныш. Схема v1.1 (текст + аудио + SVG-картинки ролей)
 -- Совместимо с SQLite 3.35+ (JSON-функции не обязательны).
 PRAGMA foreign_keys = ON;
 
@@ -57,8 +58,8 @@ CREATE TABLE IF NOT EXISTS card_roles (
   audio_text TEXT NOT NULL,
   audio_file TEXT NOT NULL,
   audio_duration_sec REAL,
-  image_file TEXT DEFAULT NULL,        -- слот на будущее; в этой версии картинок нет
-  image_source_url TEXT DEFAULT NULL,  -- слот на будущее
+  image_file TEXT DEFAULT NULL,        -- assets/cards/<card_id>-<role>.svg (относительно корня комплекта)
+  image_source_url TEXT DEFAULT NULL,  -- страница иконки-источника (Fluent Emoji Flat, MIT)
   PRIMARY KEY (card_id, role)
 );
 
@@ -128,7 +129,8 @@ SELECT c.id AS card_id, c.title AS title, c.category_id AS category_id, cat.titl
        c.group_title AS group_title, c.kind AS kind, c.title_audio AS title_audio,
        r.role AS role, r.role_title AS role_title, r.word AS word, r.stress AS stress,
        r.caption AS caption, r.audio_text AS audio_text, r.audio_file AS audio_file,
-       r.audio_duration_sec AS audio_duration_sec
+       r.audio_duration_sec AS audio_duration_sec, r.image_file AS image_file,
+       r.image_source_url AS image_source_url
 FROM cards c
 JOIN categories cat ON cat.id = c.category_id
 JOIN card_roles r ON r.card_id = c.id;
@@ -150,6 +152,32 @@ def main():
     clips = man["clips"]
     cards = lex["cards"]
     errors = []
+
+    # ---------- role images (optional manifest; if present, all 408 must exist) ----------
+    images = {}
+    image_count = 0
+    if IMAGE_MANIFEST.exists():
+        im = json.loads(IMAGE_MANIFEST.read_text(encoding="utf-8"))
+        images = im.get("cards", {})
+        for c in cards:
+            cid = c["id"]
+            entry = images.get(cid, {})
+            for role in ROLES:
+                info = entry.get("roles", {}).get(role)
+                if not info:
+                    errors.append(f"{cid}/{role}: image missing in images_manifest.json")
+                    continue
+                img_path = ROOT / info.get("file", "")
+                if not info.get("file") or not img_path.exists() or img_path.stat().st_size < 500:
+                    errors.append(f"{cid}/{role}: image file missing/empty {info.get('file')}")
+                    continue
+                if not info.get("iconSourceUrl"):
+                    errors.append(f"{cid}/{role}: image source URL missing")
+                    continue
+                image_count += 1
+    images_included = IMAGE_MANIFEST.exists() and image_count == len(cards) * 3
+    if IMAGE_MANIFEST.exists() and not images_included:
+        errors.append(f"images count {image_count} != {len(cards) * 3}")
 
     # ---------- quiz bank (6 groups x 136 cards = 816 questions) ----------
     if not QUESTIONS_JSON.exists():
@@ -261,8 +289,10 @@ def main():
         "quiz_age_modes_json": json.dumps(qmeta.get("ageModes", []), ensure_ascii=False),
         "quiz_contract": "6 групп вопросов × 136 карточек = 816 вопросов; в каждом 4 варианта и ровно один правильный ответ.",
         "each_row_has": "1 male + 1 female + 1 young (validated)",
-        "images_included": "false",
-        "image_slots": "card_roles.image_file is NULL; reserved for future images",
+        "images_included": "true" if images_included else "false",
+        "images_count": str(image_count),
+        "image_license": "Fluent Emoji Flat (MIT), see THIRD_PARTY_NOTICES.md" if images_included else "",
+        "image_slots": "assets/cards/<card_id>-<role>.svg (408 SVG, 256x256); see images_manifest.json" if images_included else "card_roles.image_file is NULL; reserved for future images",
         "voice": man["meta"]["voice"],
         "engine": man["meta"]["engine"],
         "audio_format": man["meta"]["format"],
@@ -289,10 +319,13 @@ def main():
         for ri, role in enumerate(ROLES):
             r = c["roles"][role]
             clip = clips[f"{cid}-{role}"]
+            img_info = images.get(cid, {}).get("roles", {}).get(role, {})
+            img_file = img_info.get("file") if img_info else None
+            img_src = img_info.get("iconSourceUrl") if img_info else None
             con.execute(
                 """INSERT INTO card_roles(card_id,role,role_title,word,stress,caption,audio_text,audio_file,audio_duration_sec,image_file,image_source_url)
-                   VALUES(?,?,?,?,?,?,?,?,?,NULL,NULL)""",
-                (cid, role, r["roleTitle"], r["word"], r["stress"], r["caption"], r["audioText"], clip["file"], clip.get("durationSec")),
+                   VALUES(?,?,?,?,?,?,?,?,?,?,?)""",
+                (cid, role, r["roleTitle"], r["word"], r["stress"], r["caption"], r["audioText"], clip["file"], clip.get("durationSec"), img_file, img_src),
             )
         for a in c["aliases"]:
             con.execute("INSERT OR IGNORE INTO card_aliases(card_id,role,word) VALUES(?,?,?)", (cid, a["role"], a["word"]))
@@ -336,6 +369,9 @@ def main():
     badq = con.execute("SELECT question_id, COUNT(*), SUM(correct) FROM question_options GROUP BY question_id HAVING COUNT(*) <> 4 OR SUM(correct) <> 1").fetchall()
     if badq:
         fail(f"quiz option check failed: {badq[:5]}")
+    n_images = con.execute("SELECT COUNT(*) FROM card_roles WHERE image_file IS NOT NULL").fetchone()[0]
+    if images_included and n_images != n_roles:
+        fail(f"image count in DB {n_images} != roles {n_roles}")
     con.execute("VACUUM")
     con.close()
     if tmp_db.exists():
@@ -351,6 +387,7 @@ def main():
         for role in ROLES:
             r = c["roles"][role]
             clip = clips[f"{cid}-{role}"]
+            img_info = images.get(cid, {}).get("roles", {}).get(role, {})
             out_roles[role] = {
                 "role": role,
                 "roleTitle": r["roleTitle"],
@@ -360,8 +397,8 @@ def main():
                 "audioText": r["audioText"],
                 "audio": clip["file"],
                 "audioDurationSec": clip.get("durationSec"),
-                "image": None,
-                "imageSourceUrl": None,
+                "image": img_info.get("file") if img_info else None,
+                "imageSourceUrl": img_info.get("iconSourceUrl") if img_info else None,
             }
         exported_cards.append({
             "id": cid,
@@ -385,8 +422,10 @@ def main():
             "counts": {"cards": n_cards, "roles": n_roles, "audioClips": len(clips), "aliases": n_aliases, "questions": n_questions, "questionTypes": n_qtypes, "questionOptions": n_qopts, "quizAudioClips": len(qclips)},
             "contract": "В каждой карточке ровно один male, один female и один young; проверено скриптом build_db.py.",
             "quiz": {"questionCount": n_questions, "typeCount": n_qtypes, "types": qmeta.get("types", []), "ageModes": qmeta.get("ageModes", []), "byDifficulty": qmeta.get("counts", {}).get("byDifficulty", {}), "file": "questions.json"},
-            "imagesIncluded": False,
-            "assetBase": "Пути к аудио указаны относительно корня комплекта (папка, где лежат assets/).",
+            "imagesIncluded": images_included,
+            "imagesCount": image_count,
+            "imagesLicense": "Иконки: Microsoft Fluent Emoji Flat (MIT), см. THIRD_PARTY_NOTICES.md" if images_included else None,
+            "assetBase": "Пути к аудио и картинкам указаны относительно корня комплекта (папка, где лежат assets/).",
             "generatedAtUtc": now,
             "licenseNote": meta_rows["license_note"],
             "categories": lex["meta"]["categories"],
@@ -401,13 +440,15 @@ def main():
     csv_path = EXPORT / "animals.csv"
     with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f, delimiter=";")
-        w.writerow(["id", "title", "category", "category_title", "group", "kind", "male", "male_stress", "male_caption", "male_audio", "female", "female_stress", "female_caption", "female_audio", "young", "young_stress", "young_caption", "young_audio", "title_audio", "aliases"])
+        w.writerow(["id", "title", "category", "category_title", "group", "kind", "male", "male_stress", "male_caption", "male_audio", "female", "female_stress", "female_caption", "female_audio", "young", "young_stress", "young_caption", "young_audio", "title_audio", "aliases", "male_image", "female_image", "young_image"])
         for c in exported_cards:
             m, fm, y = c["roles"]["male"], c["roles"]["female"], c["roles"]["young"]
             aliases = "; ".join(f"{a['role']}:{a['word']}" for a in c["aliases"])
-            w.writerow([c["id"], c["title"], c["category"], c["categoryTitle"], c["group"], c["kind"], m["word"], m["stress"], m["caption"], m["audio"], fm["word"], fm["stress"], fm["caption"], fm["audio"], y["word"], y["stress"], y["caption"], y["audio"], c["titleAudio"], aliases])
+            w.writerow([c["id"], c["title"], c["category"], c["categoryTitle"], c["group"], c["kind"], m["word"], m["stress"], m["caption"], m["audio"], fm["word"], fm["stress"], fm["caption"], fm["audio"], y["word"], y["stress"], y["caption"], y["audio"], c["titleAudio"], aliases, m["image"], fm["image"], y["image"]])
 
     (EXPORT / "schema.sql").write_text(SCHEMA_SQL, encoding="utf-8")
+    if IMAGE_MANIFEST.exists():
+        shutil.copyfile(IMAGE_MANIFEST, EXPORT / "images_manifest.json")
 
     # ---------- validation report ----------
     report = {
@@ -432,13 +473,17 @@ def main():
         "questionsByDifficulty": dict(Counter(str(q["difficulty"]) for q in questions)),
         "questionsWithExactlyOneCorrectOption": sum(1 for q in questions if sum(1 for o in q["options"] if o.get("correct")) == 1),
         "uniqueQuestionPrompts": len({q["prompt"].lower() for q in questions}),
-        "imagesIncluded": False,
+        "imagesIncluded": images_included,
+        "imagesCount": image_count,
+        "imageFilesPresent": sum(1 for k, v in images.items() for role, info in v.get("roles", {}).items() if (ROOT / info.get("file", "")).exists()),
+        "imageLicense": "Fluent Emoji Flat (MIT)" if images_included else None,
         "forbiddenWordsFound": [],
         "errors": [],
         "notes": [
             "Каждая строка lexicon.psv содержит ровно male + female + young; проверено до и после сборки БД.",
             "Для собаки используются слова «пёс — собака — щенок»; грубые/бранные варианты в базе отсутствуют.",
             "Ударения проверены: над каждой гласной многосложного слова стоит ровно один знак +; односложные слова допускаются без знака.",
+            "Картинки: 408 SVG-карточек (136 видов × 3 роли) в assets/cards/, иконки Microsoft Fluent Emoji Flat (MIT); источник каждой роли — в images_manifest.json и card_roles.image_source_url.",
         ],
     }
     REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

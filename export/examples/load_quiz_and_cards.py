@@ -7,7 +7,8 @@ import sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
-AUDIO_BASE = BASE if (BASE / "assets" / "audio").exists() else BASE.parent
+ASSET_BASE = BASE if (BASE / "assets" / "audio").exists() else BASE.parent
+AUDIO_BASE = ASSET_BASE
 DB = BASE / "animals.db"
 
 
@@ -21,7 +22,8 @@ def load_cards(con):
     cards = {}
     for r in con.execute("""
         SELECT c.id, c.title, c.category_id, cat.title AS category_title, c.group_title, c.kind, c.title_audio,
-               r.role, r.role_title, r.word, r.stress, r.caption, r.audio_text, r.audio_file
+               r.role, r.role_title, r.word, r.stress, r.caption, r.audio_text, r.audio_file,
+               r.image_file, r.image_source_url
         FROM cards c
         JOIN categories cat ON cat.id = c.category_id
         JOIN card_roles r ON r.card_id = c.id
@@ -35,6 +37,7 @@ def load_cards(con):
         c["roles"][r["role"]] = {
             "role": r["role"], "roleTitle": r["role_title"], "word": r["word"], "stress": r["stress"],
             "caption": r["caption"], "audio": r["audio_file"],
+            "image": r["image_file"], "imageSourceUrl": r["image_source_url"],
         }
     return list(cards.values())
 
@@ -70,7 +73,9 @@ def main():
     assert all(set(c["roles"]) == {"male", "female", "young"} for c in cards)
     for c in cards:
         for role in ("male", "female", "young"):
-            assert (AUDIO_BASE / c["roles"][role]["audio"]).exists(), c["roles"][role]["audio"]
+            r = c["roles"][role]
+            assert (AUDIO_BASE / r["audio"]).exists(), r["audio"]
+            assert r["image"] and (ASSET_BASE / r["image"]).exists(), r["image"]
     assert len(quiz["types"]) == 6 and len(quiz["questions"]) == 816
     for q in quiz["questions"]:
         assert len(q["options"]) == 4 and sum(o["correct"] for o in q["options"]) == 1

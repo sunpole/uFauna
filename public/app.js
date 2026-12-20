@@ -300,9 +300,13 @@
   function roleHTML(card, role) {
     const r = card.roles[role];
     if (!r) return '';
+    const art = r.image
+      ? `<span class="role-art" aria-hidden="true"><img src="${esc(assetUrl(r.image))}" alt="" width="56" height="56" loading="lazy" decoding="async"></span>`
+      : '';
     return `
       <button type="button" class="role role--${role}" data-card="${esc(card.id)}" data-role="${role}" data-action="role"
               aria-label="Озвучить: ${esc(r.roleTitle)}: ${esc(r.word)}. Нажми, чтобы услышать">
+        ${art}
         <span class="role-text">
           <span class="role-label">${esc(r.roleTitle)}</span>
           <span class="role-word">${esc(r.word)}</span>

@@ -162,9 +162,11 @@
       },
       "file": "questions.json"
     },
-    "imagesIncluded": false,
-    "assetBase": "Пути к аудио указаны относительно корня комплекта (папка, где лежат assets/).",
-    "generatedAtUtc": "2026-12-20T02:07:57+00:00",
+    "imagesIncluded": true,
+    "imagesCount": 408,
+    "imagesLicense": "Иконки: Microsoft Fluent Emoji Flat (MIT), см. THIRD_PARTY_NOTICES.md",
+    "assetBase": "Пути к аудио и картинкам указаны относительно корня комплекта (папка, где лежат assets/).",
+    "generatedAtUtc": "2026-12-20T02:47:30+00:00",
     "licenseNote": "Silero v5.6 — некоммерческая лицензия с атрибуцией (CC BY-NC-SA 4.0); проверяйте условия перед коммерческим использованием.",
     "categories": [
       {
@@ -241,8 +243,8 @@
           "audioText": "Сам+ец: альп+ака.",
           "audio": "assets/audio/alpaka-male.mp3",
           "audioDurationSec": 2.225,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/alpaka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
         },
         "female": {
           "role": "female",
@@ -253,8 +255,8 @@
           "audioText": "С+амка: с+амка альп+ака.",
           "audio": "assets/audio/alpaka-female.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/alpaka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
         },
         "young": {
           "role": "young",
@@ -265,8 +267,8 @@
           "audioText": "Дет+ёныш: дет+ёныш альп+ака.",
           "audio": "assets/audio/alpaka-young.mp3",
           "audioDurationSec": 2.95,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/alpaka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
         }
       }
     },
@@ -290,8 +292,8 @@
           "audioText": "Сам+ец: б+уйвол.",
           "audio": "assets/audio/buyvol-male.mp3",
           "audioDurationSec": 2.15,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/buyvol-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/water-buffalo/"
         },
         "female": {
           "role": "female",
@@ -302,8 +304,8 @@
           "audioText": "С+амка: б+уйволица.",
           "audio": "assets/audio/buyvol-female.mp3",
           "audioDurationSec": 2.288,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/buyvol-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/water-buffalo/"
         },
         "young": {
           "role": "young",
@@ -314,8 +316,8 @@
           "audioText": "Дет+ёныш: буйвол+ёнок.",
           "audio": "assets/audio/buyvol-young.mp3",
           "audioDurationSec": 2.538,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/buyvol-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/water-buffalo/"
         }
       }
     },
@@ -339,8 +341,8 @@
           "audioText": "Сам+ец: вербл+юд.",
           "audio": "assets/audio/verblyud-male.mp3",
           "audioDurationSec": 2.225,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/verblyud-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/two-hump-camel/"
         },
         "female": {
           "role": "female",
@@ -351,8 +353,8 @@
           "audioText": "С+амка: вербл+юдица.",
           "audio": "assets/audio/verblyud-female.mp3",
           "audioDurationSec": 2.388,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/verblyud-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/two-hump-camel/"
         },
         "young": {
           "role": "young",
@@ -363,8 +365,8 @@
           "audioText": "Дет+ёныш: верблюж+онок.",
           "audio": "assets/audio/verblyud-young.mp3",
           "audioDurationSec": 2.625,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/verblyud-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/two-hump-camel/"
         }
       }
     },
@@ -388,8 +390,8 @@
           "audioText": "Сам+ец: коз+ёл.",
           "audio": "assets/audio/koza-male.mp3",
           "audioDurationSec": 2.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koza-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goat/"
         },
         "female": {
           "role": "female",
@@ -400,8 +402,8 @@
           "audioText": "С+амка: коз+а.",
           "audio": "assets/audio/koza-female.mp3",
           "audioDurationSec": 1.875,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koza-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goat/"
         },
         "young": {
           "role": "young",
@@ -412,8 +414,8 @@
           "audioText": "Дет+ёныш: козл+ёнок.",
           "audio": "assets/audio/koza-young.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koza-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goat/"
         }
       }
     },
@@ -437,8 +439,8 @@
           "audioText": "Сам+ец: б+ык.",
           "audio": "assets/audio/korova-male.mp3",
           "audioDurationSec": 1.975,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/korova-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
         },
         "female": {
           "role": "female",
@@ -449,8 +451,8 @@
           "audioText": "С+амка: кор+ова.",
           "audio": "assets/audio/korova-female.mp3",
           "audioDurationSec": 2.038,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/korova-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cow/"
         },
         "young": {
           "role": "young",
@@ -461,8 +463,8 @@
           "audioText": "Дет+ёныш: тел+ёнок.",
           "audio": "assets/audio/korova-young.mp3",
           "audioDurationSec": 2.362,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/korova-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cow/"
         }
       }
     },
@@ -486,8 +488,8 @@
           "audioText": "Сам+ец: кр+олик.",
           "audio": "assets/audio/krolik-male.mp3",
           "audioDurationSec": 2.112,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krolik-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
         },
         "female": {
           "role": "female",
@@ -498,8 +500,8 @@
           "audioText": "С+амка: крольч+иха.",
           "audio": "assets/audio/krolik-female.mp3",
           "audioDurationSec": 2.312,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krolik-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
         },
         "young": {
           "role": "young",
@@ -510,8 +512,8 @@
           "audioText": "Дет+ёныш: крольч+онок.",
           "audio": "assets/audio/krolik-young.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krolik-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
         }
       }
     },
@@ -535,8 +537,8 @@
           "audioText": "Сам+ец: л+ама.",
           "audio": "assets/audio/lama-male.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lama-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
         },
         "female": {
           "role": "female",
@@ -547,8 +549,8 @@
           "audioText": "С+амка: с+амка л+амы.",
           "audio": "assets/audio/lama-female.mp3",
           "audioDurationSec": 2.413,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lama-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
         },
         "young": {
           "role": "young",
@@ -559,8 +561,8 @@
           "audioText": "Дет+ёныш: дет+ёныш л+амы.",
           "audio": "assets/audio/lama-young.mp3",
           "audioDurationSec": 2.85,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lama-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/llama/"
         }
       }
     },
@@ -584,8 +586,8 @@
           "audioText": "Сам+ец: жереб+ец.",
           "audio": "assets/audio/loshad-male.mp3",
           "audioDurationSec": 2.188,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/loshad-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/horse/"
         },
         "female": {
           "role": "female",
@@ -596,8 +598,8 @@
           "audioText": "С+амка: коб+ыла.",
           "audio": "assets/audio/loshad-female.mp3",
           "audioDurationSec": 2.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/loshad-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/horse/"
         },
         "young": {
           "role": "young",
@@ -608,8 +610,8 @@
           "audioText": "Дет+ёныш: жереб+ёнок.",
           "audio": "assets/audio/loshad-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/loshad-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/horse/"
         }
       }
     },
@@ -633,8 +635,8 @@
           "audioText": "Сам+ец: бар+ан.",
           "audio": "assets/audio/ovtsa-male.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/ovtsa-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ram/"
         },
         "female": {
           "role": "female",
@@ -645,8 +647,8 @@
           "audioText": "С+амка: овц+а.",
           "audio": "assets/audio/ovtsa-female.mp3",
           "audioDurationSec": 1.913,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/ovtsa-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ewe/"
         },
         "young": {
           "role": "young",
@@ -657,8 +659,8 @@
           "audioText": "Дет+ёныш: ягн+ёнок.",
           "audio": "assets/audio/ovtsa-young.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/ovtsa-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ewe/"
         }
       }
     },
@@ -682,8 +684,8 @@
           "audioText": "Сам+ец: ос+ёл.",
           "audio": "assets/audio/osyol-male.mp3",
           "audioDurationSec": 2.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/osyol-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/donkey/"
         },
         "female": {
           "role": "female",
@@ -694,8 +696,8 @@
           "audioText": "С+амка: осл+ица.",
           "audio": "assets/audio/osyol-female.mp3",
           "audioDurationSec": 2.2,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/osyol-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/donkey/"
         },
         "young": {
           "role": "young",
@@ -706,8 +708,8 @@
           "audioText": "Дет+ёныш: осл+ёнок.",
           "audio": "assets/audio/osyol-young.mp3",
           "audioDurationSec": 2.413,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/osyol-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/donkey/"
         }
       }
     },
@@ -731,8 +733,8 @@
           "audioText": "Сам+ец: хр+як.",
           "audio": "assets/audio/svinya-male.mp3",
           "audioDurationSec": 2.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/svinya-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/pig/"
         },
         "female": {
           "role": "female",
@@ -743,8 +745,8 @@
           "audioText": "С+амка: свинь+я.",
           "audio": "assets/audio/svinya-female.mp3",
           "audioDurationSec": 2.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/svinya-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/pig/"
         },
         "young": {
           "role": "young",
@@ -755,8 +757,8 @@
           "audioText": "Дет+ёныш: порос+ёнок.",
           "audio": "assets/audio/svinya-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/svinya-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/pig/"
         }
       }
     },
@@ -785,8 +787,8 @@
           "audioText": "Сам+ец: б+ык.",
           "audio": "assets/audio/severnyy_olen-male.mp3",
           "audioDurationSec": 1.975,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/severnyy_olen-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "female": {
           "role": "female",
@@ -797,8 +799,8 @@
           "audioText": "С+амка: в+аженка.",
           "audio": "assets/audio/severnyy_olen-female.mp3",
           "audioDurationSec": 2.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/severnyy_olen-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "young": {
           "role": "young",
@@ -809,8 +811,8 @@
           "audioText": "Дет+ёныш: п+ыжик.",
           "audio": "assets/audio/severnyy_olen-young.mp3",
           "audioDurationSec": 2.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/severnyy_olen-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         }
       }
     },
@@ -834,8 +836,8 @@
           "audioText": "Сам+ец: як.",
           "audio": "assets/audio/yak-male.mp3",
           "audioDurationSec": 1.825,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yak-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
         },
         "female": {
           "role": "female",
@@ -846,8 +848,8 @@
           "audioText": "С+амка: с+амка +яка.",
           "audio": "assets/audio/yak-female.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yak-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
         },
         "young": {
           "role": "young",
@@ -858,8 +860,8 @@
           "audioText": "Дет+ёныш: яч+онок.",
           "audio": "assets/audio/yak-young.mp3",
           "audioDurationSec": 2.362,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yak-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/ox/"
         }
       }
     },
@@ -883,8 +885,8 @@
           "audioText": "Сам+ец: кот.",
           "audio": "assets/audio/koshka-male.mp3",
           "audioDurationSec": 1.9,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koshka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
         },
         "female": {
           "role": "female",
@@ -895,8 +897,8 @@
           "audioText": "С+амка: к+ошка.",
           "audio": "assets/audio/koshka-female.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koshka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
         },
         "young": {
           "role": "young",
@@ -907,8 +909,8 @@
           "audioText": "Дет+ёныш: кот+ёнок.",
           "audio": "assets/audio/koshka-young.mp3",
           "audioDurationSec": 2.375,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koshka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
         }
       }
     },
@@ -932,8 +934,8 @@
           "audioText": "Сам+ец: сам+ец кр+ысы.",
           "audio": "assets/audio/krysa-male.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krysa-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rat/"
         },
         "female": {
           "role": "female",
@@ -944,8 +946,8 @@
           "audioText": "С+амка: с+амка кр+ысы.",
           "audio": "assets/audio/krysa-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krysa-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rat/"
         },
         "young": {
           "role": "young",
@@ -956,8 +958,8 @@
           "audioText": "Дет+ёныш: крыс+ёнок.",
           "audio": "assets/audio/krysa-young.mp3",
           "audioDurationSec": 2.5,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krysa-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rat/"
         }
       }
     },
@@ -981,8 +983,8 @@
           "audioText": "Сам+ец: сам+ец морск+ой св+инки.",
           "audio": "assets/audio/morskaya_svinka-male.mp3",
           "audioDurationSec": 3.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskaya_svinka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         },
         "female": {
           "role": "female",
@@ -993,8 +995,8 @@
           "audioText": "С+амка: с+амка морск+ой св+инки.",
           "audio": "assets/audio/morskaya_svinka-female.mp3",
           "audioDurationSec": 3.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskaya_svinka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         },
         "young": {
           "role": "young",
@@ -1005,8 +1007,8 @@
           "audioText": "Дет+ёныш: дет+ёныш морск+ой св+инки.",
           "audio": "assets/audio/morskaya_svinka-young.mp3",
           "audioDurationSec": 3.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskaya_svinka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         }
       }
     },
@@ -1030,8 +1032,8 @@
           "audioText": "Сам+ец: сам+ец м+ыши.",
           "audio": "assets/audio/mysh-male.mp3",
           "audioDurationSec": 2.6,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/mysh-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         },
         "female": {
           "role": "female",
@@ -1042,8 +1044,8 @@
           "audioText": "С+амка: с+амка м+ыши.",
           "audio": "assets/audio/mysh-female.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/mysh-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         },
         "young": {
           "role": "young",
@@ -1054,8 +1056,8 @@
           "audioText": "Дет+ёныш: мыш+онок.",
           "audio": "assets/audio/mysh-young.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/mysh-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         }
       }
     },
@@ -1079,8 +1081,8 @@
           "audioText": "Сам+ец: п+ёс.",
           "audio": "assets/audio/sobaka-male.mp3",
           "audioDurationSec": 1.9,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sobaka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dog/"
         },
         "female": {
           "role": "female",
@@ -1091,8 +1093,8 @@
           "audioText": "С+амка: соб+ака.",
           "audio": "assets/audio/sobaka-female.mp3",
           "audioDurationSec": 2.125,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sobaka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dog/"
         },
         "young": {
           "role": "young",
@@ -1103,8 +1105,8 @@
           "audioText": "Дет+ёныш: щен+ок.",
           "audio": "assets/audio/sobaka-young.mp3",
           "audioDurationSec": 2.263,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sobaka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dog/"
         }
       }
     },
@@ -1133,8 +1135,8 @@
           "audioText": "Сам+ец: хом+як.",
           "audio": "assets/audio/homyak-male.mp3",
           "audioDurationSec": 2.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/homyak-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         },
         "female": {
           "role": "female",
@@ -1145,8 +1147,8 @@
           "audioText": "С+амка: с+амка хомяк+а.",
           "audio": "assets/audio/homyak-female.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/homyak-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         },
         "young": {
           "role": "young",
@@ -1157,8 +1159,8 @@
           "audioText": "Дет+ёныш: дет+ёныш хомяк+а.",
           "audio": "assets/audio/homyak-young.mp3",
           "audioDurationSec": 2.837,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/homyak-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         }
       }
     },
@@ -1182,8 +1184,8 @@
           "audioText": "Сам+ец: хор+ёк.",
           "audio": "assets/audio/horyok-male.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/horyok-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "female": {
           "role": "female",
@@ -1194,8 +1196,8 @@
           "audioText": "С+амка: с+амка хорьк+а.",
           "audio": "assets/audio/horyok-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/horyok-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "young": {
           "role": "young",
@@ -1206,8 +1208,8 @@
           "audioText": "Дет+ёныш: хорьч+онок.",
           "audio": "assets/audio/horyok-young.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/horyok-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         }
       }
     },
@@ -1231,8 +1233,8 @@
           "audioText": "Сам+ец: сам+ец шинш+иллы.",
           "audio": "assets/audio/shinshilla-male.mp3",
           "audioDurationSec": 2.888,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/shinshilla-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         },
         "female": {
           "role": "female",
@@ -1243,8 +1245,8 @@
           "audioText": "С+амка: с+амка шинш+иллы.",
           "audio": "assets/audio/shinshilla-female.mp3",
           "audioDurationSec": 2.837,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/shinshilla-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         },
         "young": {
           "role": "young",
@@ -1255,8 +1257,8 @@
           "audioText": "Дет+ёныш: дет+ёныш шинш+иллы.",
           "audio": "assets/audio/shinshilla-young.mp3",
           "audioDurationSec": 3.2,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/shinshilla-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         }
       }
     },
@@ -1280,8 +1282,8 @@
           "audioText": "Сам+ец: тр+утень.",
           "audio": "assets/audio/pchela-male.mp3",
           "audioDurationSec": 2.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pchela-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/honeybee/"
         },
         "female": {
           "role": "female",
@@ -1292,8 +1294,8 @@
           "audioText": "С+амка: м+атка.",
           "audio": "assets/audio/pchela-female.mp3",
           "audioDurationSec": 2.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pchela-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/honeybee/"
         },
         "young": {
           "role": "young",
@@ -1304,8 +1306,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/pchela-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pchela-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/honeybee/"
         }
       }
     },
@@ -1329,8 +1331,8 @@
           "audioText": "Сам+ец: ёж.",
           "audio": "assets/audio/yozh-male.mp3",
           "audioDurationSec": 1.613,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yozh-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
         },
         "female": {
           "role": "female",
@@ -1341,8 +1343,8 @@
           "audioText": "С+амка: еж+иха.",
           "audio": "assets/audio/yozh-female.mp3",
           "audioDurationSec": 2.15,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yozh-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
         },
         "young": {
           "role": "young",
@@ -1353,8 +1355,8 @@
           "audioText": "Дет+ёныш: еж+онок.",
           "audio": "assets/audio/yozh-young.mp3",
           "audioDurationSec": 2.388,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yozh-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
         }
       }
     },
@@ -1378,8 +1380,8 @@
           "audioText": "Сам+ец: барс+ук.",
           "audio": "assets/audio/barsuk-male.mp3",
           "audioDurationSec": 2.25,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/barsuk-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/badger/"
         },
         "female": {
           "role": "female",
@@ -1390,8 +1392,8 @@
           "audioText": "С+амка: с+амка барсук+а.",
           "audio": "assets/audio/barsuk-female.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/barsuk-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/badger/"
         },
         "young": {
           "role": "young",
@@ -1402,8 +1404,8 @@
           "audioText": "Дет+ёныш: барсуч+онок.",
           "audio": "assets/audio/barsuk-young.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/barsuk-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/badger/"
         }
       }
     },
@@ -1427,8 +1429,8 @@
           "audioText": "Сам+ец: сам+ец б+елки.",
           "audio": "assets/audio/belka-male.mp3",
           "audioDurationSec": 2.65,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/belka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "female": {
           "role": "female",
@@ -1439,8 +1441,8 @@
           "audioText": "С+амка: с+амка б+елки.",
           "audio": "assets/audio/belka-female.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/belka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "young": {
           "role": "young",
@@ -1451,8 +1453,8 @@
           "audioText": "Дет+ёныш: бельч+онок.",
           "audio": "assets/audio/belka-young.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/belka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         }
       }
     },
@@ -1476,8 +1478,8 @@
           "audioText": "Сам+ец: б+елый медв+едь.",
           "audio": "assets/audio/belyy_medved-male.mp3",
           "audioDurationSec": 2.5,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/belyy_medved-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
         },
         "female": {
           "role": "female",
@@ -1488,8 +1490,8 @@
           "audioText": "С+амка: б+елая медв+едица.",
           "audio": "assets/audio/belyy_medved-female.mp3",
           "audioDurationSec": 2.75,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/belyy_medved-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
         },
         "young": {
           "role": "young",
@@ -1500,8 +1502,8 @@
           "audioText": "Дет+ёныш: медвеж+онок.",
           "audio": "assets/audio/belyy_medved-young.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/belyy_medved-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/polar-bear/"
         }
       }
     },
@@ -1525,8 +1527,8 @@
           "audioText": "Сам+ец: бобр.",
           "audio": "assets/audio/bobr-male.mp3",
           "audioDurationSec": 2.038,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/bobr-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/beaver/"
         },
         "female": {
           "role": "female",
@@ -1537,8 +1539,8 @@
           "audioText": "С+амка: с+амка бобр+а.",
           "audio": "assets/audio/bobr-female.mp3",
           "audioDurationSec": 2.362,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/bobr-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/beaver/"
         },
         "young": {
           "role": "young",
@@ -1549,8 +1551,8 @@
           "audioText": "Дет+ёныш: бобр+ёнок.",
           "audio": "assets/audio/bobr-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/bobr-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/beaver/"
         }
       }
     },
@@ -1574,8 +1576,8 @@
           "audioText": "Сам+ец: бурунд+ук.",
           "audio": "assets/audio/burunduk-male.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/burunduk-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "female": {
           "role": "female",
@@ -1586,8 +1588,8 @@
           "audioText": "С+амка: с+амка бурундук+а.",
           "audio": "assets/audio/burunduk-female.mp3",
           "audioDurationSec": 2.65,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/burunduk-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "young": {
           "role": "young",
@@ -1598,8 +1600,8 @@
           "audioText": "Дет+ёныш: бурундуч+онок.",
           "audio": "assets/audio/burunduk-young.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/burunduk-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         }
       }
     },
@@ -1623,8 +1625,8 @@
           "audioText": "Сам+ец: волк.",
           "audio": "assets/audio/volk-male.mp3",
           "audioDurationSec": 2.05,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/volk-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         },
         "female": {
           "role": "female",
@@ -1635,8 +1637,8 @@
           "audioText": "С+амка: волч+ица.",
           "audio": "assets/audio/volk-female.mp3",
           "audioDurationSec": 2.25,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/volk-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         },
         "young": {
           "role": "young",
@@ -1647,8 +1649,8 @@
           "audioText": "Дет+ёныш: волч+онок.",
           "audio": "assets/audio/volk-young.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/volk-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         }
       }
     },
@@ -1672,8 +1674,8 @@
           "audioText": "Сам+ец: сам+ец в+ыдры.",
           "audio": "assets/audio/vydra-male.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vydra-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "female": {
           "role": "female",
@@ -1684,8 +1686,8 @@
           "audioText": "С+амка: с+амка в+ыдры.",
           "audio": "assets/audio/vydra-female.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vydra-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "young": {
           "role": "young",
@@ -1696,8 +1698,8 @@
           "audioText": "Дет+ёныш: выдр+ёнок.",
           "audio": "assets/audio/vydra-young.mp3",
           "audioDurationSec": 2.4,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vydra-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         }
       }
     },
@@ -1721,8 +1723,8 @@
           "audioText": "Сам+ец: дикобр+аз.",
           "audio": "assets/audio/dikobraz-male.mp3",
           "audioDurationSec": 2.263,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/dikobraz-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
         },
         "female": {
           "role": "female",
@@ -1733,8 +1735,8 @@
           "audioText": "С+амка: с+амка дикобр+аза.",
           "audio": "assets/audio/dikobraz-female.mp3",
           "audioDurationSec": 2.712,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/dikobraz-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
         },
         "young": {
           "role": "young",
@@ -1745,8 +1747,8 @@
           "audioText": "Дет+ёныш: дет+ёныш дикобр+аза.",
           "audio": "assets/audio/dikobraz-young.mp3",
           "audioDurationSec": 3.075,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/dikobraz-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hedgehog/"
         }
       }
     },
@@ -1770,8 +1772,8 @@
           "audioText": "Сам+ец: ен+от.",
           "audio": "assets/audio/enot-male.mp3",
           "audioDurationSec": 2.05,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/enot-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
         },
         "female": {
           "role": "female",
@@ -1782,8 +1784,8 @@
           "audioText": "С+амка: с+амка ен+ота.",
           "audio": "assets/audio/enot-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/enot-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
         },
         "young": {
           "role": "young",
@@ -1794,8 +1796,8 @@
           "audioText": "Дет+ёныш: дет+ёныш ен+ота.",
           "audio": "assets/audio/enot-young.mp3",
           "audioDurationSec": 2.925,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/enot-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/raccoon/"
         }
       }
     },
@@ -1819,8 +1821,8 @@
           "audioText": "Сам+ец: з+аяц.",
           "audio": "assets/audio/zayats-male.mp3",
           "audioDurationSec": 2.163,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zayats-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
         },
         "female": {
           "role": "female",
@@ -1831,8 +1833,8 @@
           "audioText": "С+амка: зайч+иха.",
           "audio": "assets/audio/zayats-female.mp3",
           "audioDurationSec": 2.3,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zayats-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
         },
         "young": {
           "role": "young",
@@ -1843,8 +1845,8 @@
           "audioText": "Дет+ёныш: зайч+онок.",
           "audio": "assets/audio/zayats-young.mp3",
           "audioDurationSec": 2.538,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zayats-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rabbit/"
         }
       }
     },
@@ -1868,8 +1870,8 @@
           "audioText": "Сам+ец: каб+ан.",
           "audio": "assets/audio/kaban-male.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kaban-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/boar/"
         },
         "female": {
           "role": "female",
@@ -1880,8 +1882,8 @@
           "audioText": "С+амка: с+амка кабан+а.",
           "audio": "assets/audio/kaban-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kaban-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/boar/"
         },
         "young": {
           "role": "young",
@@ -1892,8 +1894,8 @@
           "audioText": "Дет+ёныш: порос+ёнок.",
           "audio": "assets/audio/kaban-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kaban-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/boar/"
         }
       }
     },
@@ -1917,8 +1919,8 @@
           "audioText": "Сам+ец: сам+ец кос+ули.",
           "audio": "assets/audio/kosulya-male.mp3",
           "audioDurationSec": 2.65,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kosulya-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "female": {
           "role": "female",
@@ -1929,8 +1931,8 @@
           "audioText": "С+амка: с+амка кос+ули.",
           "audio": "assets/audio/kosulya-female.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kosulya-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "young": {
           "role": "young",
@@ -1941,8 +1943,8 @@
           "audioText": "Дет+ёныш: козл+ёнок.",
           "audio": "assets/audio/kosulya-young.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kosulya-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         }
       }
     },
@@ -1966,8 +1968,8 @@
           "audioText": "Сам+ец: крот.",
           "audio": "assets/audio/krot-male.mp3",
           "audioDurationSec": 1.975,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krot-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         },
         "female": {
           "role": "female",
@@ -1978,8 +1980,8 @@
           "audioText": "С+амка: с+амка крот+а.",
           "audio": "assets/audio/krot-female.mp3",
           "audioDurationSec": 2.375,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krot-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         },
         "young": {
           "role": "young",
@@ -1990,8 +1992,8 @@
           "audioText": "Дет+ёныш: дет+ёныш крот+а.",
           "audio": "assets/audio/krot-young.mp3",
           "audioDurationSec": 2.725,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krot-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/mouse/"
         }
       }
     },
@@ -2015,8 +2017,8 @@
           "audioText": "Сам+ец: сам+ец кун+ицы.",
           "audio": "assets/audio/kunica-male.mp3",
           "audioDurationSec": 2.725,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kunica-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "female": {
           "role": "female",
@@ -2027,8 +2029,8 @@
           "audioText": "С+амка: с+амка кун+ицы.",
           "audio": "assets/audio/kunica-female.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kunica-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "young": {
           "role": "young",
@@ -2039,8 +2041,8 @@
           "audioText": "Дет+ёныш: дет+ёныш кун+ицы.",
           "audio": "assets/audio/kunica-young.mp3",
           "audioDurationSec": 3.05,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kunica-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         }
       }
     },
@@ -2064,8 +2066,8 @@
           "audioText": "Сам+ец: сам+ец лет+учей м+ыши.",
           "audio": "assets/audio/letuchaya_mysh-male.mp3",
           "audioDurationSec": 3.05,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/letuchaya_mysh-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bat/"
         },
         "female": {
           "role": "female",
@@ -2076,8 +2078,8 @@
           "audioText": "С+амка: с+амка лет+учей м+ыши.",
           "audio": "assets/audio/letuchaya_mysh-female.mp3",
           "audioDurationSec": 2.938,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/letuchaya_mysh-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bat/"
         },
         "young": {
           "role": "young",
@@ -2088,8 +2090,8 @@
           "audioText": "Дет+ёныш: дет+ёныш лет+учей м+ыши.",
           "audio": "assets/audio/letuchaya_mysh-young.mp3",
           "audioDurationSec": 3.35,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/letuchaya_mysh-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bat/"
         }
       }
     },
@@ -2118,8 +2120,8 @@
           "audioText": "Сам+ец: лис.",
           "audio": "assets/audio/lisa-male.mp3",
           "audioDurationSec": 2.0,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lisa-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
         },
         "female": {
           "role": "female",
@@ -2130,8 +2132,8 @@
           "audioText": "С+амка: лис+а.",
           "audio": "assets/audio/lisa-female.mp3",
           "audioDurationSec": 1.962,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lisa-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
         },
         "young": {
           "role": "young",
@@ -2142,8 +2144,8 @@
           "audioText": "Дет+ёныш: лис+ёнок.",
           "audio": "assets/audio/lisa-young.mp3",
           "audioDurationSec": 2.45,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lisa-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
         }
       }
     },
@@ -2167,8 +2169,8 @@
           "audioText": "Сам+ец: лось.",
           "audio": "assets/audio/los-male.mp3",
           "audioDurationSec": 2.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/los-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/moose/"
         },
         "female": {
           "role": "female",
@@ -2179,8 +2181,8 @@
           "audioText": "С+амка: лос+иха.",
           "audio": "assets/audio/los-female.mp3",
           "audioDurationSec": 2.225,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/los-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/moose/"
         },
         "young": {
           "role": "young",
@@ -2191,8 +2193,8 @@
           "audioText": "Дет+ёныш: лос+ёнок.",
           "audio": "assets/audio/los-young.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/los-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/moose/"
         }
       }
     },
@@ -2216,8 +2218,8 @@
           "audioText": "Сам+ец: медв+едь.",
           "audio": "assets/audio/medved-male.mp3",
           "audioDurationSec": 2.2,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/medved-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
         },
         "female": {
           "role": "female",
@@ -2228,8 +2230,8 @@
           "audioText": "С+амка: медв+едица.",
           "audio": "assets/audio/medved-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/medved-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
         },
         "young": {
           "role": "young",
@@ -2240,8 +2242,8 @@
           "audioText": "Дет+ёныш: медвеж+онок.",
           "audio": "assets/audio/medved-young.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/medved-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bear/"
         }
       }
     },
@@ -2265,8 +2267,8 @@
           "audioText": "Сам+ец: ол+ень.",
           "audio": "assets/audio/olen-male.mp3",
           "audioDurationSec": 2.075,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/olen-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "female": {
           "role": "female",
@@ -2277,8 +2279,8 @@
           "audioText": "С+амка: олен+иха.",
           "audio": "assets/audio/olen-female.mp3",
           "audioDurationSec": 2.2,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/olen-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "young": {
           "role": "young",
@@ -2289,8 +2291,8 @@
           "audioText": "Дет+ёныш: олен+ёнок.",
           "audio": "assets/audio/olen-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/olen-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         }
       }
     },
@@ -2314,8 +2316,8 @@
           "audioText": "Сам+ец: пес+ец.",
           "audio": "assets/audio/pesets-male.mp3",
           "audioDurationSec": 2.075,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pesets-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
         },
         "female": {
           "role": "female",
@@ -2326,8 +2328,8 @@
           "audioText": "С+амка: с+амка песц+а.",
           "audio": "assets/audio/pesets-female.mp3",
           "audioDurationSec": 2.4,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pesets-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
         },
         "young": {
           "role": "young",
@@ -2338,8 +2340,8 @@
           "audioText": "Дет+ёныш: дет+ёныш песц+а.",
           "audio": "assets/audio/pesets-young.mp3",
           "audioDurationSec": 2.788,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pesets-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fox/"
         }
       }
     },
@@ -2363,8 +2365,8 @@
           "audioText": "Сам+ец: сам+ец р+ыси.",
           "audio": "assets/audio/rys-male.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/rys-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
         },
         "female": {
           "role": "female",
@@ -2375,8 +2377,8 @@
           "audioText": "С+амка: с+амка р+ыси.",
           "audio": "assets/audio/rys-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/rys-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
         },
         "young": {
           "role": "young",
@@ -2387,8 +2389,8 @@
           "audioText": "Дет+ёныш: рыс+ёнок.",
           "audio": "assets/audio/rys-young.mp3",
           "audioDurationSec": 2.45,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/rys-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/cat/"
         }
       }
     },
@@ -2412,8 +2414,8 @@
           "audioText": "Сам+ец: с+оболь.",
           "audio": "assets/audio/sobol-male.mp3",
           "audioDurationSec": 2.112,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sobol-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "female": {
           "role": "female",
@@ -2424,8 +2426,8 @@
           "audioText": "С+амка: с+амка с+оболя.",
           "audio": "assets/audio/sobol-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sobol-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "young": {
           "role": "young",
@@ -2436,8 +2438,8 @@
           "audioText": "Дет+ёныш: собол+ёнок.",
           "audio": "assets/audio/sobol-young.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sobol-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         }
       }
     },
@@ -2461,8 +2463,8 @@
           "audioText": "Сам+ец: сур+ок.",
           "audio": "assets/audio/surok-male.mp3",
           "audioDurationSec": 2.05,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/surok-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "female": {
           "role": "female",
@@ -2473,8 +2475,8 @@
           "audioText": "С+амка: с+амка сурк+а.",
           "audio": "assets/audio/surok-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/surok-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         },
         "young": {
           "role": "young",
@@ -2485,8 +2487,8 @@
           "audioText": "Дет+ёныш: дет+ёныш сурк+а.",
           "audio": "assets/audio/surok-young.mp3",
           "audioDurationSec": 2.8,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/surok-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chipmunk/"
         }
       }
     },
@@ -2510,8 +2512,8 @@
           "audioText": "Сам+ец: с+услик.",
           "audio": "assets/audio/suslik-male.mp3",
           "audioDurationSec": 2.2,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/suslik-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         },
         "female": {
           "role": "female",
@@ -2522,8 +2524,8 @@
           "audioText": "С+амка: с+амка с+услика.",
           "audio": "assets/audio/suslik-female.mp3",
           "audioDurationSec": 2.688,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/suslik-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         },
         "young": {
           "role": "young",
@@ -2534,8 +2536,8 @@
           "audioText": "Дет+ёныш: дет+ёныш с+услика.",
           "audio": "assets/audio/suslik-young.mp3",
           "audioDurationSec": 3.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/suslik-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hamster/"
         }
       }
     },
@@ -2564,8 +2566,8 @@
           "audioText": "Сам+ец: бегем+от.",
           "audio": "assets/audio/begemot-male.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/begemot-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hippopotamus/"
         },
         "female": {
           "role": "female",
@@ -2576,8 +2578,8 @@
           "audioText": "С+амка: с+амка бегем+ота.",
           "audio": "assets/audio/begemot-female.mp3",
           "audioDurationSec": 2.625,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/begemot-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hippopotamus/"
         },
         "young": {
           "role": "young",
@@ -2588,8 +2590,8 @@
           "audioText": "Дет+ёныш: дет+ёныш бегем+ота.",
           "audio": "assets/audio/begemot-young.mp3",
           "audioDurationSec": 3.038,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/begemot-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/hippopotamus/"
         }
       }
     },
@@ -2613,8 +2615,8 @@
           "audioText": "Сам+ец: биз+он.",
           "audio": "assets/audio/bizon-male.mp3",
           "audioDurationSec": 2.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/bizon-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
         },
         "female": {
           "role": "female",
@@ -2625,8 +2627,8 @@
           "audioText": "С+амка: с+амка биз+она.",
           "audio": "assets/audio/bizon-female.mp3",
           "audioDurationSec": 2.538,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/bizon-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
         },
         "young": {
           "role": "young",
@@ -2637,8 +2639,8 @@
           "audioText": "Дет+ёныш: дет+ёныш биз+она.",
           "audio": "assets/audio/bizon-young.mp3",
           "audioDurationSec": 2.95,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/bizon-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
         }
       }
     },
@@ -2662,8 +2664,8 @@
           "audioText": "Сам+ец: геп+ард.",
           "audio": "assets/audio/gepard-male.mp3",
           "audioDurationSec": 2.188,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gepard-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
         },
         "female": {
           "role": "female",
@@ -2674,8 +2676,8 @@
           "audioText": "С+амка: с+амка геп+арда.",
           "audio": "assets/audio/gepard-female.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gepard-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
         },
         "young": {
           "role": "young",
@@ -2686,8 +2688,8 @@
           "audioText": "Дет+ёныш: дет+ёныш геп+арда.",
           "audio": "assets/audio/gepard-young.mp3",
           "audioDurationSec": 2.987,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gepard-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
         }
       }
     },
@@ -2711,8 +2713,8 @@
           "audioText": "Сам+ец: сам+ец ги+ены.",
           "audio": "assets/audio/giena-male.mp3",
           "audioDurationSec": 2.7,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/giena-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         },
         "female": {
           "role": "female",
@@ -2723,8 +2725,8 @@
           "audioText": "С+амка: с+амка ги+ены.",
           "audio": "assets/audio/giena-female.mp3",
           "audioDurationSec": 2.612,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/giena-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         },
         "young": {
           "role": "young",
@@ -2735,8 +2737,8 @@
           "audioText": "Дет+ёныш: дет+ёныш ги+ены.",
           "audio": "assets/audio/giena-young.mp3",
           "audioDurationSec": 2.987,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/giena-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         }
       }
     },
@@ -2760,8 +2762,8 @@
           "audioText": "Сам+ец: жир+аф.",
           "audio": "assets/audio/zhiraf-male.mp3",
           "audioDurationSec": 2.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhiraf-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/giraffe/"
         },
         "female": {
           "role": "female",
@@ -2772,8 +2774,8 @@
           "audioText": "С+амка: с+амка жир+афа.",
           "audio": "assets/audio/zhiraf-female.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhiraf-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/giraffe/"
         },
         "young": {
           "role": "young",
@@ -2784,8 +2786,8 @@
           "audioText": "Дет+ёныш: жираф+ёнок.",
           "audio": "assets/audio/zhiraf-young.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhiraf-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/giraffe/"
         }
       }
     },
@@ -2809,8 +2811,8 @@
           "audioText": "Сам+ец: сам+ец з+ебры.",
           "audio": "assets/audio/zebra-male.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zebra-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/zebra/"
         },
         "female": {
           "role": "female",
@@ -2821,8 +2823,8 @@
           "audioText": "С+амка: с+амка з+ебры.",
           "audio": "assets/audio/zebra-female.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zebra-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/zebra/"
         },
         "young": {
           "role": "young",
@@ -2833,8 +2835,8 @@
           "audioText": "Дет+ёныш: жереб+ёнок.",
           "audio": "assets/audio/zebra-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zebra-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/zebra/"
         }
       }
     },
@@ -2858,8 +2860,8 @@
           "audioText": "Сам+ец: зубр.",
           "audio": "assets/audio/zubr-male.mp3",
           "audioDurationSec": 2.112,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zubr-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
         },
         "female": {
           "role": "female",
@@ -2870,8 +2872,8 @@
           "audioText": "С+амка: с+амка з+убра.",
           "audio": "assets/audio/zubr-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zubr-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
         },
         "young": {
           "role": "young",
@@ -2882,8 +2884,8 @@
           "audioText": "Дет+ёныш: дет+ёныш з+убра.",
           "audio": "assets/audio/zubr-young.mp3",
           "audioDurationSec": 2.837,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zubr-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bison/"
         }
       }
     },
@@ -2907,8 +2909,8 @@
           "audioText": "Сам+ец: кенгур+у.",
           "audio": "assets/audio/kenguru-male.mp3",
           "audioDurationSec": 2.188,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kenguru-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/kangaroo/"
         },
         "female": {
           "role": "female",
@@ -2919,8 +2921,8 @@
           "audioText": "С+амка: с+амка кенгур+у.",
           "audio": "assets/audio/kenguru-female.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kenguru-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/kangaroo/"
         },
         "young": {
           "role": "young",
@@ -2931,8 +2933,8 @@
           "audioText": "Дет+ёныш: кенгур+ёнок.",
           "audio": "assets/audio/kenguru-young.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kenguru-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/kangaroo/"
         }
       }
     },
@@ -2956,8 +2958,8 @@
           "audioText": "Сам+ец: сам+ец ко+алы.",
           "audio": "assets/audio/koala-male.mp3",
           "audioDurationSec": 2.612,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koala-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
         },
         "female": {
           "role": "female",
@@ -2968,8 +2970,8 @@
           "audioText": "С+амка: с+амка ко+алы.",
           "audio": "assets/audio/koala-female.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koala-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
         },
         "young": {
           "role": "young",
@@ -2980,8 +2982,8 @@
           "audioText": "Дет+ёныш: дет+ёныш ко+алы.",
           "audio": "assets/audio/koala-young.mp3",
           "audioDurationSec": 2.925,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/koala-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/koala/"
         }
       }
     },
@@ -3005,8 +3007,8 @@
           "audioText": "Сам+ец: л+ев.",
           "audio": "assets/audio/lev-male.mp3",
           "audioDurationSec": 2.0,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lev-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
         },
         "female": {
           "role": "female",
@@ -3017,8 +3019,8 @@
           "audioText": "С+амка: льв+ица.",
           "audio": "assets/audio/lev-female.mp3",
           "audioDurationSec": 2.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lev-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
         },
         "young": {
           "role": "young",
@@ -3029,8 +3031,8 @@
           "audioText": "Дет+ёныш: льв+ёнок.",
           "audio": "assets/audio/lev-young.mp3",
           "audioDurationSec": 2.3,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lev-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lion/"
         }
       }
     },
@@ -3054,8 +3056,8 @@
           "audioText": "Сам+ец: леоп+ард.",
           "audio": "assets/audio/leopard-male.mp3",
           "audioDurationSec": 2.35,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/leopard-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
         },
         "female": {
           "role": "female",
@@ -3066,8 +3068,8 @@
           "audioText": "С+амка: с+амка леоп+арда.",
           "audio": "assets/audio/leopard-female.mp3",
           "audioDurationSec": 2.7,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/leopard-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
         },
         "young": {
           "role": "young",
@@ -3078,8 +3080,8 @@
           "audioText": "Дет+ёныш: дет+ёныш леоп+арда.",
           "audio": "assets/audio/leopard-young.mp3",
           "audioDurationSec": 3.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/leopard-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/leopard/"
         }
       }
     },
@@ -3103,8 +3105,8 @@
           "audioText": "Сам+ец: носор+ог.",
           "audio": "assets/audio/nosorog-male.mp3",
           "audioDurationSec": 2.175,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/nosorog-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rhinoceros/"
         },
         "female": {
           "role": "female",
@@ -3115,8 +3117,8 @@
           "audioText": "С+амка: с+амка носор+ога.",
           "audio": "assets/audio/nosorog-female.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/nosorog-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rhinoceros/"
         },
         "young": {
           "role": "young",
@@ -3127,8 +3129,8 @@
           "audioText": "Дет+ёныш: дет+ёныш носор+ога.",
           "audio": "assets/audio/nosorog-young.mp3",
           "audioDurationSec": 3.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/nosorog-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rhinoceros/"
         }
       }
     },
@@ -3157,8 +3159,8 @@
           "audioText": "Сам+ец: сам+ец обезь+яны.",
           "audio": "assets/audio/obizyana-male.mp3",
           "audioDurationSec": 2.825,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/obizyana-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/monkey/"
         },
         "female": {
           "role": "female",
@@ -3169,8 +3171,8 @@
           "audioText": "С+амка: с+амка обезь+яны.",
           "audio": "assets/audio/obizyana-female.mp3",
           "audioDurationSec": 2.712,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/obizyana-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/monkey/"
         },
         "young": {
           "role": "young",
@@ -3181,8 +3183,8 @@
           "audioText": "Дет+ёныш: дет+ёныш обезь+яны.",
           "audio": "assets/audio/obizyana-young.mp3",
           "audioDurationSec": 3.125,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/obizyana-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/monkey/"
         }
       }
     },
@@ -3206,8 +3208,8 @@
           "audioText": "Сам+ец: сам+ец п+анды.",
           "audio": "assets/audio/panda-male.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/panda-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
         },
         "female": {
           "role": "female",
@@ -3218,8 +3220,8 @@
           "audioText": "С+амка: с+амка п+анды.",
           "audio": "assets/audio/panda-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/panda-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
         },
         "young": {
           "role": "young",
@@ -3230,8 +3232,8 @@
           "audioText": "Дет+ёныш: дет+ёныш п+анды.",
           "audio": "assets/audio/panda-young.mp3",
           "audioDurationSec": 2.913,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/panda-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/panda/"
         }
       }
     },
@@ -3255,8 +3257,8 @@
           "audioText": "Сам+ец: сам+ец п+умы.",
           "audio": "assets/audio/puma-male.mp3",
           "audioDurationSec": 2.538,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/puma-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/black-cat/"
         },
         "female": {
           "role": "female",
@@ -3267,8 +3269,8 @@
           "audioText": "С+амка: с+амка п+умы.",
           "audio": "assets/audio/puma-female.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/puma-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/black-cat/"
         },
         "young": {
           "role": "young",
@@ -3279,8 +3281,8 @@
           "audioText": "Дет+ёныш: дет+ёныш п+умы.",
           "audio": "assets/audio/puma-young.mp3",
           "audioDurationSec": 2.825,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/puma-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/black-cat/"
         }
       }
     },
@@ -3304,8 +3306,8 @@
           "audioText": "Сам+ец: сайг+ак.",
           "audio": "assets/audio/saygak-male.mp3",
           "audioDurationSec": 2.188,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/saygak-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "female": {
           "role": "female",
@@ -3316,8 +3318,8 @@
           "audioText": "С+амка: с+амка сайг+ака.",
           "audio": "assets/audio/saygak-female.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/saygak-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         },
         "young": {
           "role": "young",
@@ -3328,8 +3330,8 @@
           "audioText": "Дет+ёныш: сайгач+онок.",
           "audio": "assets/audio/saygak-young.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/saygak-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/deer/"
         }
       }
     },
@@ -3353,8 +3355,8 @@
           "audioText": "Сам+ец: слон.",
           "audio": "assets/audio/slon-male.mp3",
           "audioDurationSec": 2.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/slon-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/elephant/"
         },
         "female": {
           "role": "female",
@@ -3365,8 +3367,8 @@
           "audioText": "С+амка: слон+иха.",
           "audio": "assets/audio/slon-female.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/slon-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/elephant/"
         },
         "young": {
           "role": "young",
@@ -3377,8 +3379,8 @@
           "audioText": "Дет+ёныш: слон+ёнок.",
           "audio": "assets/audio/slon-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/slon-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/elephant/"
         }
       }
     },
@@ -3402,8 +3404,8 @@
           "audioText": "Сам+ец: тигр.",
           "audio": "assets/audio/tigr-male.mp3",
           "audioDurationSec": 2.075,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tigr-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tiger/"
         },
         "female": {
           "role": "female",
@@ -3414,8 +3416,8 @@
           "audioText": "С+амка: тигр+ица.",
           "audio": "assets/audio/tigr-female.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tigr-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tiger/"
         },
         "young": {
           "role": "young",
@@ -3426,8 +3428,8 @@
           "audioText": "Дет+ёныш: тигр+ёнок.",
           "audio": "assets/audio/tigr-young.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tigr-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tiger/"
         }
       }
     },
@@ -3451,8 +3453,8 @@
           "audioText": "Сам+ец: шак+ал.",
           "audio": "assets/audio/shakal-male.mp3",
           "audioDurationSec": 2.1,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/shakal-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         },
         "female": {
           "role": "female",
@@ -3463,8 +3465,8 @@
           "audioText": "С+амка: с+амка шакал+а.",
           "audio": "assets/audio/shakal-female.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/shakal-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         },
         "young": {
           "role": "young",
@@ -3475,8 +3477,8 @@
           "audioText": "Дет+ёныш: дет+ёныш шакал+а.",
           "audio": "assets/audio/shakal-young.mp3",
           "audioDurationSec": 2.825,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/shakal-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/wolf/"
         }
       }
     },
@@ -3500,8 +3502,8 @@
           "audioText": "Сам+ец: сам+ец попуг+ая.",
           "audio": "assets/audio/volnistyy_popugay-male.mp3",
           "audioDurationSec": 2.7,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/volnistyy_popugay-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/parrot/"
         },
         "female": {
           "role": "female",
@@ -3512,8 +3514,8 @@
           "audioText": "С+амка: с+амка попуг+ая.",
           "audio": "assets/audio/volnistyy_popugay-female.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/volnistyy_popugay-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/parrot/"
         },
         "young": {
           "role": "young",
@@ -3524,8 +3526,8 @@
           "audioText": "Дет+ёныш: птен+ец попуг+ая.",
           "audio": "assets/audio/volnistyy_popugay-young.mp3",
           "audioDurationSec": 2.812,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/volnistyy_popugay-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/parrot/"
         }
       }
     },
@@ -3549,8 +3551,8 @@
           "audioText": "Сам+ец: г+олубь.",
           "audio": "assets/audio/golub-male.mp3",
           "audioDurationSec": 2.163,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/golub-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
         },
         "female": {
           "role": "female",
@@ -3561,8 +3563,8 @@
           "audioText": "С+амка: гол+убка.",
           "audio": "assets/audio/golub-female.mp3",
           "audioDurationSec": 2.225,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/golub-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
         },
         "young": {
           "role": "young",
@@ -3573,8 +3575,8 @@
           "audioText": "Дет+ёныш: голуб+ёнок.",
           "audio": "assets/audio/golub-young.mp3",
           "audioDurationSec": 2.462,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/golub-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
         }
       }
     },
@@ -3603,8 +3605,8 @@
           "audioText": "Сам+ец: гусь.",
           "audio": "assets/audio/gus-male.mp3",
           "audioDurationSec": 2.038,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gus-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         },
         "female": {
           "role": "female",
@@ -3615,8 +3617,8 @@
           "audioText": "С+амка: гус+ыня.",
           "audio": "assets/audio/gus-female.mp3",
           "audioDurationSec": 2.263,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gus-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         },
         "young": {
           "role": "young",
@@ -3627,8 +3629,8 @@
           "audioText": "Дет+ёныш: гус+ёнок.",
           "audio": "assets/audio/gus-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gus-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         }
       }
     },
@@ -3652,8 +3654,8 @@
           "audioText": "Сам+ец: инд+юк.",
           "audio": "assets/audio/indeyka-male.mp3",
           "audioDurationSec": 2.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/indeyka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         },
         "female": {
           "role": "female",
@@ -3664,8 +3666,8 @@
           "audioText": "С+амка: инд+ейка.",
           "audio": "assets/audio/indeyka-female.mp3",
           "audioDurationSec": 2.2,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/indeyka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         },
         "young": {
           "role": "young",
@@ -3676,8 +3678,8 @@
           "audioText": "Дет+ёныш: индюш+онок.",
           "audio": "assets/audio/indeyka-young.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/indeyka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         }
       }
     },
@@ -3706,8 +3708,8 @@
           "audioText": "Сам+ец: сам+ец канар+ейки.",
           "audio": "assets/audio/kanareyka-male.mp3",
           "audioDurationSec": 2.862,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kanareyka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -3718,8 +3720,8 @@
           "audioText": "С+амка: канар+ейка.",
           "audio": "assets/audio/kanareyka-female.mp3",
           "audioDurationSec": 2.312,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kanareyka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -3730,8 +3732,8 @@
           "audioText": "Дет+ёныш: птен+ец канар+ейки.",
           "audio": "assets/audio/kanareyka-young.mp3",
           "audioDurationSec": 2.95,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kanareyka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -3755,8 +3757,8 @@
           "audioText": "Сам+ец: пет+ух.",
           "audio": "assets/audio/kurica-male.mp3",
           "audioDurationSec": 2.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kurica-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/rooster/"
         },
         "female": {
           "role": "female",
@@ -3767,8 +3769,8 @@
           "audioText": "С+амка: к+урица.",
           "audio": "assets/audio/kurica-female.mp3",
           "audioDurationSec": 2.15,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kurica-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
         },
         "young": {
           "role": "young",
@@ -3779,8 +3781,8 @@
           "audioText": "Дет+ёныш: цыпл+ёнок.",
           "audio": "assets/audio/kurica-young.mp3",
           "audioDurationSec": 2.45,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kurica-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/baby-chick/"
         }
       }
     },
@@ -3804,8 +3806,8 @@
           "audioText": "Сам+ец: павл+ин.",
           "audio": "assets/audio/pavlin-male.mp3",
           "audioDurationSec": 2.062,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pavlin-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
         },
         "female": {
           "role": "female",
@@ -3816,8 +3818,8 @@
           "audioText": "С+амка: п+ава.",
           "audio": "assets/audio/pavlin-female.mp3",
           "audioDurationSec": 1.875,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pavlin-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
         },
         "young": {
           "role": "young",
@@ -3828,8 +3830,8 @@
           "audioText": "Дет+ёныш: птен+ец павл+ина.",
           "audio": "assets/audio/pavlin-young.mp3",
           "audioDurationSec": 2.75,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pavlin-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
         }
       }
     },
@@ -3853,8 +3855,8 @@
           "audioText": "Сам+ец: п+ерепел.",
           "audio": "assets/audio/perepyolka-male.mp3",
           "audioDurationSec": 2.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/perepyolka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -3865,8 +3867,8 @@
           "audioText": "С+амка: переп+ёлка.",
           "audio": "assets/audio/perepyolka-female.mp3",
           "audioDurationSec": 2.225,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/perepyolka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -3877,8 +3879,8 @@
           "audioText": "Дет+ёныш: птен+ец переп+ёлки.",
           "audio": "assets/audio/perepyolka-young.mp3",
           "audioDurationSec": 2.962,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/perepyolka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -3902,8 +3904,8 @@
           "audioText": "Сам+ец: стр+аус.",
           "audio": "assets/audio/straus-male.mp3",
           "audioDurationSec": 2.175,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/straus-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dodo/"
         },
         "female": {
           "role": "female",
@@ -3914,8 +3916,8 @@
           "audioText": "С+амка: с+амка стр+ауса.",
           "audio": "assets/audio/straus-female.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/straus-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dodo/"
         },
         "young": {
           "role": "young",
@@ -3926,8 +3928,8 @@
           "audioText": "Дет+ёныш: страус+ёнок.",
           "audio": "assets/audio/straus-young.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/straus-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dodo/"
         }
       }
     },
@@ -3951,8 +3953,8 @@
           "audioText": "Сам+ец: с+елезень.",
           "audio": "assets/audio/utka-male.mp3",
           "audioDurationSec": 2.263,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/utka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/duck/"
         },
         "female": {
           "role": "female",
@@ -3963,8 +3965,8 @@
           "audioText": "С+амка: +утка.",
           "audio": "assets/audio/utka-female.mp3",
           "audioDurationSec": 1.962,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/utka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/duck/"
         },
         "young": {
           "role": "young",
@@ -3975,8 +3977,8 @@
           "audioText": "Дет+ёныш: +утёнок.",
           "audio": "assets/audio/utka-young.mp3",
           "audioDurationSec": 2.35,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/utka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/duck/"
         }
       }
     },
@@ -4000,8 +4002,8 @@
           "audioText": "Сам+ец: фаз+ан.",
           "audio": "assets/audio/fazan-male.mp3",
           "audioDurationSec": 2.1,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/fazan-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
         },
         "female": {
           "role": "female",
@@ -4012,8 +4014,8 @@
           "audioText": "С+амка: фаз+анка.",
           "audio": "assets/audio/fazan-female.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/fazan-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
         },
         "young": {
           "role": "young",
@@ -4024,8 +4026,8 @@
           "audioText": "Дет+ёныш: птен+ец фаз+ана.",
           "audio": "assets/audio/fazan-young.mp3",
           "audioDurationSec": 2.737,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/fazan-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/peacock/"
         }
       }
     },
@@ -4049,8 +4051,8 @@
           "audioText": "Сам+ец: сам+ец цес+арки.",
           "audio": "assets/audio/cesarka-male.mp3",
           "audioDurationSec": 2.825,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/cesarka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
         },
         "female": {
           "role": "female",
@@ -4061,8 +4063,8 @@
           "audioText": "С+амка: цес+арка.",
           "audio": "assets/audio/cesarka-female.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/cesarka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
         },
         "young": {
           "role": "young",
@@ -4073,8 +4075,8 @@
           "audioText": "Дет+ёныш: птен+ец цес+арки.",
           "audio": "assets/audio/cesarka-young.mp3",
           "audioDurationSec": 2.925,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/cesarka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/chicken/"
         }
       }
     },
@@ -4098,8 +4100,8 @@
           "audioText": "Сам+ец: +аист.",
           "audio": "assets/audio/aist-male.mp3",
           "audioDurationSec": 1.775,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/aist-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         },
         "female": {
           "role": "female",
@@ -4110,8 +4112,8 @@
           "audioText": "С+амка: с+амка +аиста.",
           "audio": "assets/audio/aist-female.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/aist-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         },
         "young": {
           "role": "young",
@@ -4122,8 +4124,8 @@
           "audioText": "Дет+ёныш: аист+ёнок.",
           "audio": "assets/audio/aist-young.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/aist-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         }
       }
     },
@@ -4152,8 +4154,8 @@
           "audioText": "Сам+ец: вороб+ей.",
           "audio": "assets/audio/vorobey-male.mp3",
           "audioDurationSec": 2.075,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vorobey-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -4164,8 +4166,8 @@
           "audioText": "С+амка: с+амка воробь+я.",
           "audio": "assets/audio/vorobey-female.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vorobey-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -4176,8 +4178,8 @@
           "audioText": "Дет+ёныш: воробь+ёнок.",
           "audio": "assets/audio/vorobey-young.mp3",
           "audioDurationSec": 2.5,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vorobey-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -4201,8 +4203,8 @@
           "audioText": "Сам+ец: в+орон.",
           "audio": "assets/audio/voron-male.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/voron-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -4213,8 +4215,8 @@
           "audioText": "С+амка: с+амка в+орона.",
           "audio": "assets/audio/voron-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/voron-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -4225,8 +4227,8 @@
           "audioText": "Дет+ёныш: ворон+ёнок.",
           "audio": "assets/audio/voron-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/voron-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -4250,8 +4252,8 @@
           "audioText": "Сам+ец: сам+ец вор+оны.",
           "audio": "assets/audio/vorona-male.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vorona-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -4262,8 +4264,8 @@
           "audioText": "С+амка: с+амка вор+оны.",
           "audio": "assets/audio/vorona-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vorona-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -4274,8 +4276,8 @@
           "audioText": "Дет+ёныш: ворон+ёнок.",
           "audio": "assets/audio/vorona-young.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/vorona-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -4299,8 +4301,8 @@
           "audioText": "Сам+ец: сам+ец г+алки.",
           "audio": "assets/audio/galka-male.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/galka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -4311,8 +4313,8 @@
           "audioText": "С+амка: с+амка г+алки.",
           "audio": "assets/audio/galka-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/galka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -4323,8 +4325,8 @@
           "audioText": "Дет+ёныш: галч+онок.",
           "audio": "assets/audio/galka-young.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/galka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -4348,8 +4350,8 @@
           "audioText": "Сам+ец: глух+арь.",
           "audio": "assets/audio/gluhar-male.mp3",
           "audioDurationSec": 2.325,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gluhar-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         },
         "female": {
           "role": "female",
@@ -4360,8 +4362,8 @@
           "audioText": "С+амка: глух+арка.",
           "audio": "assets/audio/gluhar-female.mp3",
           "audioDurationSec": 2.362,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gluhar-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         },
         "young": {
           "role": "young",
@@ -4372,8 +4374,8 @@
           "audioText": "Дет+ёныш: птен+ец глухар+я.",
           "audio": "assets/audio/gluhar-young.mp3",
           "audioDurationSec": 2.712,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/gluhar-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         }
       }
     },
@@ -4397,8 +4399,8 @@
           "audioText": "Сам+ец: гр+ач.",
           "audio": "assets/audio/grach-male.mp3",
           "audioDurationSec": 2.0,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/grach-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -4409,8 +4411,8 @@
           "audioText": "С+амка: с+амка грач+а.",
           "audio": "assets/audio/grach-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/grach-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -4421,8 +4423,8 @@
           "audioText": "Дет+ёныш: грач+онок.",
           "audio": "assets/audio/grach-young.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/grach-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -4446,8 +4448,8 @@
           "audioText": "Сам+ец: дрозд.",
           "audio": "assets/audio/drozd-male.mp3",
           "audioDurationSec": 2.038,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/drozd-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -4458,8 +4460,8 @@
           "audioText": "С+амка: с+амка дрозд+а.",
           "audio": "assets/audio/drozd-female.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/drozd-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -4470,8 +4472,8 @@
           "audioText": "Дет+ёныш: птен+ец дрозд+а.",
           "audio": "assets/audio/drozd-young.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/drozd-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -4495,8 +4497,8 @@
           "audioText": "Сам+ец: д+ятел.",
           "audio": "assets/audio/dyatel-male.mp3",
           "audioDurationSec": 2.112,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/dyatel-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -4507,8 +4509,8 @@
           "audioText": "С+амка: с+амка д+ятла.",
           "audio": "assets/audio/dyatel-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/dyatel-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -4519,8 +4521,8 @@
           "audioText": "Дет+ёныш: птен+ец д+ятла.",
           "audio": "assets/audio/dyatel-young.mp3",
           "audioDurationSec": 2.7,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/dyatel-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -4544,8 +4546,8 @@
           "audioText": "Сам+ец: ж+аворонок.",
           "audio": "assets/audio/zhavoronok-male.mp3",
           "audioDurationSec": 2.275,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhavoronok-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -4556,8 +4558,8 @@
           "audioText": "С+амка: с+амка ж+аворонка.",
           "audio": "assets/audio/zhavoronok-female.mp3",
           "audioDurationSec": 2.688,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhavoronok-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -4568,8 +4570,8 @@
           "audioText": "Дет+ёныш: птен+ец ж+аворонка.",
           "audio": "assets/audio/zhavoronok-young.mp3",
           "audioDurationSec": 2.862,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhavoronok-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -4593,8 +4595,8 @@
           "audioText": "Сам+ец: жур+авль.",
           "audio": "assets/audio/zhuravl-male.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhuravl-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         },
         "female": {
           "role": "female",
@@ -4605,8 +4607,8 @@
           "audioText": "С+амка: с+амка журавл+я.",
           "audio": "assets/audio/zhuravl-female.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhuravl-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         },
         "young": {
           "role": "young",
@@ -4617,8 +4619,8 @@
           "audioText": "Дет+ёныш: журавл+ёнок.",
           "audio": "assets/audio/zhuravl-young.mp3",
           "audioDurationSec": 2.6,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhuravl-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         }
       }
     },
@@ -4642,8 +4644,8 @@
           "audioText": "Сам+ец: з+яблик.",
           "audio": "assets/audio/zyablik-male.mp3",
           "audioDurationSec": 2.288,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zyablik-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -4654,8 +4656,8 @@
           "audioText": "С+амка: с+амка з+яблика.",
           "audio": "assets/audio/zyablik-female.mp3",
           "audioDurationSec": 2.625,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zyablik-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -4666,8 +4668,8 @@
           "audioText": "Дет+ёныш: птен+ец з+яблика.",
           "audio": "assets/audio/zyablik-young.mp3",
           "audioDurationSec": 2.85,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zyablik-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -4691,8 +4693,8 @@
           "audioText": "Сам+ец: сам+ец кук+ушки.",
           "audio": "assets/audio/kukushka-male.mp3",
           "audioDurationSec": 2.75,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kukushka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -4703,8 +4705,8 @@
           "audioText": "С+амка: с+амка кук+ушки.",
           "audio": "assets/audio/kukushka-female.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kukushka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -4715,8 +4717,8 @@
           "audioText": "Дет+ёныш: кукуш+онок.",
           "audio": "assets/audio/kukushka-young.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kukushka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -4740,8 +4742,8 @@
           "audioText": "Сам+ец: сам+ец л+асточки.",
           "audio": "assets/audio/lastochka-male.mp3",
           "audioDurationSec": 2.75,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lastochka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -4752,8 +4754,8 @@
           "audioText": "С+амка: с+амка л+асточки.",
           "audio": "assets/audio/lastochka-female.mp3",
           "audioDurationSec": 2.65,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lastochka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -4764,8 +4766,8 @@
           "audioText": "Дет+ёныш: птен+ец л+асточки.",
           "audio": "assets/audio/lastochka-young.mp3",
           "audioDurationSec": 2.812,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lastochka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -4789,8 +4791,8 @@
           "audioText": "Сам+ец: л+ебедь.",
           "audio": "assets/audio/lebed-male.mp3",
           "audioDurationSec": 2.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lebed-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/swan/"
         },
         "female": {
           "role": "female",
@@ -4801,8 +4803,8 @@
           "audioText": "С+амка: леб+ёдка.",
           "audio": "assets/audio/lebed-female.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lebed-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/swan/"
         },
         "young": {
           "role": "young",
@@ -4813,8 +4815,8 @@
           "audioText": "Дет+ёныш: лебед+ёнок.",
           "audio": "assets/audio/lebed-young.mp3",
           "audioDurationSec": 2.6,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lebed-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/swan/"
         }
       }
     },
@@ -4838,8 +4840,8 @@
           "audioText": "Сам+ец: ор+ёл.",
           "audio": "assets/audio/oryol-male.mp3",
           "audioDurationSec": 1.988,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/oryol-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         },
         "female": {
           "role": "female",
@@ -4850,8 +4852,8 @@
           "audioText": "С+амка: орл+ица.",
           "audio": "assets/audio/oryol-female.mp3",
           "audioDurationSec": 2.138,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/oryol-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         },
         "young": {
           "role": "young",
@@ -4862,8 +4864,8 @@
           "audioText": "Дет+ёныш: орл+ёнок.",
           "audio": "assets/audio/oryol-young.mp3",
           "audioDurationSec": 2.337,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/oryol-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         }
       }
     },
@@ -4887,8 +4889,8 @@
           "audioText": "Сам+ец: пелик+ан.",
           "audio": "assets/audio/pelikan-male.mp3",
           "audioDurationSec": 2.125,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pelikan-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         },
         "female": {
           "role": "female",
@@ -4899,8 +4901,8 @@
           "audioText": "С+амка: с+амка пелик+ана.",
           "audio": "assets/audio/pelikan-female.mp3",
           "audioDurationSec": 2.625,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pelikan-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         },
         "young": {
           "role": "young",
@@ -4911,8 +4913,8 @@
           "audioText": "Дет+ёныш: птен+ец пелик+ана.",
           "audio": "assets/audio/pelikan-young.mp3",
           "audioDurationSec": 2.837,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pelikan-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/goose/"
         }
       }
     },
@@ -4936,8 +4938,8 @@
           "audioText": "Сам+ец: пингв+ин.",
           "audio": "assets/audio/pingvin-male.mp3",
           "audioDurationSec": 2.188,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pingvin-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
         },
         "female": {
           "role": "female",
@@ -4948,8 +4950,8 @@
           "audioText": "С+амка: с+амка пингв+ина.",
           "audio": "assets/audio/pingvin-female.mp3",
           "audioDurationSec": 2.712,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pingvin-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
         },
         "young": {
           "role": "young",
@@ -4960,8 +4962,8 @@
           "audioText": "Дет+ёныш: пингвин+ёнок.",
           "audio": "assets/audio/pingvin-young.mp3",
           "audioDurationSec": 2.6,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/pingvin-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/penguin/"
         }
       }
     },
@@ -4990,8 +4992,8 @@
           "audioText": "Сам+ец: сам+ец син+ицы.",
           "audio": "assets/audio/sinica-male.mp3",
           "audioDurationSec": 2.75,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sinica-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -5002,8 +5004,8 @@
           "audioText": "С+амка: с+амка син+ицы.",
           "audio": "assets/audio/sinica-female.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sinica-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -5014,8 +5016,8 @@
           "audioText": "Дет+ёныш: птен+ец син+ицы.",
           "audio": "assets/audio/sinica-young.mp3",
           "audioDurationSec": 2.85,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sinica-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -5039,8 +5041,8 @@
           "audioText": "Сам+ец: сквор+ец.",
           "audio": "assets/audio/skvorec-male.mp3",
           "audioDurationSec": 2.1,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/skvorec-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -5051,8 +5053,8 @@
           "audioText": "С+амка: с+амка скворц+а.",
           "audio": "assets/audio/skvorec-female.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/skvorec-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -5063,8 +5065,8 @@
           "audioText": "Дет+ёныш: птен+ец скворц+а.",
           "audio": "assets/audio/skvorec-young.mp3",
           "audioDurationSec": 2.65,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/skvorec-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -5088,8 +5090,8 @@
           "audioText": "Сам+ец: снег+ирь.",
           "audio": "assets/audio/snegir-male.mp3",
           "audioDurationSec": 2.125,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/snegir-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -5100,8 +5102,8 @@
           "audioText": "С+амка: с+амка снегир+я.",
           "audio": "assets/audio/snegir-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/snegir-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -5112,8 +5114,8 @@
           "audioText": "Дет+ёныш: птен+ец снегир+я.",
           "audio": "assets/audio/snegir-young.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/snegir-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -5137,8 +5139,8 @@
           "audioText": "Сам+ец: сам+ец сов+ы.",
           "audio": "assets/audio/sova-male.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sova-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
         },
         "female": {
           "role": "female",
@@ -5149,8 +5151,8 @@
           "audioText": "С+амка: с+амка сов+ы.",
           "audio": "assets/audio/sova-female.mp3",
           "audioDurationSec": 2.413,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sova-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
         },
         "young": {
           "role": "young",
@@ -5161,8 +5163,8 @@
           "audioText": "Дет+ёныш: сов+ёнок.",
           "audio": "assets/audio/sova-young.mp3",
           "audioDurationSec": 2.35,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sova-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
         }
       }
     },
@@ -5186,8 +5188,8 @@
           "audioText": "Сам+ец: с+окол.",
           "audio": "assets/audio/sokol-male.mp3",
           "audioDurationSec": 2.087,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sokol-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         },
         "female": {
           "role": "female",
@@ -5198,8 +5200,8 @@
           "audioText": "С+амка: с+амка с+окола.",
           "audio": "assets/audio/sokol-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sokol-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         },
         "young": {
           "role": "young",
@@ -5210,8 +5212,8 @@
           "audioText": "Дет+ёныш: сокол+ёнок.",
           "audio": "assets/audio/sokol-young.mp3",
           "audioDurationSec": 2.5,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/sokol-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         }
       }
     },
@@ -5235,8 +5237,8 @@
           "audioText": "Сам+ец: солов+ей.",
           "audio": "assets/audio/solovey-male.mp3",
           "audioDurationSec": 2.163,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/solovey-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -5247,8 +5249,8 @@
           "audioText": "С+амка: с+амка соловь+я.",
           "audio": "assets/audio/solovey-female.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/solovey-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -5259,8 +5261,8 @@
           "audioText": "Дет+ёныш: соловь+ёнок.",
           "audio": "assets/audio/solovey-young.mp3",
           "audioDurationSec": 2.612,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/solovey-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -5284,8 +5286,8 @@
           "audioText": "Сам+ец: сам+ец сор+оки.",
           "audio": "assets/audio/soroka-male.mp3",
           "audioDurationSec": 2.65,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/soroka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "female": {
           "role": "female",
@@ -5296,8 +5298,8 @@
           "audioText": "С+амка: с+амка сор+оки.",
           "audio": "assets/audio/soroka-female.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/soroka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         },
         "young": {
           "role": "young",
@@ -5308,8 +5310,8 @@
           "audioText": "Дет+ёныш: птен+ец сор+оки.",
           "audio": "assets/audio/soroka-young.mp3",
           "audioDurationSec": 2.725,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/soroka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/blackbird/"
         }
       }
     },
@@ -5333,8 +5335,8 @@
           "audioText": "Сам+ец: т+етерев.",
           "audio": "assets/audio/teterev-male.mp3",
           "audioDurationSec": 2.263,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/teterev-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         },
         "female": {
           "role": "female",
@@ -5345,8 +5347,8 @@
           "audioText": "С+амка: тет+ёрка.",
           "audio": "assets/audio/teterev-female.mp3",
           "audioDurationSec": 2.263,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/teterev-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         },
         "young": {
           "role": "young",
@@ -5357,8 +5359,8 @@
           "audioText": "Дет+ёныш: птен+ец т+етерева.",
           "audio": "assets/audio/teterev-young.mp3",
           "audioDurationSec": 2.812,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/teterev-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turkey/"
         }
       }
     },
@@ -5382,8 +5384,8 @@
           "audioText": "Сам+ец: ф+илин.",
           "audio": "assets/audio/filin-male.mp3",
           "audioDurationSec": 2.112,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/filin-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
         },
         "female": {
           "role": "female",
@@ -5394,8 +5396,8 @@
           "audioText": "С+амка: с+амка ф+илина.",
           "audio": "assets/audio/filin-female.mp3",
           "audioDurationSec": 2.6,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/filin-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
         },
         "young": {
           "role": "young",
@@ -5406,8 +5408,8 @@
           "audioText": "Дет+ёныш: филин+ёнок.",
           "audio": "assets/audio/filin-young.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/filin-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/owl/"
         }
       }
     },
@@ -5431,8 +5433,8 @@
           "audioText": "Сам+ец: сам+ец флам+инго.",
           "audio": "assets/audio/flamingo-male.mp3",
           "audioDurationSec": 2.788,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/flamingo-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         },
         "female": {
           "role": "female",
@@ -5443,8 +5445,8 @@
           "audioText": "С+амка: с+амка флам+инго.",
           "audio": "assets/audio/flamingo-female.mp3",
           "audioDurationSec": 2.7,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/flamingo-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         },
         "young": {
           "role": "young",
@@ -5455,8 +5457,8 @@
           "audioText": "Дет+ёныш: птен+ец флам+инго.",
           "audio": "assets/audio/flamingo-young.mp3",
           "audioDurationSec": 2.85,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/flamingo-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         }
       }
     },
@@ -5480,8 +5482,8 @@
           "audioText": "Сам+ец: сам+ец ц+апли.",
           "audio": "assets/audio/tsaplya-male.mp3",
           "audioDurationSec": 2.625,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tsaplya-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         },
         "female": {
           "role": "female",
@@ -5492,8 +5494,8 @@
           "audioText": "С+амка: с+амка ц+апли.",
           "audio": "assets/audio/tsaplya-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tsaplya-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         },
         "young": {
           "role": "young",
@@ -5504,8 +5506,8 @@
           "audioText": "Дет+ёныш: птен+ец ц+апли.",
           "audio": "assets/audio/tsaplya-young.mp3",
           "audioDurationSec": 2.725,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tsaplya-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/flamingo/"
         }
       }
     },
@@ -5529,8 +5531,8 @@
           "audioText": "Сам+ец: сам+ец ч+айки.",
           "audio": "assets/audio/chayka-male.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/chayka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
         },
         "female": {
           "role": "female",
@@ -5541,8 +5543,8 @@
           "audioText": "С+амка: с+амка ч+айки.",
           "audio": "assets/audio/chayka-female.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/chayka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
         },
         "young": {
           "role": "young",
@@ -5553,8 +5555,8 @@
           "audioText": "Дет+ёныш: птен+ец ч+айки.",
           "audio": "assets/audio/chayka-young.mp3",
           "audioDurationSec": 2.763,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/chayka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dove/"
         }
       }
     },
@@ -5578,8 +5580,8 @@
           "audioText": "Сам+ец: чиж.",
           "audio": "assets/audio/chizh-male.mp3",
           "audioDurationSec": 1.825,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/chizh-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -5590,8 +5592,8 @@
           "audioText": "С+амка: с+амка чиж+а.",
           "audio": "assets/audio/chizh-female.mp3",
           "audioDurationSec": 2.388,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/chizh-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -5602,8 +5604,8 @@
           "audioText": "Дет+ёныш: чиж+онок.",
           "audio": "assets/audio/chizh-young.mp3",
           "audioDurationSec": 2.362,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/chizh-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -5627,8 +5629,8 @@
           "audioText": "Сам+ец: щег+ол.",
           "audio": "assets/audio/schegol-male.mp3",
           "audioDurationSec": 2.1,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/schegol-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "female": {
           "role": "female",
@@ -5639,8 +5641,8 @@
           "audioText": "С+амка: с+амка щегл+а.",
           "audio": "assets/audio/schegol-female.mp3",
           "audioDurationSec": 2.413,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/schegol-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         },
         "young": {
           "role": "young",
@@ -5651,8 +5653,8 @@
           "audioText": "Дет+ёныш: щегл+ёнок.",
           "audio": "assets/audio/schegol-young.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/schegol-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/bird/"
         }
       }
     },
@@ -5676,8 +5678,8 @@
           "audioText": "Сам+ец: +ястреб.",
           "audio": "assets/audio/yastreb-male.mp3",
           "audioDurationSec": 2.212,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yastreb-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         },
         "female": {
           "role": "female",
@@ -5688,8 +5690,8 @@
           "audioText": "С+амка: с+амка +ястреба.",
           "audio": "assets/audio/yastreb-female.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yastreb-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         },
         "young": {
           "role": "young",
@@ -5700,8 +5702,8 @@
           "audioText": "Дет+ёныш: ястреб+ёнок.",
           "audio": "assets/audio/yastreb-young.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/yastreb-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/eagle/"
         }
       }
     },
@@ -5725,8 +5727,8 @@
           "audioText": "Сам+ец: дельф+ин.",
           "audio": "assets/audio/delfin-male.mp3",
           "audioDurationSec": 2.275,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/delfin-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dolphin/"
         },
         "female": {
           "role": "female",
@@ -5737,8 +5739,8 @@
           "audioText": "С+амка: с+амка дельф+ина.",
           "audio": "assets/audio/delfin-female.mp3",
           "audioDurationSec": 2.612,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/delfin-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dolphin/"
         },
         "young": {
           "role": "young",
@@ -5749,8 +5751,8 @@
           "audioText": "Дет+ёныш: дельфин+ёнок.",
           "audio": "assets/audio/delfin-young.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/delfin-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/dolphin/"
         }
       }
     },
@@ -5774,8 +5776,8 @@
           "audioText": "Сам+ец: сам+ец кал+ана.",
           "audio": "assets/audio/kalan-male.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kalan-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "female": {
           "role": "female",
@@ -5786,8 +5788,8 @@
           "audioText": "С+амка: с+амка кал+ана.",
           "audio": "assets/audio/kalan-female.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kalan-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         },
         "young": {
           "role": "young",
@@ -5798,8 +5800,8 @@
           "audioText": "Дет+ёныш: дет+ёныш кал+ана.",
           "audio": "assets/audio/kalan-young.mp3",
           "audioDurationSec": 2.938,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kalan-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/otter/"
         }
       }
     },
@@ -5823,8 +5825,8 @@
           "audioText": "Сам+ец: кит.",
           "audio": "assets/audio/kit-male.mp3",
           "audioDurationSec": 1.913,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kit-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/spouting-whale/"
         },
         "female": {
           "role": "female",
@@ -5835,8 +5837,8 @@
           "audioText": "С+амка: с+амка кит+а.",
           "audio": "assets/audio/kit-female.mp3",
           "audioDurationSec": 2.337,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kit-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/spouting-whale/"
         },
         "young": {
           "role": "young",
@@ -5847,8 +5849,8 @@
           "audioText": "Дет+ёныш: кит+ёнок.",
           "audio": "assets/audio/kit-young.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kit-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/spouting-whale/"
         }
       }
     },
@@ -5872,8 +5874,8 @@
           "audioText": "Сам+ец: сам+ец кос+атки.",
           "audio": "assets/audio/kosatka-male.mp3",
           "audioDurationSec": 2.712,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kosatka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/whale/"
         },
         "female": {
           "role": "female",
@@ -5884,8 +5886,8 @@
           "audioText": "С+амка: с+амка кос+атки.",
           "audio": "assets/audio/kosatka-female.mp3",
           "audioDurationSec": 2.663,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kosatka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/whale/"
         },
         "young": {
           "role": "young",
@@ -5896,8 +5898,8 @@
           "audioText": "Дет+ёныш: дет+ёныш кос+атки.",
           "audio": "assets/audio/kosatka-young.mp3",
           "audioDurationSec": 3.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/kosatka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/whale/"
         }
       }
     },
@@ -5921,8 +5923,8 @@
           "audioText": "Сам+ец: морж.",
           "audio": "assets/audio/morzh-male.mp3",
           "audioDurationSec": 2.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morzh-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         },
         "female": {
           "role": "female",
@@ -5933,8 +5935,8 @@
           "audioText": "С+амка: морж+иха.",
           "audio": "assets/audio/morzh-female.mp3",
           "audioDurationSec": 2.237,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morzh-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         },
         "young": {
           "role": "young",
@@ -5945,8 +5947,8 @@
           "audioText": "Дет+ёныш: морж+онок.",
           "audio": "assets/audio/morzh-young.mp3",
           "audioDurationSec": 2.438,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morzh-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         }
       }
     },
@@ -5975,8 +5977,8 @@
           "audioText": "Сам+ец: сам+ец морск+ого к+отика.",
           "audio": "assets/audio/morskoy_kotik-male.mp3",
           "audioDurationSec": 3.175,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskoy_kotik-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         },
         "female": {
           "role": "female",
@@ -5987,8 +5989,8 @@
           "audioText": "С+амка: с+амка морск+ого к+отика.",
           "audio": "assets/audio/morskoy_kotik-female.mp3",
           "audioDurationSec": 3.112,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskoy_kotik-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         },
         "young": {
           "role": "young",
@@ -5999,8 +6001,8 @@
           "audioText": "Дет+ёныш: дет+ёныш морск+ого к+отика.",
           "audio": "assets/audio/morskoy_kotik-young.mp3",
           "audioDurationSec": 3.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskoy_kotik-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         }
       }
     },
@@ -6029,8 +6031,8 @@
           "audioText": "Сам+ец: тюл+ень.",
           "audio": "assets/audio/tyulen-male.mp3",
           "audioDurationSec": 2.1,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tyulen-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         },
         "female": {
           "role": "female",
@@ -6041,8 +6043,8 @@
           "audioText": "С+амка: с+амка тюл+еня.",
           "audio": "assets/audio/tyulen-female.mp3",
           "audioDurationSec": 2.538,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tyulen-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         },
         "young": {
           "role": "young",
@@ -6053,8 +6055,8 @@
           "audioText": "Дет+ёныш: тюлен+ёнок.",
           "audio": "assets/audio/tyulen-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/tyulen-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/seal/"
         }
       }
     },
@@ -6078,8 +6080,8 @@
           "audioText": "Сам+ец: сам+ец ак+улы.",
           "audio": "assets/audio/akula-male.mp3",
           "audioDurationSec": 2.612,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/akula-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shark/"
         },
         "female": {
           "role": "female",
@@ -6090,8 +6092,8 @@
           "audioText": "С+амка: с+амка ак+улы.",
           "audio": "assets/audio/akula-female.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/akula-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shark/"
         },
         "young": {
           "role": "young",
@@ -6102,8 +6104,8 @@
           "audioText": "Дет+ёныш: акул+ёнок.",
           "audio": "assets/audio/akula-young.mp3",
           "audioDurationSec": 2.45,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/akula-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shark/"
         }
       }
     },
@@ -6127,8 +6129,8 @@
           "audioText": "Сам+ец: сам+ец морск+ого коньк+а.",
           "audio": "assets/audio/morskoy_konyok-male.mp3",
           "audioDurationSec": 2.987,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskoy_konyok-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
         },
         "female": {
           "role": "female",
@@ -6139,8 +6141,8 @@
           "audioText": "С+амка: с+амка морск+ого коньк+а.",
           "audio": "assets/audio/morskoy_konyok-female.mp3",
           "audioDurationSec": 2.938,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskoy_konyok-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
         },
         "young": {
           "role": "young",
@@ -6151,8 +6153,8 @@
           "audioText": "Дет+ёныш: мал+ёк.",
           "audio": "assets/audio/morskoy_konyok-young.mp3",
           "audioDurationSec": 2.212,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskoy_konyok-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/tropical-fish/"
         }
       }
     },
@@ -6176,8 +6178,8 @@
           "audioText": "Сам+ец: сом.",
           "audio": "assets/audio/som-male.mp3",
           "audioDurationSec": 1.913,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/som-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
         },
         "female": {
           "role": "female",
@@ -6188,8 +6190,8 @@
           "audioText": "С+амка: с+амка сом+а.",
           "audio": "assets/audio/som-female.mp3",
           "audioDurationSec": 2.35,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/som-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
         },
         "young": {
           "role": "young",
@@ -6200,8 +6202,8 @@
           "audioText": "Дет+ёныш: мал+ёк.",
           "audio": "assets/audio/som-young.mp3",
           "audioDurationSec": 2.212,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/som-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
         }
       }
     },
@@ -6225,8 +6227,8 @@
           "audioText": "Сам+ец: сам+ец щ+уки.",
           "audio": "assets/audio/schuka-male.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/schuka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
         },
         "female": {
           "role": "female",
@@ -6237,8 +6239,8 @@
           "audioText": "С+амка: с+амка щ+уки.",
           "audio": "assets/audio/schuka-female.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/schuka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
         },
         "young": {
           "role": "young",
@@ -6249,8 +6251,8 @@
           "audioText": "Дет+ёныш: щур+ёнок.",
           "audio": "assets/audio/schuka-young.mp3",
           "audioDurationSec": 2.413,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/schuka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/fish/"
         }
       }
     },
@@ -6274,8 +6276,8 @@
           "audioText": "Сам+ец: сам+ец кр+аба.",
           "audio": "assets/audio/krab-male.mp3",
           "audioDurationSec": 2.587,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krab-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crab/"
         },
         "female": {
           "role": "female",
@@ -6286,8 +6288,8 @@
           "audioText": "С+амка: с+амка кр+аба.",
           "audio": "assets/audio/krab-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krab-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crab/"
         },
         "young": {
           "role": "young",
@@ -6298,8 +6300,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/krab-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krab-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crab/"
         }
       }
     },
@@ -6323,8 +6325,8 @@
           "audioText": "Сам+ец: сам+ец крев+етки.",
           "audio": "assets/audio/krevetka-male.mp3",
           "audioDurationSec": 2.8,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krevetka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shrimp/"
         },
         "female": {
           "role": "female",
@@ -6335,8 +6337,8 @@
           "audioText": "С+амка: с+амка крев+етки.",
           "audio": "assets/audio/krevetka-female.mp3",
           "audioDurationSec": 2.712,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krevetka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shrimp/"
         },
         "young": {
           "role": "young",
@@ -6347,8 +6349,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/krevetka-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krevetka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/shrimp/"
         }
       }
     },
@@ -6372,8 +6374,8 @@
           "audioText": "Сам+ец: сам+ец мед+узы.",
           "audio": "assets/audio/meduza-male.mp3",
           "audioDurationSec": 2.688,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/meduza-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/jellyfish/"
         },
         "female": {
           "role": "female",
@@ -6384,8 +6386,8 @@
           "audioText": "С+амка: с+амка мед+узы.",
           "audio": "assets/audio/meduza-female.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/meduza-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/jellyfish/"
         },
         "young": {
           "role": "young",
@@ -6396,8 +6398,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/meduza-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/meduza-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/jellyfish/"
         }
       }
     },
@@ -6421,8 +6423,8 @@
           "audioText": "Сам+ец: сам+ец морск+ой звезд+ы.",
           "audio": "assets/audio/morskaya_zvezda-male.mp3",
           "audioDurationSec": 3.013,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskaya_zvezda-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
         },
         "female": {
           "role": "female",
@@ -6433,8 +6435,8 @@
           "audioText": "С+амка: с+амка морск+ой звезд+ы.",
           "audio": "assets/audio/morskaya_zvezda-female.mp3",
           "audioDurationSec": 2.962,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskaya_zvezda-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
         },
         "young": {
           "role": "young",
@@ -6445,8 +6447,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/morskaya_zvezda-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/morskaya_zvezda-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/star/"
         }
       }
     },
@@ -6470,8 +6472,8 @@
           "audioText": "Сам+ец: сам+ец +омара.",
           "audio": "assets/audio/omar-male.mp3",
           "audioDurationSec": 2.5,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/omar-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
         },
         "female": {
           "role": "female",
@@ -6482,8 +6484,8 @@
           "audioText": "С+амка: с+амка +омара.",
           "audio": "assets/audio/omar-female.mp3",
           "audioDurationSec": 2.425,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/omar-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
         },
         "young": {
           "role": "young",
@@ -6494,8 +6496,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/omar-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/omar-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
         }
       }
     },
@@ -6524,8 +6526,8 @@
           "audioText": "Сам+ец: осьмин+ог.",
           "audio": "assets/audio/osmynog-male.mp3",
           "audioDurationSec": 2.175,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/osmynog-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/octopus/"
         },
         "female": {
           "role": "female",
@@ -6536,8 +6538,8 @@
           "audioText": "С+амка: с+амка осьмин+ога.",
           "audio": "assets/audio/osmynog-female.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/osmynog-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/octopus/"
         },
         "young": {
           "role": "young",
@@ -6548,8 +6550,8 @@
           "audioText": "Дет+ёныш: дет+ёныш осьмин+ога.",
           "audio": "assets/audio/osmynog-young.mp3",
           "audioDurationSec": 3.025,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/osmynog-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/octopus/"
         }
       }
     },
@@ -6573,8 +6575,8 @@
           "audioText": "Сам+ец: сам+ец р+ака.",
           "audio": "assets/audio/rak-male.mp3",
           "audioDurationSec": 2.525,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/rak-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
         },
         "female": {
           "role": "female",
@@ -6585,8 +6587,8 @@
           "audioText": "С+амка: с+амка р+ака.",
           "audio": "assets/audio/rak-female.mp3",
           "audioDurationSec": 2.388,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/rak-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
         },
         "young": {
           "role": "young",
@@ -6597,8 +6599,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/rak-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/rak-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lobster/"
         }
       }
     },
@@ -6622,8 +6624,8 @@
           "audioText": "Сам+ец: сам+ец ж+абы.",
           "audio": "assets/audio/zhaba-male.mp3",
           "audioDurationSec": 2.513,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhaba-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
         },
         "female": {
           "role": "female",
@@ -6634,8 +6636,8 @@
           "audioText": "С+амка: с+амка ж+абы.",
           "audio": "assets/audio/zhaba-female.mp3",
           "audioDurationSec": 2.45,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhaba-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
         },
         "young": {
           "role": "young",
@@ -6646,8 +6648,8 @@
           "audioText": "Дет+ёныш: голов+астик.",
           "audio": "assets/audio/zhaba-young.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zhaba-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
         }
       }
     },
@@ -6671,8 +6673,8 @@
           "audioText": "Сам+ец: сам+ец зме+и.",
           "audio": "assets/audio/zmeya-male.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zmeya-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
         },
         "female": {
           "role": "female",
@@ -6683,8 +6685,8 @@
           "audioText": "С+амка: с+амка зме+и.",
           "audio": "assets/audio/zmeya-female.mp3",
           "audioDurationSec": 2.475,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zmeya-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
         },
         "young": {
           "role": "young",
@@ -6695,8 +6697,8 @@
           "audioText": "Дет+ёныш: зме+ёныш.",
           "audio": "assets/audio/zmeya-young.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/zmeya-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
         }
       }
     },
@@ -6720,8 +6722,8 @@
           "audioText": "Сам+ец: крокод+ил.",
           "audio": "assets/audio/krokodil-male.mp3",
           "audioDurationSec": 2.188,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krokodil-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crocodile/"
         },
         "female": {
           "role": "female",
@@ -6732,8 +6734,8 @@
           "audioText": "С+амка: с+амка крокод+ила.",
           "audio": "assets/audio/krokodil-female.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krokodil-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crocodile/"
         },
         "young": {
           "role": "young",
@@ -6744,8 +6746,8 @@
           "audioText": "Дет+ёныш: крокод+ильчик.",
           "audio": "assets/audio/krokodil-young.mp3",
           "audioDurationSec": 2.562,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/krokodil-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/crocodile/"
         }
       }
     },
@@ -6774,8 +6776,8 @@
           "audioText": "Сам+ец: сам+ец ляг+ушки.",
           "audio": "assets/audio/lyagushka-male.mp3",
           "audioDurationSec": 2.775,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lyagushka-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
         },
         "female": {
           "role": "female",
@@ -6786,8 +6788,8 @@
           "audioText": "С+амка: с+амка ляг+ушки.",
           "audio": "assets/audio/lyagushka-female.mp3",
           "audioDurationSec": 2.638,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lyagushka-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
         },
         "young": {
           "role": "young",
@@ -6798,8 +6800,8 @@
           "audioText": "Дет+ёныш: голов+астик.",
           "audio": "assets/audio/lyagushka-young.mp3",
           "audioDurationSec": 2.55,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/lyagushka-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/frog/"
         }
       }
     },
@@ -6823,8 +6825,8 @@
           "audioText": "Сам+ец: трит+он.",
           "audio": "assets/audio/triton-male.mp3",
           "audioDurationSec": 2.1,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/triton-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lizard/"
         },
         "female": {
           "role": "female",
@@ -6835,8 +6837,8 @@
           "audioText": "С+амка: с+амка трит+она.",
           "audio": "assets/audio/triton-female.mp3",
           "audioDurationSec": 2.575,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/triton-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lizard/"
         },
         "young": {
           "role": "young",
@@ -6847,8 +6849,8 @@
           "audioText": "Дет+ёныш: лич+инка.",
           "audio": "assets/audio/triton-young.mp3",
           "audioDurationSec": 2.487,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/triton-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/lizard/"
         }
       }
     },
@@ -6872,8 +6874,8 @@
           "audioText": "Сам+ец: уж.",
           "audio": "assets/audio/uzh-male.mp3",
           "audioDurationSec": 1.625,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/uzh-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
         },
         "female": {
           "role": "female",
@@ -6884,8 +6886,8 @@
           "audioText": "С+амка: с+амка уж+а.",
           "audio": "assets/audio/uzh-female.mp3",
           "audioDurationSec": 2.275,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/uzh-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
         },
         "young": {
           "role": "young",
@@ -6896,8 +6898,8 @@
           "audioText": "Дет+ёныш: уж+онок.",
           "audio": "assets/audio/uzh-young.mp3",
           "audioDurationSec": 2.312,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/uzh-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/snake/"
         }
       }
     },
@@ -6921,8 +6923,8 @@
           "audioText": "Сам+ец: сам+ец череп+ахи.",
           "audio": "assets/audio/cherepaha-male.mp3",
           "audioDurationSec": 2.837,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/cherepaha-male.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turtle/"
         },
         "female": {
           "role": "female",
@@ -6933,8 +6935,8 @@
           "audioText": "С+амка: с+амка череп+ахи.",
           "audio": "assets/audio/cherepaha-female.mp3",
           "audioDurationSec": 2.675,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/cherepaha-female.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turtle/"
         },
         "young": {
           "role": "young",
@@ -6945,8 +6947,8 @@
           "audioText": "Дет+ёныш: черепаш+онок.",
           "audio": "assets/audio/cherepaha-young.mp3",
           "audioDurationSec": 2.6,
-          "image": null,
-          "imageSourceUrl": null
+          "image": "assets/cards/cherepaha-young.svg",
+          "imageSourceUrl": "https://icon-sets.iconify.design/fluent-emoji-flat/turtle/"
         }
       }
     }

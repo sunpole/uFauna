@@ -1,27 +1,24 @@
 # uFauna (animal-cards) — база для импорта в любой проект
 
-Готовый переносимый набор **без картинок**: карточки «самец — самка — детёныш», детский банк вопросов и заранее сгенерированный звук голосом **Kseniya** (Silero v5.6). Подходит для веба, Python, C++, Java, JavaScript, TypeScript, C#, Unity, Godot и любых других проектов.
-
-## Три способа передать базу в другой проект
-
-1. **Архив или `git clone` (проще всего).** Скачайте `dist/uFauna-v2.0.0.zip` из корня репозитория https://github.com/sunpole/uFauna (или `git clone https://github.com/sunpole/uFauna.git`) и распакуйте в проект. В архиве уже лежат `export/` и `assets/audio/` — все 1367 MP3 и все базы.
-2. **Нужный формат вручную.** Скопируйте из `export/` только JSON / CSV / SQLite (`animals.json`, `questions.json`, `animals.db` и т. п.) и **отдельно** папку `assets/audio` из корня проекта: в `export/` аудио не дублируется, пути в базах относительные — `assets/audio/...`.
-3. **HTTP API запущенного uFauna.** Запустите `node server.mjs` в корне проекта (порт 4173) и забирайте данные по `/api/cards`, `/api/quiz`, `/api/quiz/meta`, `/api/cards/:id`, `/api/health`; звук — по `http://localhost:4173/assets/audio/...`. У `/api/*` CORS `*`, поэтому веб-приложение с другого адреса/порта сможет обращаться. Для телефона в той же Wi‑Fi сети используйте LAN-адрес, который сервер печатает при запуске.
+Готовый переносимый набор **с 408 SVG-картинками**: карточки «самец — самка — детёныш», детский банк вопросов и заранее сгенерированный звук голосом **Kseniya** (Silero v5.6). Версия комплекта — **2.1.0**. Подходит для веба, Python, C++, Java, JavaScript, TypeScript, C#, Unity, Godot и любых других проектов.
 
 ## Состав комплекта
 
 ```
 animals.db              # SQLite-база (основной источник): карточки + вопросы + метаданные
-animals.json            # карточки для веба/любых языков (JSON)
+animals.json            # карточки для веба/любых языков (JSON; image + imageSourceUrl у ролей)
 questions.json          # 816 вопросов с вариантами, ответом, аудио и разбором (JSON)
 questions.csv           # плоская таблица вопросов (разделитель ;)
 quiz_templates.json     # 6 групп вопросов и словесные шаблоны для своей генерации
-animals.csv             # плоская таблица карточек: 1 строка = 1 животное (самец + самка + детёныш)
+animals.csv             # плоская таблица карточек: 1 строка = 1 животное (23 колонки, включая пути к картинкам)
+images_manifest.json    # манифест 408 картинок: файл, иконка Fluent Emoji Flat, URL источника, лицензия MIT
 schema.sql              # DDL SQLite + комментарии
 README_IMPORT.md        # этот файл
+LICENSE, THIRD_PARTY_NOTICES.md  # лицензии и атрибуция (Silero, Fluent Emoji Flat)
 assets/audio/           # 544 MP3: 408 ролей + 136 названий карточек
 assets/audio/quiz/      # 816 MP3: озвучка всех вопросов
 assets/audio/feedback/  # 7 MP3: похвала/подсказки/финал для квиза
+assets/cards/           # 408 SVG-карточек 256×256: <id>-male.svg, <id>-female.svg, <id>-young.svg + preview.html
 examples/               # готовые примеры загрузки: Python, Node.js, Java, C#, TypeScript, C++, Web
 ```
 
@@ -36,7 +33,17 @@ examples/               # готовые примеры загрузки: Python
 | Вопросы квиза | 816 | в каждом ровно 4 варианта и ровно 1 правильный ответ; формулировки не повторяются |
 | Аудио вопросов | 816 | полный текст каждого вопроса, MP3 64 кбит/с |
 | Аудио откликов | 7 | похвала, подсказка, финал |
-| Картинки | 0 | слоты `image_file` / `image_source_url` пустые (NULL) — под будущие картинки |
+| Картинки ролей | 408 | 136 животных × 3 роли: SVG 256×256 в `assets/cards/`; у каждой роли заполнены `image_file` / `image` и `image_source_url` / `imageSourceUrl` |
+
+### Картинки ролевых карточек (408 SVG)
+
+- Файлы: `assets/cards/<id>-<role>.svg`, где `id` — id животного (`lev`, `korova`, …), `role` — `male`, `female` или `young`. Например: `assets/cards/lev-male.svg`, `assets/cards/lev-female.svg`, `assets/cards/lev-young.svg`.
+- Формат: SVG 256×256 (вектор, масштабируется без потерь), в каждом файле есть `<title>` с подписью «Животное — роль: слово».
+- Вид: животное **в полный рост, вид сбоку**, детские схематичные иллюстрации (Microsoft Fluent Emoji Flat, MIT), без «мордочек»-эмодзи.
+- Отличия ролей у всех 136 видов: **самец** — голубой фон, бейдж ♂, 100 % размера иконки; **самка** — розовый фон, бейдж ♀, 90 %; **детёныш** — жёлтый фон, бутылочка, 62 %.
+- Размер иконки вида условно отражает рост (крупные птицы и звери больше, мелкие меньше); для похожих видов (певчие птицы, куньи, олени, тюлени и т. п.) применены различия оттенка/направления/растяжения. Это **не фотографии и не строгая биологическая реконструкция**; для научной точности замените SVG-файлы, сохранив имена и пути.
+- Источник и лицензия: каждая карточка использует иконку Fluent Emoji Flat; источник — `imageSourceUrl` (`https://icon-sets.iconify.design/fluent-emoji-flat/<slug>/`), общий манифест — `images_manifest.json`; лицензия иконок — MIT (© Microsoft Corporation, см. `THIRD_PARTY_NOTICES.md`).
+- Как показывать в вебе: подставляйте базовый URL комплекта к относительному пути из `role.image` (или `image_file` в SQLite), например `new URL(card.roles.female.image, baseUrl).href`. В `examples/web/index.html` это уже сделано.
 
 ### 6 групп вопросов
 
@@ -72,12 +79,12 @@ examples/               # готовые примеры загрузки: Python
 - `meta(key, value)` — версия, количество карточек/ролей/вопросов/аудио, голос, движок, возрастные режимы, заметка о лицензии.
 - `categories(id, title, sort_order)` — 4 категории.
 - `cards(id, title, category_id, group_title, kind, title_audio, sort_order)`.
-- `card_roles(card_id, role, role_title, word, stress, caption, audio_text, audio_file, audio_duration_sec, image_file, image_source_url)` — ровно 3 строки на карточку (`male`, `female`, `young`).
+- `card_roles(card_id, role, role_title, word, stress, caption, audio_text, audio_file, audio_duration_sec, image_file, image_source_url)` — ровно 3 строки на карточку (`male`, `female`, `young`); `image_file` — путь `assets/cards/<id>-<role>.svg`, `image_source_url` — страница иконки-источника (Fluent Emoji Flat).
 - `card_aliases(card_id, role, word)` — необязательные синонимы (например, `female: лисица`, `male: гусак`, `young: белёк`).
 - `question_types(id, title, short_title, description, answer_role, age_hint, template, variants_json, sort_order)` — 6 групп.
 - `questions(id, type_id, prompt, prompt_variants_json, prompt_audio, card_id, difficulty, age_hint, answer_role, answer_word, answer_audio, answer_index, explanation, family_json, options_json)`.
 - `question_options(question_id, option_index, word, role, audio_file, correct, source_card_id)` — 4 варианта на вопрос, `correct = 1` ровно у одного.
-- Представления: `v_cards_flat` (карточка × роль), `v_question_options` (вопрос × вариант).
+- Представления: `v_cards_flat` (карточка × роль, включая `image_file` и `image_source_url`), `v_question_options` (вопрос × вариант).
 
 Контрольные запросы:
 
@@ -100,11 +107,14 @@ GROUP BY t.id ORDER BY t.sort_order;
 
 ### Вариант 1. Скопировать комплект целиком (проще всего)
 
-Распакуй архив или скопируй папку `export` (вместе с `assets/audio`) в свой проект. Пути к аудио в JSON/БД относительные: `assets/audio/...` от корня комплекта. Для веба отдавай `assets/audio` как статику и подставляй базовый URL:
+Распакуй архив или скопируй папку `export` (вместе с `assets/audio` и `assets/cards`) в свой проект. Пути к аудио и картинкам в JSON/БД относительные: `assets/audio/...` и `assets/cards/...` от корня комплекта. Для веба отдавай `assets/audio` и `assets/cards` как статику и подставляй базовый URL:
 
 ```js
 const audio = new Audio(baseUrl + '/' + question.promptAudio);
 const wordAudio = new Audio(baseUrl + '/' + question.options[i].audio);
+const roleImg = document.createElement('img');
+roleImg.src = baseUrl + '/' + card.roles.female.image; // assets/cards/lev-female.svg
+roleImg.alt = card.roles.female.caption;
 ```
 
 ### Вариант 2. Взять только JSON (веб, мобильные, C#, TS, Python, JS)
@@ -115,39 +125,11 @@ const wordAudio = new Audio(baseUrl + '/' + question.options[i].audio);
 
 ### Вариант 3. Взять только CSV (C++, Java, Excel, 1С и т. п.)
 
-`animals.csv` и `questions.csv` — UTF-8 с BOM, разделитель `;`, одна строка = одна запись. В `questions.csv` колонки `option1…option4`, `answer_index` (0–3), `answer_word`, `prompt_audio`.
+`animals.csv` и `questions.csv` — UTF-8 с BOM, разделитель `;`, одна строка = одна запись. В `animals.csv` 23 колонки: 20 прежних (`id … aliases`) и в конце `male_image`, `female_image`, `young_image` (пути `assets/cards/...svg`). В `questions.csv` колонки `option1…option4`, `answer_index` (0–3), `answer_word`, `prompt_audio`.
 
 ### Вариант 4. SQLite (Python, Node 22.5+, PHP, Go, Rust, Unity-плагины)
 
 Скопируй `animals.db`; схема — в `schema.sql`.
-
-### Вариант 5. HTTP API (если uFauna уже запущен)
-
-```text
-GET http://localhost:4173/api/cards          # все карточки
-GET http://localhost:4173/api/quiz           # все 816 вопросов
-GET http://localhost:4173/api/quiz/meta      # типы вопросов и возрастные режимы
-GET http://localhost:4173/api/cards/lev      # одна карточка по id
-GET http://localhost:4173/api/health         # проверка состояния и счётчики
-```
-
-Звук вопросов и слов:
-
-```text
-http://localhost:4173/assets/audio/quiz/mom_of_young--korova.mp3
-http://localhost:4173/assets/audio/lev-male.mp3
-```
-
-Пример для стороннего веб-приложения:
-
-```js
-const bank = await fetch('http://localhost:4173/api/quiz').then(r => r.json());
-const q = bank.questions.find(x => x.id === 'mom_of_young--korova');
-const audio = new Audio('http://localhost:4173/' + q.promptAudio);
-audio.play();
-```
-
-Сервер должен быть запущен на ПК (или в сети); для доступа с другого устройства замените `localhost` на IP компьютера из строки, которую печатает `node server.mjs`.
 
 ### Примеры в `examples/`
 
@@ -209,6 +191,6 @@ python -m http.server 8000
 ## Лицензии и ограничения
 
 - **Аудио:** Silero v5.6, голос `kseniya` — некоммерческая лицензия с атрибуцией (CC BY-NC-SA 4.0). Публичный репозиторий с аудио допустим для некоммерческого использования с указанием авторства и лицензии; для коммерческого проекта аудио нужно перегенерировать на движке с подходящей лицензией (скрипты `generate_audio.py`, `generate_quiz_audio.py` прилагаются).
-- **Картинок нет.** Слоты `image_file` / `image_source_url` зарезервированы; при добавлении картинок фиксируйте источник и лицензию.
+- **Картинки:** 408 SVG-карточек `assets/cards/` на основе **Microsoft Fluent Emoji Flat** — лицензия **MIT** (© Microsoft Corporation, https://github.com/microsoft/fluentui-emoji). Уведомление и состав — в `THIRD_PARTY_NOTICES.md` и `images_manifest.json`. Иллюстрации схематичные (не фотографии); при замене картинок фиксируйте источник и лицензию каждого файла.
 - **Тексты и код** — авторские материалы владельца; для публичного репозитория см. `LICENSE` в корне проекта.
 - Грубые/бранные слова в базе отсутствуют; для собаки используются **пёс — собака — щенок**; проверка встроена в сборку.

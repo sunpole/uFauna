@@ -15,6 +15,8 @@
   .role{border:0;border-radius:14px;padding:12px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px}
   .role small{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
   .role strong{font-size:19px}
+  .role img{width:42px;height:42px;border-radius:12px;display:block;flex:0 0 42px;background:#fff}
+  .role .rt{display:flex;align-items:center;gap:8px;min-width:0}
   .male{background:#EBF4FF;color:#1B4F9C}.female{background:#FFF1EC;color:#A34128}.young{background:#EFF8E6;color:#2E6D27}
   .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
   .opt{border:2px solid #D8CCB8;background:#fff;border-radius:14px;padding:12px 14px;font-size:18px;font-weight:700;text-align:left;color:#1E2A30}
@@ -48,7 +50,8 @@
       <p class="small" style="margin:4px 0 0">${esc(card.categoryTitle)} · ${esc(card.group)} · нажми на роль, чтобы услышать слово</p>
       <div class="roles">${['male','female','young'].map((role) => {
         const r = card.roles[role];
-        return `<button type="button" class="role ${role}" data-audio="${esc(r.audio)}"><span><small>${esc(r.roleTitle)}</small><strong>${esc(r.word)}</strong></span><span aria-hidden="true">🔊</span></button>`;
+        const img = r.image ? `<img src="${esc(BASE + r.image)}" alt="" width="42" height="42">` : '';
+        return `<button type="button" class="role ${role}" data-audio="${esc(r.audio)}"><span class="rt">${img}<span><small>${esc(r.roleTitle)}</small><strong>${esc(r.word)}</strong></span></span><span aria-hidden="true">🔊</span></button>`;
       }).join('')}</div>`;
     document.querySelectorAll('.role').forEach((b) => b.addEventListener('click', () => play(b.dataset.audio)));
 

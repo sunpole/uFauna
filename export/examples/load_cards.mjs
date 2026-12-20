@@ -6,7 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const BASE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const AUDIO_BASE = fs.existsSync(path.join(BASE, 'assets', 'audio')) ? BASE : path.dirname(BASE);
+const ASSET_BASE = fs.existsSync(path.join(BASE, 'assets', 'audio')) ? BASE : path.dirname(BASE);
+const AUDIO_BASE = ASSET_BASE;
 const db = new DatabaseSync(path.join(BASE, 'animals.db'), { readOnly: true });
 
 const cards = db.prepare(`
@@ -17,7 +18,8 @@ const cards = db.prepare(`
 `).all();
 const roles = db.prepare(`
   SELECT card_id AS cardId, role, role_title AS roleTitle, word, stress, caption, audio_text AS audioText,
-         audio_file AS audio, audio_duration_sec AS audioDurationSec
+         audio_file AS audio, audio_duration_sec AS audioDurationSec,
+         image_file AS image, image_source_url AS imageSourceUrl
   FROM card_roles
 `).all();
 db.close();
@@ -26,7 +28,7 @@ const byCard = new Map(cards.map((c) => [c.id, { ...c, roles: {} }]));
 for (const r of roles) {
   const c = byCard.get(r.cardId);
   if (!c) continue;
-  c.roles[r.role] = { ...r, image: null };
+  c.roles[r.role] = { ...r };
 }
 const out = [...byCard.values()];
 
@@ -35,11 +37,14 @@ for (const c of out) {
   const keys = Object.keys(c.roles).sort().join(',');
   if (keys !== 'female,male,young') { ok = false; console.error('BAD ROLES', c.id, keys); }
   for (const role of ['male', 'female', 'young']) {
-    if (!fs.existsSync(path.join(AUDIO_BASE, c.roles[role].audio))) { ok = false; console.error('MISSING AUDIO', c.roles[role].audio); }
+    const r = c.roles[role];
+    if (!fs.existsSync(path.join(AUDIO_BASE, r.audio))) { ok = false; console.error('MISSING AUDIO', r.audio); }
+    if (!r.image || !fs.existsSync(path.join(ASSET_BASE, r.image))) { ok = false; console.error('MISSING IMAGE', r.image); }
   }
 }
 if (!ok) process.exit(1);
-console.log(`OK: ${out.length} карточек, ${out.length * 3} ролей, все аудиофайлы на месте`);
+const nImages = out.reduce((n, c) => n + Object.values(c.roles).filter((r) => r.image).length, 0);
+console.log(`OK: ${out.length} карточек, ${out.length * 3} ролей, все аудиофайлы и картинки (${nImages}) на месте`);
 for (const id of ['lev', 'sobaka', 'sova', 'akula']) {
   const c = out.find((x) => x.id === id);
   console.log(c.title, '|', ['male', 'female', 'young'].map((r) => c.roles[r].caption).join(' · '));

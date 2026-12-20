@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Скворец — самец: скворец">
+  <title>Скворец — самец: скворец</title>
+  <!-- Сгенерировано scripts/generate_images.py; иконка: Microsoft Fluent Emoji Flat (MIT), slug=blackbird -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EAF3FF"/>
+      <stop offset="1" stop-color="#C9E0FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="246" height="246" rx="48" fill="url(#bg)" stroke="#8BB7F2" stroke-width="6"/>
+  <circle cx="46" cy="48" r="22" fill="#FFFFFF" opacity=".30"/>
+  <circle cx="36" cy="198" r="12" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="214" cy="218" r="17" fill="#FFFFFF" opacity=".24"/>
+  <circle cx="128" cy="136" r="90" fill="#FFFFFF" opacity=".93"/>
+  <circle cx="128" cy="136" r="90" fill="none" stroke="#8BB7F2" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(128 136) scale(4.5563 4.5563) translate(-16 -16)" style="filter:hue-rotate(12deg) saturate(0.95) brightness(0.9)">
+    <g fill="none"><path fill="#898291" d="M10.5 28.497L11 25l1.5-.009l-.5 3.506h2.25c.41 0 .75.34.75.75s-.34.75-.75.75H8.71a.749.749 0 1 1 0-1.5z"/><path fill="#b4acbc" d="m16 24.996l-.5 3.5h-1.79a.749.749 0 1 0 0 1.5h4.5c.41 0 .75-.34.75-.75s-.34-.75-.75-.75H17l.5-3.5zM21 5.5C18 7 15 7 15 7l-2-3h2s3 0 6 1.5"/><path fill="#503581" d="M13.854 7.854A.5.5 0 0 1 14.207 7H15l-.025-.025A5.5 5.5 0 0 0 9.5 2C6.631 2 4 4.136 4 7v9a8 8 0 0 0 6.015 7.752Q10 23.874 10 24a2 2 0 1 0 4 0h1a2 2 0 1 0 4 0h5.75L30 29v-5l-3.5-3.5H25L14.5 10.432h1.932z"/><path fill="#7969b0" d="M14.182 9.5h.045Zm0 0A3.18 3.18 0 0 0 11 12.682V14a7 7 0 0 0 7 7h9l-2-2h-1.5l-9-9l-.273-.5z"/><path fill="#9787cd" fill-rule="evenodd" d="M14.227 9.5A3.2 3.2 0 0 0 14 10.682V13a6 6 0 0 0 6 6h5l-8.568-8.568a3.18 3.18 0 0 0-2.205-.932" clip-rule="evenodd"/><circle cx="11" cy="5" r="1" fill="#fff"/></g>
+  </g>
+  <g transform="rotate(7 211 48)">
+    <rect x="178" y="15" width="66" height="66" rx="19" fill="#FFFFFF" opacity=".96"/>
+    <g transform="translate(185 22) scale(1.625)">
+      <g fill="none"><path fill="#00a6ed" d="M2 6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path fill="#fff" d="M20.781 6a1 1 0 0 0 0 2h1.913l-3.57 3.614a8 8 0 1 0 1.41 1.418L24 9.522v1.774a1 1 0 1 0 2 0V7a1 1 0 0 0-1-1zm-6.578 5.922a6 6 0 1 1 0 12a6 6 0 0 1 0-12"/></g>
+    </g>
+  </g>
+</svg>

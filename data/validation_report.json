@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAtUtc": "2026-12-20T02:07:57+00:00",
+  "checkedAtUtc": "2026-12-20T02:47:30+00:00",
   "cards": 136,
   "roles": 408,
   "expectedRoles": 408,
@@ -40,12 +40,16 @@
   },
   "questionsWithExactlyOneCorrectOption": 816,
   "uniqueQuestionPrompts": 816,
-  "imagesIncluded": false,
+  "imagesIncluded": true,
+  "imagesCount": 408,
+  "imageFilesPresent": 408,
+  "imageLicense": "Fluent Emoji Flat (MIT)",
   "forbiddenWordsFound": [],
   "errors": [],
   "notes": [
     "Каждая строка lexicon.psv содержит ровно male + female + young; проверено до и после сборки БД.",
     "Для собаки используются слова «пёс — собака — щенок»; грубые/бранные варианты в базе отсутствуют.",
-    "Ударения проверены: над каждой гласной многосложного слова стоит ровно один знак +; односложные слова допускаются без знака."
+    "Ударения проверены: над каждой гласной многосложного слова стоит ровно один знак +; односложные слова допускаются без знака.",
+    "Картинки: 408 SVG-карточек (136 видов × 3 роли) в assets/cards/, иконки Microsoft Fluent Emoji Flat (MIT); источник каждой роли — в images_manifest.json и card_roles.image_source_url."
   ]
 }
