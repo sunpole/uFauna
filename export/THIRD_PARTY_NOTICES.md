@@ -3,12 +3,12 @@
 ## Silero Models — синтез речи
 
 - **Правообладатель:** Silero Team, https://github.com/snakers4/silero-models
-- **Модель:** `v5_6_ru` (пакет `silero==0.5.5` в `tts-kit`), использованный голос — **`kseniya`** (№2 в tts-kit).
+- **Модель:** `v5_6_ru` (пакет `silero==0.5.5` в `tts-kit`), использованный голос — **`xenia`** (голос №1 в tts-kit, аудио-пак 2). В предыдущем аудио-паке 1 использовался голос `kseniya` (№2).
 - **Лицензия:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0), текст лицензии: https://github.com/snakers4/silero-models/blob/master/LICENSE
-- **Что сгенерировано:** все MP3 в `assets/audio/` — 544 файла карточек (408 ролей + 136 названий), 816 файлов вопросов в `assets/audio/quiz/`, 7 файлов откликов в `assets/audio/feedback/`.
+- **Что сгенерировано (аудио-пак 2, голос `xenia`):** все MP3 в `assets/audio/` — 544 файла карточек (408 ролей + 136 названий), 816 файлов вопросов в `assets/audio/quiz/`, 7 файлов откликов в `assets/audio/feedback/` (итого 1367 MP3; синтез через `tts-kit speak.synth_silero`, SSML, ручные ударения и доп. гласные — `scripts/tts_ru.py`). Отдельный архив звука — `dist/uFauna-audio-pack2-xenia.zip`.
 - **Обязательная атрибуция для публичных материалов:**
-  > Озвучка: Silero Models (snakers4/silero-models), голос kseniya, CC BY-NC-SA 4.0.
-- **Ограничения:** некоммерческое использование; при коммерческом использовании аудио (продажа, платные продукты/игры/курсы, реклама) нужно получить отдельную коммерческую лицензию Silero (`hello@silero.ai`, Telegram `@silero_speech`) либо перегенерировать аудио на движке с подходящей лицензией. Веса моделей в репозиторий не входят; скрипты генерации прилагаются (`scripts/generate_audio.py`, `scripts/generate_quiz_audio.py`).
+  > Озвучка: Silero Models (snakers4/silero-models), голос xenia, CC BY-NC-SA 4.0.
+- **Ограничения:** некоммерческое использование; при коммерческом использовании аудио (продажа, платные продукты/игры/курсы, реклама) нужно получить отдельную коммерческую лицензию Silero (`hello@silero.ai`, Telegram `@silero_speech`) либо перегенерировать аудио на движке с подходящей лицензией. Веса моделей в репозиторий не входят; скрипты генерации прилагаются (`scripts/generate_audio.py`, `scripts/generate_quiz_audio.py`, `scripts/tts_ru.py`).
 - **Производные аудиофайлы** распространяются на условиях CC BY-NC-SA 4.0 (см. `LICENSE`, раздел 2).
 
 ## Microsoft Fluent Emoji Flat — иконки ролевых карточек

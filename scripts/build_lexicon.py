@@ -86,6 +86,7 @@ def main() -> int:
     cards = []
     seen_ids = set()
     seen_titles = set()
+    duplicate_prefix_fixed = 0
     for ln, raw in enumerate(lines[1:], start=2):
         if not raw.strip():
             continue
@@ -125,15 +126,29 @@ def main() -> int:
                     errors.append(f"line {ln} ({cid}): forbidden word {tok!r} in {role}")
             for e in validate_stress(word, stress):
                 errors.append(f"line {ln} ({cid}) {role} {word!r}: {e}")
+            # Если слово уже начинается с названия роли («самка носорога», «самец акулы»,
+            # «детёныш ламы»), не повторяем роль дважды: «Самка носорога.», а не «Самка: самка носорога.».
+            role_word_low = ROLE_TITLES[role].lower()
+            duplicate_prefix = word.split()[0].lower() == role_word_low
+            if duplicate_prefix:
+                duplicate_prefix_fixed += 1
+                caption = word[0].upper() + word[1:]
+                audio_base = f"{caption}."
+                audio_text = f"{stress[0].upper() + stress[1:]}."
+            else:
+                caption = f"{ROLE_TITLES[role]}: {word}"
+                audio_base = f"{ROLE_TITLES[role]}: {word}."
+                audio_text = f"{ROLE_TITLES_STRESS[role]}: {stress}."
             roles[role] = {
                 "role": role,
                 "roleTitle": ROLE_TITLES[role],
                 "roleTitleStress": ROLE_TITLES_STRESS[role],
                 "word": word,
                 "stress": stress,
-                "caption": f"{ROLE_TITLES[role]}: {word}",
-                "audioText": f"{ROLE_TITLES_STRESS[role]}: {stress}.",
-                "audioBase": f"{ROLE_TITLES[role]}: {word}.",
+                "caption": caption,
+                "audioText": audio_text,
+                "audioBase": audio_base,
+                "rolePrefixSuppressed": duplicate_prefix,
             }
         if len(roles) != 3 or tuple(roles.keys()) != ROLES:
             errors.append(f"line {ln} ({cid}): row must contain exactly male + female + young; got {list(roles.keys())}")
@@ -198,6 +213,7 @@ def main() -> int:
         "rows_with_exactly_3_roles": sum(1 for c in cards if tuple(c["roles"].keys()) == ROLES),
         "byCategory": dict(Counter(c["category"] for c in cards)),
         "byRole": dict(Counter(r["role"] for c in cards for r in c["roles"].values())),
+        "duplicateRolePrefixesFixed": duplicate_prefix_fixed,
         "errors": errors,
         "warnings": warnings,
         "checkedAt": "2026-12-20",
@@ -206,8 +222,9 @@ def main() -> int:
         "meta": {
             "name": "Животные: самец, самка, детёныш",
             "version": "1.0.0",
-            "voice": "kseniya",
+            "voice": "xenia",
             "engine": "silero v5.6",
+            "audioPack": 2,
             "categories": [{"id": k, "title": v} for k, v in CATEGORIES.items()],
             "groups": GROUPS,
             "roles": [{"id": r, "title": ROLE_TITLES[r]} for r in ROLES],

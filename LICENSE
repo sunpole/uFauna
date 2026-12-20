@@ -35,12 +35,12 @@ SOFTWARE.
 ## 2. Тексты, база данных и аудио — CC BY-NC-SA 4.0
 
 Распространяется на:
-- аудио: `assets/audio/**` (озвучка карточек, вопросов и откликов; сгенерирована Silero v5.6, голос `kseniya`);
+- аудио: `assets/audio/**` (озвучка карточек, вопросов и откликов; аудио-пак 2 — сгенерирована Silero v5.6, голос `xenia`; в старом аудио-паке 1 использовался голос `kseniya`);
 - тексты и данные: `data/lexicon.psv`, `data/lexicon.json`, `data/audio_manifest.json`, `data/images_manifest.json`, `data/quiz_manifest.json`, `data/quiz_audio_manifest.json`, `data/feedback_audio_manifest.json`, `data/validation_report.json`, `data/animals.db`, `export/animals.db`, `export/animals.json`, `export/animals.csv`, `export/questions.json`, `export/questions.csv`, `export/quiz_templates.json`, `export/images_manifest.json`, `export/README_IMPORT.md`, `README.md`, `THIRD_PARTY_NOTICES.md`, `AGENTS.md`, `CONTINUE_HERE.md`, `LICENSE`.
 
 Условия: **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** — https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
-- **Атрибуция:** «uFauna (animal-cards), автор Anton Mahomedov (sunpole); озвучка — Silero Models (snakers4/silero-models), голос kseniya, CC BY-NC-SA 4.0».
+- **Атрибуция:** «uFauna (animal-cards), автор Anton Mahomedov (sunpole); озвучка — Silero Models (snakers4/silero-models), голос xenia (аудио-пак 2; ранее kseniya), CC BY-NC-SA 4.0».
 - **Некоммерческое использование:** можно свободно использовать, копировать, изменять и распространять в некоммерческих целях (личные проекты, обучение, некоммерческие игры и занятия с детьми) с указанием авторства и лицензии.
 - **ShareAlike:** производные материалы на основе этих текстов/аудио/данных распространяются на тех же условиях CC BY-NC-SA 4.0.
 - **Коммерческое использование** аудио и производных от него материалов требует отдельного разрешения правообладателя Silero Models (см. `THIRD_PARTY_NOTICES.md`) либо замены озвучки на движок с подходящей лицензией (скрипты `scripts/generate_audio.py`, `scripts/generate_quiz_audio.py`).
@@ -48,4 +48,4 @@ SOFTWARE.
 
 ## 3. Сторонние компоненты
 
-См. `THIRD_PARTY_NOTICES.md`. Кратко: Silero Models v5.6 (`v5_6_ru`, голос `kseniya`) — CC BY-NC-SA 4.0, © Silero Team, https://github.com/snakers4/silero-models; Microsoft Fluent Emoji Flat — MIT, © Microsoft Corporation, https://github.com/microsoft/fluentui-emoji; авторские SVG-иконки uFauna (`scripts/custom_icons.py`) — MIT, © Anton Mahomedov (sunpole). Веса моделей в репозиторий не входят.
+См. `THIRD_PARTY_NOTICES.md`. Кратко: Silero Models v5.6 (`v5_6_ru`, голос `xenia`, аудио-пак 2; в старом паке 1 — `kseniya`) — CC BY-NC-SA 4.0, © Silero Team, https://github.com/snakers4/silero-models; Microsoft Fluent Emoji Flat — MIT, © Microsoft Corporation, https://github.com/microsoft/fluentui-emoji; авторские SVG-иконки uFauna (`scripts/custom_icons.py`) — MIT, © Anton Mahomedov (sunpole). Веса моделей в репозиторий не входят.

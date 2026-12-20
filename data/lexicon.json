@@ -2,8 +2,9 @@
   "meta": {
     "name": "Животные: самец, самка, детёныш",
     "version": "1.0.0",
-    "voice": "kseniya",
+    "voice": "xenia",
     "engine": "silero v5.6",
+    "audioPack": 2,
     "categories": [
       {
         "id": "domestic",
@@ -75,7 +76,8 @@
           "stress": "б+ык",
           "caption": "Самец: бык",
           "audioText": "Сам+ец: б+ык.",
-          "audioBase": "Самец: бык."
+          "audioBase": "Самец: бык.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -85,7 +87,8 @@
           "stress": "кор+ова",
           "caption": "Самка: корова",
           "audioText": "С+амка: кор+ова.",
-          "audioBase": "Самка: корова."
+          "audioBase": "Самка: корова.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -95,7 +98,8 @@
           "stress": "тел+ёнок",
           "caption": "Детёныш: телёнок",
           "audioText": "Дет+ёныш: тел+ёнок.",
-          "audioBase": "Детёныш: телёнок."
+          "audioBase": "Детёныш: телёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -116,7 +120,8 @@
           "stress": "жереб+ец",
           "caption": "Самец: жеребец",
           "audioText": "Сам+ец: жереб+ец.",
-          "audioBase": "Самец: жеребец."
+          "audioBase": "Самец: жеребец.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -126,7 +131,8 @@
           "stress": "коб+ыла",
           "caption": "Самка: кобыла",
           "audioText": "С+амка: коб+ыла.",
-          "audioBase": "Самка: кобыла."
+          "audioBase": "Самка: кобыла.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -136,7 +142,8 @@
           "stress": "жереб+ёнок",
           "caption": "Детёныш: жеребёнок",
           "audioText": "Дет+ёныш: жереб+ёнок.",
-          "audioBase": "Детёныш: жеребёнок."
+          "audioBase": "Детёныш: жеребёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -157,7 +164,8 @@
           "stress": "хр+як",
           "caption": "Самец: хряк",
           "audioText": "Сам+ец: хр+як.",
-          "audioBase": "Самец: хряк."
+          "audioBase": "Самец: хряк.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -167,7 +175,8 @@
           "stress": "свинь+я",
           "caption": "Самка: свинья",
           "audioText": "С+амка: свинь+я.",
-          "audioBase": "Самка: свинья."
+          "audioBase": "Самка: свинья.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -177,7 +186,8 @@
           "stress": "порос+ёнок",
           "caption": "Детёныш: поросёнок",
           "audioText": "Дет+ёныш: порос+ёнок.",
-          "audioBase": "Детёныш: поросёнок."
+          "audioBase": "Детёныш: поросёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -198,7 +208,8 @@
           "stress": "бар+ан",
           "caption": "Самец: баран",
           "audioText": "Сам+ец: бар+ан.",
-          "audioBase": "Самец: баран."
+          "audioBase": "Самец: баран.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -208,7 +219,8 @@
           "stress": "овц+а",
           "caption": "Самка: овца",
           "audioText": "С+амка: овц+а.",
-          "audioBase": "Самка: овца."
+          "audioBase": "Самка: овца.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -218,7 +230,8 @@
           "stress": "ягн+ёнок",
           "caption": "Детёныш: ягнёнок",
           "audioText": "Дет+ёныш: ягн+ёнок.",
-          "audioBase": "Детёныш: ягнёнок."
+          "audioBase": "Детёныш: ягнёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -239,7 +252,8 @@
           "stress": "коз+ёл",
           "caption": "Самец: козёл",
           "audioText": "Сам+ец: коз+ёл.",
-          "audioBase": "Самец: козёл."
+          "audioBase": "Самец: козёл.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -249,7 +263,8 @@
           "stress": "коз+а",
           "caption": "Самка: коза",
           "audioText": "С+амка: коз+а.",
-          "audioBase": "Самка: коза."
+          "audioBase": "Самка: коза.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -259,7 +274,8 @@
           "stress": "козл+ёнок",
           "caption": "Детёныш: козлёнок",
           "audioText": "Дет+ёныш: козл+ёнок.",
-          "audioBase": "Детёныш: козлёнок."
+          "audioBase": "Детёныш: козлёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -280,7 +296,8 @@
           "stress": "кр+олик",
           "caption": "Самец: кролик",
           "audioText": "Сам+ец: кр+олик.",
-          "audioBase": "Самец: кролик."
+          "audioBase": "Самец: кролик.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -290,7 +307,8 @@
           "stress": "крольч+иха",
           "caption": "Самка: крольчиха",
           "audioText": "С+амка: крольч+иха.",
-          "audioBase": "Самка: крольчиха."
+          "audioBase": "Самка: крольчиха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -300,7 +318,8 @@
           "stress": "крольч+онок",
           "caption": "Детёныш: крольчонок",
           "audioText": "Дет+ёныш: крольч+онок.",
-          "audioBase": "Детёныш: крольчонок."
+          "audioBase": "Детёныш: крольчонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -321,7 +340,8 @@
           "stress": "ос+ёл",
           "caption": "Самец: осёл",
           "audioText": "Сам+ец: ос+ёл.",
-          "audioBase": "Самец: осёл."
+          "audioBase": "Самец: осёл.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -331,7 +351,8 @@
           "stress": "осл+ица",
           "caption": "Самка: ослица",
           "audioText": "С+амка: осл+ица.",
-          "audioBase": "Самка: ослица."
+          "audioBase": "Самка: ослица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -341,7 +362,8 @@
           "stress": "осл+ёнок",
           "caption": "Детёныш: ослёнок",
           "audioText": "Дет+ёныш: осл+ёнок.",
-          "audioBase": "Детёныш: ослёнок."
+          "audioBase": "Детёныш: ослёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -362,7 +384,8 @@
           "stress": "вербл+юд",
           "caption": "Самец: верблюд",
           "audioText": "Сам+ец: вербл+юд.",
-          "audioBase": "Самец: верблюд."
+          "audioBase": "Самец: верблюд.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -372,7 +395,8 @@
           "stress": "вербл+юдица",
           "caption": "Самка: верблюдица",
           "audioText": "С+амка: вербл+юдица.",
-          "audioBase": "Самка: верблюдица."
+          "audioBase": "Самка: верблюдица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -382,7 +406,8 @@
           "stress": "верблюж+онок",
           "caption": "Детёныш: верблюжонок",
           "audioText": "Дет+ёныш: верблюж+онок.",
-          "audioBase": "Детёныш: верблюжонок."
+          "audioBase": "Детёныш: верблюжонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -403,7 +428,8 @@
           "stress": "б+ык",
           "caption": "Самец: бык",
           "audioText": "Сам+ец: б+ык.",
-          "audioBase": "Самец: бык."
+          "audioBase": "Самец: бык.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -413,7 +439,8 @@
           "stress": "в+аженка",
           "caption": "Самка: важенка",
           "audioText": "С+амка: в+аженка.",
-          "audioBase": "Самка: важенка."
+          "audioBase": "Самка: важенка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -423,7 +450,8 @@
           "stress": "п+ыжик",
           "caption": "Детёныш: пыжик",
           "audioText": "Дет+ёныш: п+ыжик.",
-          "audioBase": "Детёныш: пыжик."
+          "audioBase": "Детёныш: пыжик.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -449,7 +477,8 @@
           "stress": "б+уйвол",
           "caption": "Самец: буйвол",
           "audioText": "Сам+ец: б+уйвол.",
-          "audioBase": "Самец: буйвол."
+          "audioBase": "Самец: буйвол.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -459,7 +488,8 @@
           "stress": "б+уйволица",
           "caption": "Самка: буйволица",
           "audioText": "С+амка: б+уйволица.",
-          "audioBase": "Самка: буйволица."
+          "audioBase": "Самка: буйволица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -469,7 +499,8 @@
           "stress": "буйвол+ёнок",
           "caption": "Детёныш: буйволёнок",
           "audioText": "Дет+ёныш: буйвол+ёнок.",
-          "audioBase": "Детёныш: буйволёнок."
+          "audioBase": "Детёныш: буйволёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -490,7 +521,8 @@
           "stress": "як",
           "caption": "Самец: як",
           "audioText": "Сам+ец: як.",
-          "audioBase": "Самец: як."
+          "audioBase": "Самец: як.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -498,9 +530,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка яка",
           "stress": "с+амка +яка",
-          "caption": "Самка: самка яка",
-          "audioText": "С+амка: с+амка +яка.",
-          "audioBase": "Самка: самка яка."
+          "caption": "Самка яка",
+          "audioText": "С+амка +яка.",
+          "audioBase": "Самка яка.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -510,7 +543,8 @@
           "stress": "яч+онок",
           "caption": "Детёныш: ячонок",
           "audioText": "Дет+ёныш: яч+онок.",
-          "audioBase": "Детёныш: ячонок."
+          "audioBase": "Детёныш: ячонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -531,7 +565,8 @@
           "stress": "л+ама",
           "caption": "Самец: лама",
           "audioText": "Сам+ец: л+ама.",
-          "audioBase": "Самец: лама."
+          "audioBase": "Самец: лама.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -539,9 +574,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка ламы",
           "stress": "с+амка л+амы",
-          "caption": "Самка: самка ламы",
-          "audioText": "С+амка: с+амка л+амы.",
-          "audioBase": "Самка: самка ламы."
+          "caption": "Самка ламы",
+          "audioText": "С+амка л+амы.",
+          "audioBase": "Самка ламы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -549,9 +585,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш ламы",
           "stress": "дет+ёныш л+амы",
-          "caption": "Детёныш: детёныш ламы",
-          "audioText": "Дет+ёныш: дет+ёныш л+амы.",
-          "audioBase": "Детёныш: детёныш ламы."
+          "caption": "Детёныш ламы",
+          "audioText": "Дет+ёныш л+амы.",
+          "audioBase": "Детёныш ламы.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -572,7 +609,8 @@
           "stress": "альп+ака",
           "caption": "Самец: альпака",
           "audioText": "Сам+ец: альп+ака.",
-          "audioBase": "Самец: альпака."
+          "audioBase": "Самец: альпака.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -580,9 +618,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка альпака",
           "stress": "с+амка альп+ака",
-          "caption": "Самка: самка альпака",
-          "audioText": "С+амка: с+амка альп+ака.",
-          "audioBase": "Самка: самка альпака."
+          "caption": "Самка альпака",
+          "audioText": "С+амка альп+ака.",
+          "audioBase": "Самка альпака.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -590,9 +629,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш альпака",
           "stress": "дет+ёныш альп+ака",
-          "caption": "Детёныш: детёныш альпака",
-          "audioText": "Дет+ёныш: дет+ёныш альп+ака.",
-          "audioBase": "Детёныш: детёныш альпака."
+          "caption": "Детёныш альпака",
+          "audioText": "Дет+ёныш альп+ака.",
+          "audioBase": "Детёныш альпака.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -613,7 +653,8 @@
           "stress": "п+ёс",
           "caption": "Самец: пёс",
           "audioText": "Сам+ец: п+ёс.",
-          "audioBase": "Самец: пёс."
+          "audioBase": "Самец: пёс.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -623,7 +664,8 @@
           "stress": "соб+ака",
           "caption": "Самка: собака",
           "audioText": "С+амка: соб+ака.",
-          "audioBase": "Самка: собака."
+          "audioBase": "Самка: собака.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -633,7 +675,8 @@
           "stress": "щен+ок",
           "caption": "Детёныш: щенок",
           "audioText": "Дет+ёныш: щен+ок.",
-          "audioBase": "Детёныш: щенок."
+          "audioBase": "Детёныш: щенок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -654,7 +697,8 @@
           "stress": "кот",
           "caption": "Самец: кот",
           "audioText": "Сам+ец: кот.",
-          "audioBase": "Самец: кот."
+          "audioBase": "Самец: кот.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -664,7 +708,8 @@
           "stress": "к+ошка",
           "caption": "Самка: кошка",
           "audioText": "С+амка: к+ошка.",
-          "audioBase": "Самка: кошка."
+          "audioBase": "Самка: кошка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -674,7 +719,8 @@
           "stress": "кот+ёнок",
           "caption": "Детёныш: котёнок",
           "audioText": "Дет+ёныш: кот+ёнок.",
-          "audioBase": "Детёныш: котёнок."
+          "audioBase": "Детёныш: котёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -695,7 +741,8 @@
           "stress": "хор+ёк",
           "caption": "Самец: хорёк",
           "audioText": "Сам+ец: хор+ёк.",
-          "audioBase": "Самец: хорёк."
+          "audioBase": "Самец: хорёк.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -703,9 +750,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка хорька",
           "stress": "с+амка хорьк+а",
-          "caption": "Самка: самка хорька",
-          "audioText": "С+амка: с+амка хорьк+а.",
-          "audioBase": "Самка: самка хорька."
+          "caption": "Самка хорька",
+          "audioText": "С+амка хорьк+а.",
+          "audioBase": "Самка хорька.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -715,7 +763,8 @@
           "stress": "хорьч+онок",
           "caption": "Детёныш: хорьчонок",
           "audioText": "Дет+ёныш: хорьч+онок.",
-          "audioBase": "Детёныш: хорьчонок."
+          "audioBase": "Детёныш: хорьчонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -734,9 +783,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец крысы",
           "stress": "сам+ец кр+ысы",
-          "caption": "Самец: самец крысы",
-          "audioText": "Сам+ец: сам+ец кр+ысы.",
-          "audioBase": "Самец: самец крысы."
+          "caption": "Самец крысы",
+          "audioText": "Сам+ец кр+ысы.",
+          "audioBase": "Самец крысы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -744,9 +794,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка крысы",
           "stress": "с+амка кр+ысы",
-          "caption": "Самка: самка крысы",
-          "audioText": "С+амка: с+амка кр+ысы.",
-          "audioBase": "Самка: самка крысы."
+          "caption": "Самка крысы",
+          "audioText": "С+амка кр+ысы.",
+          "audioBase": "Самка крысы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -756,7 +807,8 @@
           "stress": "крыс+ёнок",
           "caption": "Детёныш: крысёнок",
           "audioText": "Дет+ёныш: крыс+ёнок.",
-          "audioBase": "Детёныш: крысёнок."
+          "audioBase": "Детёныш: крысёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -775,9 +827,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец мыши",
           "stress": "сам+ец м+ыши",
-          "caption": "Самец: самец мыши",
-          "audioText": "Сам+ец: сам+ец м+ыши.",
-          "audioBase": "Самец: самец мыши."
+          "caption": "Самец мыши",
+          "audioText": "Сам+ец м+ыши.",
+          "audioBase": "Самец мыши.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -785,9 +838,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка мыши",
           "stress": "с+амка м+ыши",
-          "caption": "Самка: самка мыши",
-          "audioText": "С+амка: с+амка м+ыши.",
-          "audioBase": "Самка: самка мыши."
+          "caption": "Самка мыши",
+          "audioText": "С+амка м+ыши.",
+          "audioBase": "Самка мыши.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -797,7 +851,8 @@
           "stress": "мыш+онок",
           "caption": "Детёныш: мышонок",
           "audioText": "Дет+ёныш: мыш+онок.",
-          "audioBase": "Детёныш: мышонок."
+          "audioBase": "Детёныш: мышонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -818,7 +873,8 @@
           "stress": "хом+як",
           "caption": "Самец: хомяк",
           "audioText": "Сам+ец: хом+як.",
-          "audioBase": "Самец: хомяк."
+          "audioBase": "Самец: хомяк.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -826,9 +882,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка хомяка",
           "stress": "с+амка хомяк+а",
-          "caption": "Самка: самка хомяка",
-          "audioText": "С+амка: с+амка хомяк+а.",
-          "audioBase": "Самка: самка хомяка."
+          "caption": "Самка хомяка",
+          "audioText": "С+амка хомяк+а.",
+          "audioBase": "Самка хомяка.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -836,9 +893,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш хомяка",
           "stress": "дет+ёныш хомяк+а",
-          "caption": "Детёныш: детёныш хомяка",
-          "audioText": "Дет+ёныш: дет+ёныш хомяк+а.",
-          "audioBase": "Детёныш: детёныш хомяка."
+          "caption": "Детёныш хомяка",
+          "audioText": "Дет+ёныш хомяк+а.",
+          "audioBase": "Детёныш хомяка.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": [
@@ -862,9 +920,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец морской свинки",
           "stress": "сам+ец морск+ой св+инки",
-          "caption": "Самец: самец морской свинки",
-          "audioText": "Сам+ец: сам+ец морск+ой св+инки.",
-          "audioBase": "Самец: самец морской свинки."
+          "caption": "Самец морской свинки",
+          "audioText": "Сам+ец морск+ой св+инки.",
+          "audioBase": "Самец морской свинки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -872,9 +931,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка морской свинки",
           "stress": "с+амка морск+ой св+инки",
-          "caption": "Самка: самка морской свинки",
-          "audioText": "С+амка: с+амка морск+ой св+инки.",
-          "audioBase": "Самка: самка морской свинки."
+          "caption": "Самка морской свинки",
+          "audioText": "С+амка морск+ой св+инки.",
+          "audioBase": "Самка морской свинки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -882,9 +942,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш морской свинки",
           "stress": "дет+ёныш морск+ой св+инки",
-          "caption": "Детёныш: детёныш морской свинки",
-          "audioText": "Дет+ёныш: дет+ёныш морск+ой св+инки.",
-          "audioBase": "Детёныш: детёныш морской свинки."
+          "caption": "Детёныш морской свинки",
+          "audioText": "Дет+ёныш морск+ой св+инки.",
+          "audioBase": "Детёныш морской свинки.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -903,9 +964,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец шиншиллы",
           "stress": "сам+ец шинш+иллы",
-          "caption": "Самец: самец шиншиллы",
-          "audioText": "Сам+ец: сам+ец шинш+иллы.",
-          "audioBase": "Самец: самец шиншиллы."
+          "caption": "Самец шиншиллы",
+          "audioText": "Сам+ец шинш+иллы.",
+          "audioBase": "Самец шиншиллы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -913,9 +975,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка шиншиллы",
           "stress": "с+амка шинш+иллы",
-          "caption": "Самка: самка шиншиллы",
-          "audioText": "С+амка: с+амка шинш+иллы.",
-          "audioBase": "Самка: самка шиншиллы."
+          "caption": "Самка шиншиллы",
+          "audioText": "С+амка шинш+иллы.",
+          "audioBase": "Самка шиншиллы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -923,9 +986,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш шиншиллы",
           "stress": "дет+ёныш шинш+иллы",
-          "caption": "Детёныш: детёныш шиншиллы",
-          "audioText": "Дет+ёныш: дет+ёныш шинш+иллы.",
-          "audioBase": "Детёныш: детёныш шиншиллы."
+          "caption": "Детёныш шиншиллы",
+          "audioText": "Дет+ёныш шинш+иллы.",
+          "audioBase": "Детёныш шиншиллы.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -946,7 +1010,8 @@
           "stress": "тр+утень",
           "caption": "Самец: трутень",
           "audioText": "Сам+ец: тр+утень.",
-          "audioBase": "Самец: трутень."
+          "audioBase": "Самец: трутень.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -956,7 +1021,8 @@
           "stress": "м+атка",
           "caption": "Самка: матка",
           "audioText": "С+амка: м+атка.",
-          "audioBase": "Самка: матка."
+          "audioBase": "Самка: матка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -966,7 +1032,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -987,7 +1054,8 @@
           "stress": "волк",
           "caption": "Самец: волк",
           "audioText": "Сам+ец: волк.",
-          "audioBase": "Самец: волк."
+          "audioBase": "Самец: волк.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -997,7 +1065,8 @@
           "stress": "волч+ица",
           "caption": "Самка: волчица",
           "audioText": "С+амка: волч+ица.",
-          "audioBase": "Самка: волчица."
+          "audioBase": "Самка: волчица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1007,7 +1076,8 @@
           "stress": "волч+онок",
           "caption": "Детёныш: волчонок",
           "audioText": "Дет+ёныш: волч+онок.",
-          "audioBase": "Детёныш: волчонок."
+          "audioBase": "Детёныш: волчонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1028,7 +1098,8 @@
           "stress": "лис",
           "caption": "Самец: лис",
           "audioText": "Сам+ец: лис.",
-          "audioBase": "Самец: лис."
+          "audioBase": "Самец: лис.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1038,7 +1109,8 @@
           "stress": "лис+а",
           "caption": "Самка: лиса",
           "audioText": "С+амка: лис+а.",
-          "audioBase": "Самка: лиса."
+          "audioBase": "Самка: лиса.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1048,7 +1120,8 @@
           "stress": "лис+ёнок",
           "caption": "Детёныш: лисёнок",
           "audioText": "Дет+ёныш: лис+ёнок.",
-          "audioBase": "Детёныш: лисёнок."
+          "audioBase": "Детёныш: лисёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -1074,7 +1147,8 @@
           "stress": "медв+едь",
           "caption": "Самец: медведь",
           "audioText": "Сам+ец: медв+едь.",
-          "audioBase": "Самец: медведь."
+          "audioBase": "Самец: медведь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1084,7 +1158,8 @@
           "stress": "медв+едица",
           "caption": "Самка: медведица",
           "audioText": "С+амка: медв+едица.",
-          "audioBase": "Самка: медведица."
+          "audioBase": "Самка: медведица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1094,7 +1169,8 @@
           "stress": "медвеж+онок",
           "caption": "Детёныш: медвежонок",
           "audioText": "Дет+ёныш: медвеж+онок.",
-          "audioBase": "Детёныш: медвежонок."
+          "audioBase": "Детёныш: медвежонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1115,7 +1191,8 @@
           "stress": "б+елый медв+едь",
           "caption": "Самец: белый медведь",
           "audioText": "Сам+ец: б+елый медв+едь.",
-          "audioBase": "Самец: белый медведь."
+          "audioBase": "Самец: белый медведь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1125,7 +1202,8 @@
           "stress": "б+елая медв+едица",
           "caption": "Самка: белая медведица",
           "audioText": "С+амка: б+елая медв+едица.",
-          "audioBase": "Самка: белая медведица."
+          "audioBase": "Самка: белая медведица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1135,7 +1213,8 @@
           "stress": "медвеж+онок",
           "caption": "Детёныш: медвежонок",
           "audioText": "Дет+ёныш: медвеж+онок.",
-          "audioBase": "Детёныш: медвежонок."
+          "audioBase": "Детёныш: медвежонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1154,9 +1233,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец рыси",
           "stress": "сам+ец р+ыси",
-          "caption": "Самец: самец рыси",
-          "audioText": "Сам+ец: сам+ец р+ыси.",
-          "audioBase": "Самец: самец рыси."
+          "caption": "Самец рыси",
+          "audioText": "Сам+ец р+ыси.",
+          "audioBase": "Самец рыси.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -1164,9 +1244,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка рыси",
           "stress": "с+амка р+ыси",
-          "caption": "Самка: самка рыси",
-          "audioText": "С+амка: с+амка р+ыси.",
-          "audioBase": "Самка: самка рыси."
+          "caption": "Самка рыси",
+          "audioText": "С+амка р+ыси.",
+          "audioBase": "Самка рыси.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1176,7 +1257,8 @@
           "stress": "рыс+ёнок",
           "caption": "Детёныш: рысёнок",
           "audioText": "Дет+ёныш: рыс+ёнок.",
-          "audioBase": "Детёныш: рысёнок."
+          "audioBase": "Детёныш: рысёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1197,7 +1279,8 @@
           "stress": "з+аяц",
           "caption": "Самец: заяц",
           "audioText": "Сам+ец: з+аяц.",
-          "audioBase": "Самец: заяц."
+          "audioBase": "Самец: заяц.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1207,7 +1290,8 @@
           "stress": "зайч+иха",
           "caption": "Самка: зайчиха",
           "audioText": "С+амка: зайч+иха.",
-          "audioBase": "Самка: зайчиха."
+          "audioBase": "Самка: зайчиха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1217,7 +1301,8 @@
           "stress": "зайч+онок",
           "caption": "Детёныш: зайчонок",
           "audioText": "Дет+ёныш: зайч+онок.",
-          "audioBase": "Детёныш: зайчонок."
+          "audioBase": "Детёныш: зайчонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1238,7 +1323,8 @@
           "stress": "ёж",
           "caption": "Самец: ёж",
           "audioText": "Сам+ец: ёж.",
-          "audioBase": "Самец: ёж."
+          "audioBase": "Самец: ёж.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1248,7 +1334,8 @@
           "stress": "еж+иха",
           "caption": "Самка: ежиха",
           "audioText": "С+амка: еж+иха.",
-          "audioBase": "Самка: ежиха."
+          "audioBase": "Самка: ежиха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1258,7 +1345,8 @@
           "stress": "еж+онок",
           "caption": "Детёныш: ежонок",
           "audioText": "Дет+ёныш: еж+онок.",
-          "audioBase": "Детёныш: ежонок."
+          "audioBase": "Детёныш: ежонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1277,9 +1365,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец белки",
           "stress": "сам+ец б+елки",
-          "caption": "Самец: самец белки",
-          "audioText": "Сам+ец: сам+ец б+елки.",
-          "audioBase": "Самец: самец белки."
+          "caption": "Самец белки",
+          "audioText": "Сам+ец б+елки.",
+          "audioBase": "Самец белки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -1287,9 +1376,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка белки",
           "stress": "с+амка б+елки",
-          "caption": "Самка: самка белки",
-          "audioText": "С+амка: с+амка б+елки.",
-          "audioBase": "Самка: самка белки."
+          "caption": "Самка белки",
+          "audioText": "С+амка б+елки.",
+          "audioBase": "Самка белки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1299,7 +1389,8 @@
           "stress": "бельч+онок",
           "caption": "Детёныш: бельчонок",
           "audioText": "Дет+ёныш: бельч+онок.",
-          "audioBase": "Детёныш: бельчонок."
+          "audioBase": "Детёныш: бельчонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1320,7 +1411,8 @@
           "stress": "лось",
           "caption": "Самец: лось",
           "audioText": "Сам+ец: лось.",
-          "audioBase": "Самец: лось."
+          "audioBase": "Самец: лось.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1330,7 +1422,8 @@
           "stress": "лос+иха",
           "caption": "Самка: лосиха",
           "audioText": "С+амка: лос+иха.",
-          "audioBase": "Самка: лосиха."
+          "audioBase": "Самка: лосиха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1340,7 +1433,8 @@
           "stress": "лос+ёнок",
           "caption": "Детёныш: лосёнок",
           "audioText": "Дет+ёныш: лос+ёнок.",
-          "audioBase": "Детёныш: лосёнок."
+          "audioBase": "Детёныш: лосёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1361,7 +1455,8 @@
           "stress": "ол+ень",
           "caption": "Самец: олень",
           "audioText": "Сам+ец: ол+ень.",
-          "audioBase": "Самец: олень."
+          "audioBase": "Самец: олень.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1371,7 +1466,8 @@
           "stress": "олен+иха",
           "caption": "Самка: олениха",
           "audioText": "С+амка: олен+иха.",
-          "audioBase": "Самка: олениха."
+          "audioBase": "Самка: олениха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -1381,7 +1477,8 @@
           "stress": "олен+ёнок",
           "caption": "Детёныш: оленёнок",
           "audioText": "Дет+ёныш: олен+ёнок.",
-          "audioBase": "Детёныш: оленёнок."
+          "audioBase": "Детёныш: оленёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1400,9 +1497,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец косули",
           "stress": "сам+ец кос+ули",
-          "caption": "Самец: самец косули",
-          "audioText": "Сам+ец: сам+ец кос+ули.",
-          "audioBase": "Самец: самец косули."
+          "caption": "Самец косули",
+          "audioText": "Сам+ец кос+ули.",
+          "audioBase": "Самец косули.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -1410,9 +1508,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка косули",
           "stress": "с+амка кос+ули",
-          "caption": "Самка: самка косули",
-          "audioText": "С+амка: с+амка кос+ули.",
-          "audioBase": "Самка: самка косули."
+          "caption": "Самка косули",
+          "audioText": "С+амка кос+ули.",
+          "audioBase": "Самка косули.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1422,7 +1521,8 @@
           "stress": "козл+ёнок",
           "caption": "Детёныш: козлёнок",
           "audioText": "Дет+ёныш: козл+ёнок.",
-          "audioBase": "Детёныш: козлёнок."
+          "audioBase": "Детёныш: козлёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1443,7 +1543,8 @@
           "stress": "каб+ан",
           "caption": "Самец: кабан",
           "audioText": "Сам+ец: каб+ан.",
-          "audioBase": "Самец: кабан."
+          "audioBase": "Самец: кабан.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1451,9 +1552,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка кабана",
           "stress": "с+амка кабан+а",
-          "caption": "Самка: самка кабана",
-          "audioText": "С+амка: с+амка кабан+а.",
-          "audioBase": "Самка: самка кабана."
+          "caption": "Самка кабана",
+          "audioText": "С+амка кабан+а.",
+          "audioBase": "Самка кабана.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1463,7 +1565,8 @@
           "stress": "порос+ёнок",
           "caption": "Детёныш: поросёнок",
           "audioText": "Дет+ёныш: порос+ёнок.",
-          "audioBase": "Детёныш: поросёнок."
+          "audioBase": "Детёныш: поросёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1484,7 +1587,8 @@
           "stress": "бобр",
           "caption": "Самец: бобр",
           "audioText": "Сам+ец: бобр.",
-          "audioBase": "Самец: бобр."
+          "audioBase": "Самец: бобр.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1492,9 +1596,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка бобра",
           "stress": "с+амка бобр+а",
-          "caption": "Самка: самка бобра",
-          "audioText": "С+амка: с+амка бобр+а.",
-          "audioBase": "Самка: самка бобра."
+          "caption": "Самка бобра",
+          "audioText": "С+амка бобр+а.",
+          "audioBase": "Самка бобра.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1504,7 +1609,8 @@
           "stress": "бобр+ёнок",
           "caption": "Детёныш: бобрёнок",
           "audioText": "Дет+ёныш: бобр+ёнок.",
-          "audioBase": "Детёныш: бобрёнок."
+          "audioBase": "Детёныш: бобрёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1525,7 +1631,8 @@
           "stress": "барс+ук",
           "caption": "Самец: барсук",
           "audioText": "Сам+ец: барс+ук.",
-          "audioBase": "Самец: барсук."
+          "audioBase": "Самец: барсук.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1533,9 +1640,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка барсука",
           "stress": "с+амка барсук+а",
-          "caption": "Самка: самка барсука",
-          "audioText": "С+амка: с+амка барсук+а.",
-          "audioBase": "Самка: самка барсука."
+          "caption": "Самка барсука",
+          "audioText": "С+амка барсук+а.",
+          "audioBase": "Самка барсука.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1545,7 +1653,8 @@
           "stress": "барсуч+онок",
           "caption": "Детёныш: барсучонок",
           "audioText": "Дет+ёныш: барсуч+онок.",
-          "audioBase": "Детёныш: барсучонок."
+          "audioBase": "Детёныш: барсучонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1566,7 +1675,8 @@
           "stress": "с+оболь",
           "caption": "Самец: соболь",
           "audioText": "Сам+ец: с+оболь.",
-          "audioBase": "Самец: соболь."
+          "audioBase": "Самец: соболь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1574,9 +1684,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка соболя",
           "stress": "с+амка с+оболя",
-          "caption": "Самка: самка соболя",
-          "audioText": "С+амка: с+амка с+оболя.",
-          "audioBase": "Самка: самка соболя."
+          "caption": "Самка соболя",
+          "audioText": "С+амка с+оболя.",
+          "audioBase": "Самка соболя.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1586,7 +1697,8 @@
           "stress": "собол+ёнок",
           "caption": "Детёныш: соболёнок",
           "audioText": "Дет+ёныш: собол+ёнок.",
-          "audioBase": "Детёныш: соболёнок."
+          "audioBase": "Детёныш: соболёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1605,9 +1717,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец куницы",
           "stress": "сам+ец кун+ицы",
-          "caption": "Самец: самец куницы",
-          "audioText": "Сам+ец: сам+ец кун+ицы.",
-          "audioBase": "Самец: самец куницы."
+          "caption": "Самец куницы",
+          "audioText": "Сам+ец кун+ицы.",
+          "audioBase": "Самец куницы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -1615,9 +1728,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка куницы",
           "stress": "с+амка кун+ицы",
-          "caption": "Самка: самка куницы",
-          "audioText": "С+амка: с+амка кун+ицы.",
-          "audioBase": "Самка: самка куницы."
+          "caption": "Самка куницы",
+          "audioText": "С+амка кун+ицы.",
+          "audioBase": "Самка куницы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1625,9 +1739,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш куницы",
           "stress": "дет+ёныш кун+ицы",
-          "caption": "Детёныш: детёныш куницы",
-          "audioText": "Дет+ёныш: дет+ёныш кун+ицы.",
-          "audioBase": "Детёныш: детёныш куницы."
+          "caption": "Детёныш куницы",
+          "audioText": "Дет+ёныш кун+ицы.",
+          "audioBase": "Детёныш куницы.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1646,9 +1761,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец выдры",
           "stress": "сам+ец в+ыдры",
-          "caption": "Самец: самец выдры",
-          "audioText": "Сам+ец: сам+ец в+ыдры.",
-          "audioBase": "Самец: самец выдры."
+          "caption": "Самец выдры",
+          "audioText": "Сам+ец в+ыдры.",
+          "audioBase": "Самец выдры.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -1656,9 +1772,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка выдры",
           "stress": "с+амка в+ыдры",
-          "caption": "Самка: самка выдры",
-          "audioText": "С+амка: с+амка в+ыдры.",
-          "audioBase": "Самка: самка выдры."
+          "caption": "Самка выдры",
+          "audioText": "С+амка в+ыдры.",
+          "audioBase": "Самка выдры.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1668,7 +1785,8 @@
           "stress": "выдр+ёнок",
           "caption": "Детёныш: выдрёнок",
           "audioText": "Дет+ёныш: выдр+ёнок.",
-          "audioBase": "Детёныш: выдрёнок."
+          "audioBase": "Детёныш: выдрёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1689,7 +1807,8 @@
           "stress": "пес+ец",
           "caption": "Самец: песец",
           "audioText": "Сам+ец: пес+ец.",
-          "audioBase": "Самец: песец."
+          "audioBase": "Самец: песец.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1697,9 +1816,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка песца",
           "stress": "с+амка песц+а",
-          "caption": "Самка: самка песца",
-          "audioText": "С+амка: с+амка песц+а.",
-          "audioBase": "Самка: самка песца."
+          "caption": "Самка песца",
+          "audioText": "С+амка песц+а.",
+          "audioBase": "Самка песца.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1707,9 +1827,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш песца",
           "stress": "дет+ёныш песц+а",
-          "caption": "Детёныш: детёныш песца",
-          "audioText": "Дет+ёныш: дет+ёныш песц+а.",
-          "audioBase": "Детёныш: детёныш песца."
+          "caption": "Детёныш песца",
+          "audioText": "Дет+ёныш песц+а.",
+          "audioBase": "Детёныш песца.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1730,7 +1851,8 @@
           "stress": "ен+от",
           "caption": "Самец: енот",
           "audioText": "Сам+ец: ен+от.",
-          "audioBase": "Самец: енот."
+          "audioBase": "Самец: енот.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1738,9 +1860,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка енота",
           "stress": "с+амка ен+ота",
-          "caption": "Самка: самка енота",
-          "audioText": "С+амка: с+амка ен+ота.",
-          "audioBase": "Самка: самка енота."
+          "caption": "Самка енота",
+          "audioText": "С+амка ен+ота.",
+          "audioBase": "Самка енота.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1748,9 +1871,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш енота",
           "stress": "дет+ёныш ен+ота",
-          "caption": "Детёныш: детёныш енота",
-          "audioText": "Дет+ёныш: дет+ёныш ен+ота.",
-          "audioBase": "Детёныш: детёныш енота."
+          "caption": "Детёныш енота",
+          "audioText": "Дет+ёныш ен+ота.",
+          "audioBase": "Детёныш енота.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1771,7 +1895,8 @@
           "stress": "крот",
           "caption": "Самец: крот",
           "audioText": "Сам+ец: крот.",
-          "audioBase": "Самец: крот."
+          "audioBase": "Самец: крот.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1779,9 +1904,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка крота",
           "stress": "с+амка крот+а",
-          "caption": "Самка: самка крота",
-          "audioText": "С+амка: с+амка крот+а.",
-          "audioBase": "Самка: самка крота."
+          "caption": "Самка крота",
+          "audioText": "С+амка крот+а.",
+          "audioBase": "Самка крота.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1789,9 +1915,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш крота",
           "stress": "дет+ёныш крот+а",
-          "caption": "Детёныш: детёныш крота",
-          "audioText": "Дет+ёныш: дет+ёныш крот+а.",
-          "audioBase": "Детёныш: детёныш крота."
+          "caption": "Детёныш крота",
+          "audioText": "Дет+ёныш крот+а.",
+          "audioBase": "Детёныш крота.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1812,7 +1939,8 @@
           "stress": "сур+ок",
           "caption": "Самец: сурок",
           "audioText": "Сам+ец: сур+ок.",
-          "audioBase": "Самец: сурок."
+          "audioBase": "Самец: сурок.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1820,9 +1948,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка сурка",
           "stress": "с+амка сурк+а",
-          "caption": "Самка: самка сурка",
-          "audioText": "С+амка: с+амка сурк+а.",
-          "audioBase": "Самка: самка сурка."
+          "caption": "Самка сурка",
+          "audioText": "С+амка сурк+а.",
+          "audioBase": "Самка сурка.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1830,9 +1959,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш сурка",
           "stress": "дет+ёныш сурк+а",
-          "caption": "Детёныш: детёныш сурка",
-          "audioText": "Дет+ёныш: дет+ёныш сурк+а.",
-          "audioBase": "Детёныш: детёныш сурка."
+          "caption": "Детёныш сурка",
+          "audioText": "Дет+ёныш сурк+а.",
+          "audioBase": "Детёныш сурка.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1853,7 +1983,8 @@
           "stress": "с+услик",
           "caption": "Самец: суслик",
           "audioText": "Сам+ец: с+услик.",
-          "audioBase": "Самец: суслик."
+          "audioBase": "Самец: суслик.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1861,9 +1992,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка суслика",
           "stress": "с+амка с+услика",
-          "caption": "Самка: самка суслика",
-          "audioText": "С+амка: с+амка с+услика.",
-          "audioBase": "Самка: самка суслика."
+          "caption": "Самка суслика",
+          "audioText": "С+амка с+услика.",
+          "audioBase": "Самка суслика.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1871,9 +2003,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш суслика",
           "stress": "дет+ёныш с+услика",
-          "caption": "Детёныш: детёныш суслика",
-          "audioText": "Дет+ёныш: дет+ёныш с+услика.",
-          "audioBase": "Детёныш: детёныш суслика."
+          "caption": "Детёныш суслика",
+          "audioText": "Дет+ёныш с+услика.",
+          "audioBase": "Детёныш суслика.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1894,7 +2027,8 @@
           "stress": "бурунд+ук",
           "caption": "Самец: бурундук",
           "audioText": "Сам+ец: бурунд+ук.",
-          "audioBase": "Самец: бурундук."
+          "audioBase": "Самец: бурундук.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1902,9 +2036,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка бурундука",
           "stress": "с+амка бурундук+а",
-          "caption": "Самка: самка бурундука",
-          "audioText": "С+амка: с+амка бурундук+а.",
-          "audioBase": "Самка: самка бурундука."
+          "caption": "Самка бурундука",
+          "audioText": "С+амка бурундук+а.",
+          "audioBase": "Самка бурундука.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1914,7 +2049,8 @@
           "stress": "бурундуч+онок",
           "caption": "Детёныш: бурундучонок",
           "audioText": "Дет+ёныш: бурундуч+онок.",
-          "audioBase": "Детёныш: бурундучонок."
+          "audioBase": "Детёныш: бурундучонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -1935,7 +2071,8 @@
           "stress": "дикобр+аз",
           "caption": "Самец: дикобраз",
           "audioText": "Сам+ец: дикобр+аз.",
-          "audioBase": "Самец: дикобраз."
+          "audioBase": "Самец: дикобраз.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -1943,9 +2080,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка дикобраза",
           "stress": "с+амка дикобр+аза",
-          "caption": "Самка: самка дикобраза",
-          "audioText": "С+амка: с+амка дикобр+аза.",
-          "audioBase": "Самка: самка дикобраза."
+          "caption": "Самка дикобраза",
+          "audioText": "С+амка дикобр+аза.",
+          "audioBase": "Самка дикобраза.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1953,9 +2091,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш дикобраза",
           "stress": "дет+ёныш дикобр+аза",
-          "caption": "Детёныш: детёныш дикобраза",
-          "audioText": "Дет+ёныш: дет+ёныш дикобр+аза.",
-          "audioBase": "Детёныш: детёныш дикобраза."
+          "caption": "Детёныш дикобраза",
+          "audioText": "Дет+ёныш дикобр+аза.",
+          "audioBase": "Детёныш дикобраза.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -1974,9 +2113,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец летучей мыши",
           "stress": "сам+ец лет+учей м+ыши",
-          "caption": "Самец: самец летучей мыши",
-          "audioText": "Сам+ец: сам+ец лет+учей м+ыши.",
-          "audioBase": "Самец: самец летучей мыши."
+          "caption": "Самец летучей мыши",
+          "audioText": "Сам+ец лет+учей м+ыши.",
+          "audioBase": "Самец летучей мыши.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -1984,9 +2124,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка летучей мыши",
           "stress": "с+амка лет+учей м+ыши",
-          "caption": "Самка: самка летучей мыши",
-          "audioText": "С+амка: с+амка лет+учей м+ыши.",
-          "audioBase": "Самка: самка летучей мыши."
+          "caption": "Самка летучей мыши",
+          "audioText": "С+амка лет+учей м+ыши.",
+          "audioBase": "Самка летучей мыши.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -1994,9 +2135,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш летучей мыши",
           "stress": "дет+ёныш лет+учей м+ыши",
-          "caption": "Детёныш: детёныш летучей мыши",
-          "audioText": "Дет+ёныш: дет+ёныш лет+учей м+ыши.",
-          "audioBase": "Детёныш: детёныш летучей мыши."
+          "caption": "Детёныш летучей мыши",
+          "audioText": "Дет+ёныш лет+учей м+ыши.",
+          "audioBase": "Детёныш летучей мыши.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2017,7 +2159,8 @@
           "stress": "л+ев",
           "caption": "Самец: лев",
           "audioText": "Сам+ец: л+ев.",
-          "audioBase": "Самец: лев."
+          "audioBase": "Самец: лев.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2027,7 +2170,8 @@
           "stress": "льв+ица",
           "caption": "Самка: львица",
           "audioText": "С+амка: льв+ица.",
-          "audioBase": "Самка: львица."
+          "audioBase": "Самка: львица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2037,7 +2181,8 @@
           "stress": "льв+ёнок",
           "caption": "Детёныш: львёнок",
           "audioText": "Дет+ёныш: льв+ёнок.",
-          "audioBase": "Детёныш: львёнок."
+          "audioBase": "Детёныш: львёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2058,7 +2203,8 @@
           "stress": "тигр",
           "caption": "Самец: тигр",
           "audioText": "Сам+ец: тигр.",
-          "audioBase": "Самец: тигр."
+          "audioBase": "Самец: тигр.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2068,7 +2214,8 @@
           "stress": "тигр+ица",
           "caption": "Самка: тигрица",
           "audioText": "С+амка: тигр+ица.",
-          "audioBase": "Самка: тигрица."
+          "audioBase": "Самка: тигрица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2078,7 +2225,8 @@
           "stress": "тигр+ёнок",
           "caption": "Детёныш: тигрёнок",
           "audioText": "Дет+ёныш: тигр+ёнок.",
-          "audioBase": "Детёныш: тигрёнок."
+          "audioBase": "Детёныш: тигрёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2099,7 +2247,8 @@
           "stress": "леоп+ард",
           "caption": "Самец: леопард",
           "audioText": "Сам+ец: леоп+ард.",
-          "audioBase": "Самец: леопард."
+          "audioBase": "Самец: леопард.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2107,9 +2256,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка леопарда",
           "stress": "с+амка леоп+арда",
-          "caption": "Самка: самка леопарда",
-          "audioText": "С+амка: с+амка леоп+арда.",
-          "audioBase": "Самка: самка леопарда."
+          "caption": "Самка леопарда",
+          "audioText": "С+амка леоп+арда.",
+          "audioBase": "Самка леопарда.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2117,9 +2267,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш леопарда",
           "stress": "дет+ёныш леоп+арда",
-          "caption": "Детёныш: детёныш леопарда",
-          "audioText": "Дет+ёныш: дет+ёныш леоп+арда.",
-          "audioBase": "Детёныш: детёныш леопарда."
+          "caption": "Детёныш леопарда",
+          "audioText": "Дет+ёныш леоп+арда.",
+          "audioBase": "Детёныш леопарда.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2140,7 +2291,8 @@
           "stress": "геп+ард",
           "caption": "Самец: гепард",
           "audioText": "Сам+ец: геп+ард.",
-          "audioBase": "Самец: гепард."
+          "audioBase": "Самец: гепард.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2148,9 +2300,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка гепарда",
           "stress": "с+амка геп+арда",
-          "caption": "Самка: самка гепарда",
-          "audioText": "С+амка: с+амка геп+арда.",
-          "audioBase": "Самка: самка гепарда."
+          "caption": "Самка гепарда",
+          "audioText": "С+амка геп+арда.",
+          "audioBase": "Самка гепарда.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2158,9 +2311,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш гепарда",
           "stress": "дет+ёныш геп+арда",
-          "caption": "Детёныш: детёныш гепарда",
-          "audioText": "Дет+ёныш: дет+ёныш геп+арда.",
-          "audioBase": "Детёныш: детёныш гепарда."
+          "caption": "Детёныш гепарда",
+          "audioText": "Дет+ёныш геп+арда.",
+          "audioBase": "Детёныш гепарда.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2179,9 +2333,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец пумы",
           "stress": "сам+ец п+умы",
-          "caption": "Самец: самец пумы",
-          "audioText": "Сам+ец: сам+ец п+умы.",
-          "audioBase": "Самец: самец пумы."
+          "caption": "Самец пумы",
+          "audioText": "Сам+ец п+умы.",
+          "audioBase": "Самец пумы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -2189,9 +2344,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка пумы",
           "stress": "с+амка п+умы",
-          "caption": "Самка: самка пумы",
-          "audioText": "С+амка: с+амка п+умы.",
-          "audioBase": "Самка: самка пумы."
+          "caption": "Самка пумы",
+          "audioText": "С+амка п+умы.",
+          "audioBase": "Самка пумы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2199,9 +2355,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш пумы",
           "stress": "дет+ёныш п+умы",
-          "caption": "Детёныш: детёныш пумы",
-          "audioText": "Дет+ёныш: дет+ёныш п+умы.",
-          "audioBase": "Детёныш: детёныш пумы."
+          "caption": "Детёныш пумы",
+          "audioText": "Дет+ёныш п+умы.",
+          "audioBase": "Детёныш пумы.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2222,7 +2379,8 @@
           "stress": "шак+ал",
           "caption": "Самец: шакал",
           "audioText": "Сам+ец: шак+ал.",
-          "audioBase": "Самец: шакал."
+          "audioBase": "Самец: шакал.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2230,9 +2388,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка шакала",
           "stress": "с+амка шакал+а",
-          "caption": "Самка: самка шакала",
-          "audioText": "С+амка: с+амка шакал+а.",
-          "audioBase": "Самка: самка шакала."
+          "caption": "Самка шакала",
+          "audioText": "С+амка шакал+а.",
+          "audioBase": "Самка шакала.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2240,9 +2399,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш шакала",
           "stress": "дет+ёныш шакал+а",
-          "caption": "Детёныш: детёныш шакала",
-          "audioText": "Дет+ёныш: дет+ёныш шакал+а.",
-          "audioBase": "Детёныш: детёныш шакала."
+          "caption": "Детёныш шакала",
+          "audioText": "Дет+ёныш шакал+а.",
+          "audioBase": "Детёныш шакала.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2261,9 +2421,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец гиены",
           "stress": "сам+ец ги+ены",
-          "caption": "Самец: самец гиены",
-          "audioText": "Сам+ец: сам+ец ги+ены.",
-          "audioBase": "Самец: самец гиены."
+          "caption": "Самец гиены",
+          "audioText": "Сам+ец ги+ены.",
+          "audioBase": "Самец гиены.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -2271,9 +2432,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка гиены",
           "stress": "с+амка ги+ены",
-          "caption": "Самка: самка гиены",
-          "audioText": "С+амка: с+амка ги+ены.",
-          "audioBase": "Самка: самка гиены."
+          "caption": "Самка гиены",
+          "audioText": "С+амка ги+ены.",
+          "audioBase": "Самка гиены.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2281,9 +2443,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш гиены",
           "stress": "дет+ёныш ги+ены",
-          "caption": "Детёныш: детёныш гиены",
-          "audioText": "Дет+ёныш: дет+ёныш ги+ены.",
-          "audioBase": "Детёныш: детёныш гиены."
+          "caption": "Детёныш гиены",
+          "audioText": "Дет+ёныш ги+ены.",
+          "audioBase": "Детёныш гиены.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2304,7 +2467,8 @@
           "stress": "слон",
           "caption": "Самец: слон",
           "audioText": "Сам+ец: слон.",
-          "audioBase": "Самец: слон."
+          "audioBase": "Самец: слон.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2314,7 +2478,8 @@
           "stress": "слон+иха",
           "caption": "Самка: слониха",
           "audioText": "С+амка: слон+иха.",
-          "audioBase": "Самка: слониха."
+          "audioBase": "Самка: слониха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2324,7 +2489,8 @@
           "stress": "слон+ёнок",
           "caption": "Детёныш: слонёнок",
           "audioText": "Дет+ёныш: слон+ёнок.",
-          "audioBase": "Детёныш: слонёнок."
+          "audioBase": "Детёныш: слонёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2345,7 +2511,8 @@
           "stress": "носор+ог",
           "caption": "Самец: носорог",
           "audioText": "Сам+ец: носор+ог.",
-          "audioBase": "Самец: носорог."
+          "audioBase": "Самец: носорог.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2353,9 +2520,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка носорога",
           "stress": "с+амка носор+ога",
-          "caption": "Самка: самка носорога",
-          "audioText": "С+амка: с+амка носор+ога.",
-          "audioBase": "Самка: самка носорога."
+          "caption": "Самка носорога",
+          "audioText": "С+амка носор+ога.",
+          "audioBase": "Самка носорога.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2363,9 +2531,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш носорога",
           "stress": "дет+ёныш носор+ога",
-          "caption": "Детёныш: детёныш носорога",
-          "audioText": "Дет+ёныш: дет+ёныш носор+ога.",
-          "audioBase": "Детёныш: детёныш носорога."
+          "caption": "Детёныш носорога",
+          "audioText": "Дет+ёныш носор+ога.",
+          "audioBase": "Детёныш носорога.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2386,7 +2555,8 @@
           "stress": "бегем+от",
           "caption": "Самец: бегемот",
           "audioText": "Сам+ец: бегем+от.",
-          "audioBase": "Самец: бегемот."
+          "audioBase": "Самец: бегемот.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2394,9 +2564,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка бегемота",
           "stress": "с+амка бегем+ота",
-          "caption": "Самка: самка бегемота",
-          "audioText": "С+амка: с+амка бегем+ота.",
-          "audioBase": "Самка: самка бегемота."
+          "caption": "Самка бегемота",
+          "audioText": "С+амка бегем+ота.",
+          "audioBase": "Самка бегемота.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2404,9 +2575,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш бегемота",
           "stress": "дет+ёныш бегем+ота",
-          "caption": "Детёныш: детёныш бегемота",
-          "audioText": "Дет+ёныш: дет+ёныш бегем+ота.",
-          "audioBase": "Детёныш: детёныш бегемота."
+          "caption": "Детёныш бегемота",
+          "audioText": "Дет+ёныш бегем+ота.",
+          "audioBase": "Детёныш бегемота.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": [
@@ -2432,7 +2604,8 @@
           "stress": "жир+аф",
           "caption": "Самец: жираф",
           "audioText": "Сам+ец: жир+аф.",
-          "audioBase": "Самец: жираф."
+          "audioBase": "Самец: жираф.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2440,9 +2613,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка жирафа",
           "stress": "с+амка жир+афа",
-          "caption": "Самка: самка жирафа",
-          "audioText": "С+амка: с+амка жир+афа.",
-          "audioBase": "Самка: самка жирафа."
+          "caption": "Самка жирафа",
+          "audioText": "С+амка жир+афа.",
+          "audioBase": "Самка жирафа.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2452,7 +2626,8 @@
           "stress": "жираф+ёнок",
           "caption": "Детёныш: жирафёнок",
           "audioText": "Дет+ёныш: жираф+ёнок.",
-          "audioBase": "Детёныш: жирафёнок."
+          "audioBase": "Детёныш: жирафёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2471,9 +2646,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец зебры",
           "stress": "сам+ец з+ебры",
-          "caption": "Самец: самец зебры",
-          "audioText": "Сам+ец: сам+ец з+ебры.",
-          "audioBase": "Самец: самец зебры."
+          "caption": "Самец зебры",
+          "audioText": "Сам+ец з+ебры.",
+          "audioBase": "Самец зебры.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -2481,9 +2657,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка зебры",
           "stress": "с+амка з+ебры",
-          "caption": "Самка: самка зебры",
-          "audioText": "С+амка: с+амка з+ебры.",
-          "audioBase": "Самка: самка зебры."
+          "caption": "Самка зебры",
+          "audioText": "С+амка з+ебры.",
+          "audioBase": "Самка зебры.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2493,7 +2670,8 @@
           "stress": "жереб+ёнок",
           "caption": "Детёныш: жеребёнок",
           "audioText": "Дет+ёныш: жереб+ёнок.",
-          "audioBase": "Детёныш: жеребёнок."
+          "audioBase": "Детёныш: жеребёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2514,7 +2692,8 @@
           "stress": "кенгур+у",
           "caption": "Самец: кенгуру",
           "audioText": "Сам+ец: кенгур+у.",
-          "audioBase": "Самец: кенгуру."
+          "audioBase": "Самец: кенгуру.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2522,9 +2701,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка кенгуру",
           "stress": "с+амка кенгур+у",
-          "caption": "Самка: самка кенгуру",
-          "audioText": "С+амка: с+амка кенгур+у.",
-          "audioBase": "Самка: самка кенгуру."
+          "caption": "Самка кенгуру",
+          "audioText": "С+амка кенгур+у.",
+          "audioBase": "Самка кенгуру.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2534,7 +2714,8 @@
           "stress": "кенгур+ёнок",
           "caption": "Детёныш: кенгурёнок",
           "audioText": "Дет+ёныш: кенгур+ёнок.",
-          "audioBase": "Детёныш: кенгурёнок."
+          "audioBase": "Детёныш: кенгурёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2553,9 +2734,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец коалы",
           "stress": "сам+ец ко+алы",
-          "caption": "Самец: самец коалы",
-          "audioText": "Сам+ец: сам+ец ко+алы.",
-          "audioBase": "Самец: самец коалы."
+          "caption": "Самец коалы",
+          "audioText": "Сам+ец ко+алы.",
+          "audioBase": "Самец коалы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -2563,9 +2745,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка коалы",
           "stress": "с+амка ко+алы",
-          "caption": "Самка: самка коалы",
-          "audioText": "С+амка: с+амка ко+алы.",
-          "audioBase": "Самка: самка коалы."
+          "caption": "Самка коалы",
+          "audioText": "С+амка ко+алы.",
+          "audioBase": "Самка коалы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2573,9 +2756,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш коалы",
           "stress": "дет+ёныш ко+алы",
-          "caption": "Детёныш: детёныш коалы",
-          "audioText": "Дет+ёныш: дет+ёныш ко+алы.",
-          "audioBase": "Детёныш: детёныш коалы."
+          "caption": "Детёныш коалы",
+          "audioText": "Дет+ёныш ко+алы.",
+          "audioBase": "Детёныш коалы.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2594,9 +2778,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец обезьяны",
           "stress": "сам+ец обезь+яны",
-          "caption": "Самец: самец обезьяны",
-          "audioText": "Сам+ец: сам+ец обезь+яны.",
-          "audioBase": "Самец: самец обезьяны."
+          "caption": "Самец обезьяны",
+          "audioText": "Сам+ец обезь+яны.",
+          "audioBase": "Самец обезьяны.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -2604,9 +2789,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка обезьяны",
           "stress": "с+амка обезь+яны",
-          "caption": "Самка: самка обезьяны",
-          "audioText": "С+амка: с+амка обезь+яны.",
-          "audioBase": "Самка: самка обезьяны."
+          "caption": "Самка обезьяны",
+          "audioText": "С+амка обезь+яны.",
+          "audioBase": "Самка обезьяны.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2614,9 +2800,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш обезьяны",
           "stress": "дет+ёныш обезь+яны",
-          "caption": "Детёныш: детёныш обезьяны",
-          "audioText": "Дет+ёныш: дет+ёныш обезь+яны.",
-          "audioBase": "Детёныш: детёныш обезьяны."
+          "caption": "Детёныш обезьяны",
+          "audioText": "Дет+ёныш обезь+яны.",
+          "audioBase": "Детёныш обезьяны.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": [
@@ -2640,9 +2827,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец панды",
           "stress": "сам+ец п+анды",
-          "caption": "Самец: самец панды",
-          "audioText": "Сам+ец: сам+ец п+анды.",
-          "audioBase": "Самец: самец панды."
+          "caption": "Самец панды",
+          "audioText": "Сам+ец п+анды.",
+          "audioBase": "Самец панды.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -2650,9 +2838,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка панды",
           "stress": "с+амка п+анды",
-          "caption": "Самка: самка панды",
-          "audioText": "С+амка: с+амка п+анды.",
-          "audioBase": "Самка: самка панды."
+          "caption": "Самка панды",
+          "audioText": "С+амка п+анды.",
+          "audioBase": "Самка панды.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2660,9 +2849,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш панды",
           "stress": "дет+ёныш п+анды",
-          "caption": "Детёныш: детёныш панды",
-          "audioText": "Дет+ёныш: дет+ёныш п+анды.",
-          "audioBase": "Детёныш: детёныш панды."
+          "caption": "Детёныш панды",
+          "audioText": "Дет+ёныш п+анды.",
+          "audioBase": "Детёныш панды.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2683,7 +2873,8 @@
           "stress": "сайг+ак",
           "caption": "Самец: сайгак",
           "audioText": "Сам+ец: сайг+ак.",
-          "audioBase": "Самец: сайгак."
+          "audioBase": "Самец: сайгак.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2691,9 +2882,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка сайгака",
           "stress": "с+амка сайг+ака",
-          "caption": "Самка: самка сайгака",
-          "audioText": "С+амка: с+амка сайг+ака.",
-          "audioBase": "Самка: самка сайгака."
+          "caption": "Самка сайгака",
+          "audioText": "С+амка сайг+ака.",
+          "audioBase": "Самка сайгака.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2703,7 +2895,8 @@
           "stress": "сайгач+онок",
           "caption": "Детёныш: сайгачонок",
           "audioText": "Дет+ёныш: сайгач+онок.",
-          "audioBase": "Детёныш: сайгачонок."
+          "audioBase": "Детёныш: сайгачонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2724,7 +2917,8 @@
           "stress": "зубр",
           "caption": "Самец: зубр",
           "audioText": "Сам+ец: зубр.",
-          "audioBase": "Самец: зубр."
+          "audioBase": "Самец: зубр.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2732,9 +2926,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка зубра",
           "stress": "с+амка з+убра",
-          "caption": "Самка: самка зубра",
-          "audioText": "С+амка: с+амка з+убра.",
-          "audioBase": "Самка: самка зубра."
+          "caption": "Самка зубра",
+          "audioText": "С+амка з+убра.",
+          "audioBase": "Самка зубра.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2742,9 +2937,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш зубра",
           "stress": "дет+ёныш з+убра",
-          "caption": "Детёныш: детёныш зубра",
-          "audioText": "Дет+ёныш: дет+ёныш з+убра.",
-          "audioBase": "Детёныш: детёныш зубра."
+          "caption": "Детёныш зубра",
+          "audioText": "Дет+ёныш з+убра.",
+          "audioBase": "Детёныш зубра.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2765,7 +2961,8 @@
           "stress": "биз+он",
           "caption": "Самец: бизон",
           "audioText": "Сам+ец: биз+он.",
-          "audioBase": "Самец: бизон."
+          "audioBase": "Самец: бизон.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2773,9 +2970,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка бизона",
           "stress": "с+амка биз+она",
-          "caption": "Самка: самка бизона",
-          "audioText": "С+амка: с+амка биз+она.",
-          "audioBase": "Самка: самка бизона."
+          "caption": "Самка бизона",
+          "audioText": "С+амка биз+она.",
+          "audioBase": "Самка бизона.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -2783,9 +2981,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш бизона",
           "stress": "дет+ёныш биз+она",
-          "caption": "Детёныш: детёныш бизона",
-          "audioText": "Дет+ёныш: дет+ёныш биз+она.",
-          "audioBase": "Детёныш: детёныш бизона."
+          "caption": "Детёныш бизона",
+          "audioText": "Дет+ёныш биз+она.",
+          "audioBase": "Детёныш бизона.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -2806,7 +3005,8 @@
           "stress": "пет+ух",
           "caption": "Самец: петух",
           "audioText": "Сам+ец: пет+ух.",
-          "audioBase": "Самец: петух."
+          "audioBase": "Самец: петух.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2816,7 +3016,8 @@
           "stress": "к+урица",
           "caption": "Самка: курица",
           "audioText": "С+амка: к+урица.",
-          "audioBase": "Самка: курица."
+          "audioBase": "Самка: курица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2826,7 +3027,8 @@
           "stress": "цыпл+ёнок",
           "caption": "Детёныш: цыплёнок",
           "audioText": "Дет+ёныш: цыпл+ёнок.",
-          "audioBase": "Детёныш: цыплёнок."
+          "audioBase": "Детёныш: цыплёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2847,7 +3049,8 @@
           "stress": "с+елезень",
           "caption": "Самец: селезень",
           "audioText": "Сам+ец: с+елезень.",
-          "audioBase": "Самец: селезень."
+          "audioBase": "Самец: селезень.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2857,7 +3060,8 @@
           "stress": "+утка",
           "caption": "Самка: утка",
           "audioText": "С+амка: +утка.",
-          "audioBase": "Самка: утка."
+          "audioBase": "Самка: утка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2867,7 +3071,8 @@
           "stress": "+утёнок",
           "caption": "Детёныш: утёнок",
           "audioText": "Дет+ёныш: +утёнок.",
-          "audioBase": "Детёныш: утёнок."
+          "audioBase": "Детёныш: утёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2888,7 +3093,8 @@
           "stress": "гусь",
           "caption": "Самец: гусь",
           "audioText": "Сам+ец: гусь.",
-          "audioBase": "Самец: гусь."
+          "audioBase": "Самец: гусь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2898,7 +3104,8 @@
           "stress": "гус+ыня",
           "caption": "Самка: гусыня",
           "audioText": "С+амка: гус+ыня.",
-          "audioBase": "Самка: гусыня."
+          "audioBase": "Самка: гусыня.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2908,7 +3115,8 @@
           "stress": "гус+ёнок",
           "caption": "Детёныш: гусёнок",
           "audioText": "Дет+ёныш: гус+ёнок.",
-          "audioBase": "Детёныш: гусёнок."
+          "audioBase": "Детёныш: гусёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -2934,7 +3142,8 @@
           "stress": "инд+юк",
           "caption": "Самец: индюк",
           "audioText": "Сам+ец: инд+юк.",
-          "audioBase": "Самец: индюк."
+          "audioBase": "Самец: индюк.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2944,7 +3153,8 @@
           "stress": "инд+ейка",
           "caption": "Самка: индейка",
           "audioText": "С+амка: инд+ейка.",
-          "audioBase": "Самка: индейка."
+          "audioBase": "Самка: индейка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2954,7 +3164,8 @@
           "stress": "индюш+онок",
           "caption": "Детёныш: индюшонок",
           "audioText": "Дет+ёныш: индюш+онок.",
-          "audioBase": "Детёныш: индюшонок."
+          "audioBase": "Детёныш: индюшонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -2975,7 +3186,8 @@
           "stress": "п+ерепел",
           "caption": "Самец: перепел",
           "audioText": "Сам+ец: п+ерепел.",
-          "audioBase": "Самец: перепел."
+          "audioBase": "Самец: перепел.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -2985,7 +3197,8 @@
           "stress": "переп+ёлка",
           "caption": "Самка: перепёлка",
           "audioText": "С+амка: переп+ёлка.",
-          "audioBase": "Самка: перепёлка."
+          "audioBase": "Самка: перепёлка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -2995,7 +3208,8 @@
           "stress": "птен+ец переп+ёлки",
           "caption": "Детёныш: птенец перепёлки",
           "audioText": "Дет+ёныш: птен+ец переп+ёлки.",
-          "audioBase": "Детёныш: птенец перепёлки."
+          "audioBase": "Детёныш: птенец перепёлки.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3016,7 +3230,8 @@
           "stress": "фаз+ан",
           "caption": "Самец: фазан",
           "audioText": "Сам+ец: фаз+ан.",
-          "audioBase": "Самец: фазан."
+          "audioBase": "Самец: фазан.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3026,7 +3241,8 @@
           "stress": "фаз+анка",
           "caption": "Самка: фазанка",
           "audioText": "С+амка: фаз+анка.",
-          "audioBase": "Самка: фазанка."
+          "audioBase": "Самка: фазанка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -3036,7 +3252,8 @@
           "stress": "птен+ец фаз+ана",
           "caption": "Детёныш: птенец фазана",
           "audioText": "Дет+ёныш: птен+ец фаз+ана.",
-          "audioBase": "Детёныш: птенец фазана."
+          "audioBase": "Детёныш: птенец фазана.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3057,7 +3274,8 @@
           "stress": "павл+ин",
           "caption": "Самец: павлин",
           "audioText": "Сам+ец: павл+ин.",
-          "audioBase": "Самец: павлин."
+          "audioBase": "Самец: павлин.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3067,7 +3285,8 @@
           "stress": "п+ава",
           "caption": "Самка: пава",
           "audioText": "С+амка: п+ава.",
-          "audioBase": "Самка: пава."
+          "audioBase": "Самка: пава.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -3077,7 +3296,8 @@
           "stress": "птен+ец павл+ина",
           "caption": "Детёныш: птенец павлина",
           "audioText": "Дет+ёныш: птен+ец павл+ина.",
-          "audioBase": "Детёныш: птенец павлина."
+          "audioBase": "Детёныш: птенец павлина.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3098,7 +3318,8 @@
           "stress": "г+олубь",
           "caption": "Самец: голубь",
           "audioText": "Сам+ец: г+олубь.",
-          "audioBase": "Самец: голубь."
+          "audioBase": "Самец: голубь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3108,7 +3329,8 @@
           "stress": "гол+убка",
           "caption": "Самка: голубка",
           "audioText": "С+амка: гол+убка.",
-          "audioBase": "Самка: голубка."
+          "audioBase": "Самка: голубка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -3118,7 +3340,8 @@
           "stress": "голуб+ёнок",
           "caption": "Детёныш: голубёнок",
           "audioText": "Дет+ёныш: голуб+ёнок.",
-          "audioBase": "Детёныш: голубёнок."
+          "audioBase": "Детёныш: голубёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3137,9 +3360,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец цесарки",
           "stress": "сам+ец цес+арки",
-          "caption": "Самец: самец цесарки",
-          "audioText": "Сам+ец: сам+ец цес+арки.",
-          "audioBase": "Самец: самец цесарки."
+          "caption": "Самец цесарки",
+          "audioText": "Сам+ец цес+арки.",
+          "audioBase": "Самец цесарки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3149,7 +3373,8 @@
           "stress": "цес+арка",
           "caption": "Самка: цесарка",
           "audioText": "С+амка: цес+арка.",
-          "audioBase": "Самка: цесарка."
+          "audioBase": "Самка: цесарка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -3159,7 +3384,8 @@
           "stress": "птен+ец цес+арки",
           "caption": "Детёныш: птенец цесарки",
           "audioText": "Дет+ёныш: птен+ец цес+арки.",
-          "audioBase": "Детёныш: птенец цесарки."
+          "audioBase": "Детёныш: птенец цесарки.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3178,9 +3404,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец канарейки",
           "stress": "сам+ец канар+ейки",
-          "caption": "Самец: самец канарейки",
-          "audioText": "Сам+ец: сам+ец канар+ейки.",
-          "audioBase": "Самец: самец канарейки."
+          "caption": "Самец канарейки",
+          "audioText": "Сам+ец канар+ейки.",
+          "audioBase": "Самец канарейки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3190,7 +3417,8 @@
           "stress": "канар+ейка",
           "caption": "Самка: канарейка",
           "audioText": "С+амка: канар+ейка.",
-          "audioBase": "Самка: канарейка."
+          "audioBase": "Самка: канарейка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -3200,7 +3428,8 @@
           "stress": "птен+ец канар+ейки",
           "caption": "Детёныш: птенец канарейки",
           "audioText": "Дет+ёныш: птен+ец канар+ейки.",
-          "audioBase": "Детёныш: птенец канарейки."
+          "audioBase": "Детёныш: птенец канарейки.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -3224,9 +3453,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец попугая",
           "stress": "сам+ец попуг+ая",
-          "caption": "Самец: самец попугая",
-          "audioText": "Сам+ец: сам+ец попуг+ая.",
-          "audioBase": "Самец: самец попугая."
+          "caption": "Самец попугая",
+          "audioText": "Сам+ец попуг+ая.",
+          "audioBase": "Самец попугая.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3234,9 +3464,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка попугая",
           "stress": "с+амка попуг+ая",
-          "caption": "Самка: самка попугая",
-          "audioText": "С+амка: с+амка попуг+ая.",
-          "audioBase": "Самка: самка попугая."
+          "caption": "Самка попугая",
+          "audioText": "С+амка попуг+ая.",
+          "audioBase": "Самка попугая.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3246,7 +3477,8 @@
           "stress": "птен+ец попуг+ая",
           "caption": "Детёныш: птенец попугая",
           "audioText": "Дет+ёныш: птен+ец попуг+ая.",
-          "audioBase": "Детёныш: птенец попугая."
+          "audioBase": "Детёныш: птенец попугая.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3267,7 +3499,8 @@
           "stress": "стр+аус",
           "caption": "Самец: страус",
           "audioText": "Сам+ец: стр+аус.",
-          "audioBase": "Самец: страус."
+          "audioBase": "Самец: страус.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3275,9 +3508,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка страуса",
           "stress": "с+амка стр+ауса",
-          "caption": "Самка: самка страуса",
-          "audioText": "С+амка: с+амка стр+ауса.",
-          "audioBase": "Самка: самка страуса."
+          "caption": "Самка страуса",
+          "audioText": "С+амка стр+ауса.",
+          "audioBase": "Самка страуса.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3287,7 +3521,8 @@
           "stress": "страус+ёнок",
           "caption": "Детёныш: страусёнок",
           "audioText": "Дет+ёныш: страус+ёнок.",
-          "audioBase": "Детёныш: страусёнок."
+          "audioBase": "Детёныш: страусёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3308,7 +3543,8 @@
           "stress": "ор+ёл",
           "caption": "Самец: орёл",
           "audioText": "Сам+ец: ор+ёл.",
-          "audioBase": "Самец: орёл."
+          "audioBase": "Самец: орёл.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3318,7 +3554,8 @@
           "stress": "орл+ица",
           "caption": "Самка: орлица",
           "audioText": "С+амка: орл+ица.",
-          "audioBase": "Самка: орлица."
+          "audioBase": "Самка: орлица.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -3328,7 +3565,8 @@
           "stress": "орл+ёнок",
           "caption": "Детёныш: орлёнок",
           "audioText": "Дет+ёныш: орл+ёнок.",
-          "audioBase": "Детёныш: орлёнок."
+          "audioBase": "Детёныш: орлёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3349,7 +3587,8 @@
           "stress": "с+окол",
           "caption": "Самец: сокол",
           "audioText": "Сам+ец: с+окол.",
-          "audioBase": "Самец: сокол."
+          "audioBase": "Самец: сокол.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3357,9 +3596,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка сокола",
           "stress": "с+амка с+окола",
-          "caption": "Самка: самка сокола",
-          "audioText": "С+амка: с+амка с+окола.",
-          "audioBase": "Самка: самка сокола."
+          "caption": "Самка сокола",
+          "audioText": "С+амка с+окола.",
+          "audioBase": "Самка сокола.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3369,7 +3609,8 @@
           "stress": "сокол+ёнок",
           "caption": "Детёныш: соколёнок",
           "audioText": "Дет+ёныш: сокол+ёнок.",
-          "audioBase": "Детёныш: соколёнок."
+          "audioBase": "Детёныш: соколёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3390,7 +3631,8 @@
           "stress": "+ястреб",
           "caption": "Самец: ястреб",
           "audioText": "Сам+ец: +ястреб.",
-          "audioBase": "Самец: ястреб."
+          "audioBase": "Самец: ястреб.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3398,9 +3640,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка ястреба",
           "stress": "с+амка +ястреба",
-          "caption": "Самка: самка ястреба",
-          "audioText": "С+амка: с+амка +ястреба.",
-          "audioBase": "Самка: самка ястреба."
+          "caption": "Самка ястреба",
+          "audioText": "С+амка +ястреба.",
+          "audioBase": "Самка ястреба.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3410,7 +3653,8 @@
           "stress": "ястреб+ёнок",
           "caption": "Детёныш: ястребёнок",
           "audioText": "Дет+ёныш: ястреб+ёнок.",
-          "audioBase": "Детёныш: ястребёнок."
+          "audioBase": "Детёныш: ястребёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3431,7 +3675,8 @@
           "stress": "ф+илин",
           "caption": "Самец: филин",
           "audioText": "Сам+ец: ф+илин.",
-          "audioBase": "Самец: филин."
+          "audioBase": "Самец: филин.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3439,9 +3684,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка филина",
           "stress": "с+амка ф+илина",
-          "caption": "Самка: самка филина",
-          "audioText": "С+амка: с+амка ф+илина.",
-          "audioBase": "Самка: самка филина."
+          "caption": "Самка филина",
+          "audioText": "С+амка ф+илина.",
+          "audioBase": "Самка филина.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3451,7 +3697,8 @@
           "stress": "филин+ёнок",
           "caption": "Детёныш: филинёнок",
           "audioText": "Дет+ёныш: филин+ёнок.",
-          "audioBase": "Детёныш: филинёнок."
+          "audioBase": "Детёныш: филинёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3470,9 +3717,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец совы",
           "stress": "сам+ец сов+ы",
-          "caption": "Самец: самец совы",
-          "audioText": "Сам+ец: сам+ец сов+ы.",
-          "audioBase": "Самец: самец совы."
+          "caption": "Самец совы",
+          "audioText": "Сам+ец сов+ы.",
+          "audioBase": "Самец совы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3480,9 +3728,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка совы",
           "stress": "с+амка сов+ы",
-          "caption": "Самка: самка совы",
-          "audioText": "С+амка: с+амка сов+ы.",
-          "audioBase": "Самка: самка совы."
+          "caption": "Самка совы",
+          "audioText": "С+амка сов+ы.",
+          "audioBase": "Самка совы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3492,7 +3741,8 @@
           "stress": "сов+ёнок",
           "caption": "Детёныш: совёнок",
           "audioText": "Дет+ёныш: сов+ёнок.",
-          "audioBase": "Детёныш: совёнок."
+          "audioBase": "Детёныш: совёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3513,7 +3763,8 @@
           "stress": "в+орон",
           "caption": "Самец: ворон",
           "audioText": "Сам+ец: в+орон.",
-          "audioBase": "Самец: ворон."
+          "audioBase": "Самец: ворон.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3521,9 +3772,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка ворона",
           "stress": "с+амка в+орона",
-          "caption": "Самка: самка ворона",
-          "audioText": "С+амка: с+амка в+орона.",
-          "audioBase": "Самка: самка ворона."
+          "caption": "Самка ворона",
+          "audioText": "С+амка в+орона.",
+          "audioBase": "Самка ворона.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3533,7 +3785,8 @@
           "stress": "ворон+ёнок",
           "caption": "Детёныш: воронёнок",
           "audioText": "Дет+ёныш: ворон+ёнок.",
-          "audioBase": "Детёныш: воронёнок."
+          "audioBase": "Детёныш: воронёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3552,9 +3805,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец вороны",
           "stress": "сам+ец вор+оны",
-          "caption": "Самец: самец вороны",
-          "audioText": "Сам+ец: сам+ец вор+оны.",
-          "audioBase": "Самец: самец вороны."
+          "caption": "Самец вороны",
+          "audioText": "Сам+ец вор+оны.",
+          "audioBase": "Самец вороны.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3562,9 +3816,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка вороны",
           "stress": "с+амка вор+оны",
-          "caption": "Самка: самка вороны",
-          "audioText": "С+амка: с+амка вор+оны.",
-          "audioBase": "Самка: самка вороны."
+          "caption": "Самка вороны",
+          "audioText": "С+амка вор+оны.",
+          "audioBase": "Самка вороны.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3574,7 +3829,8 @@
           "stress": "ворон+ёнок",
           "caption": "Детёныш: воронёнок",
           "audioText": "Дет+ёныш: ворон+ёнок.",
-          "audioBase": "Детёныш: воронёнок."
+          "audioBase": "Детёныш: воронёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3593,9 +3849,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец сороки",
           "stress": "сам+ец сор+оки",
-          "caption": "Самец: самец сороки",
-          "audioText": "Сам+ец: сам+ец сор+оки.",
-          "audioBase": "Самец: самец сороки."
+          "caption": "Самец сороки",
+          "audioText": "Сам+ец сор+оки.",
+          "audioBase": "Самец сороки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3603,9 +3860,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка сороки",
           "stress": "с+амка сор+оки",
-          "caption": "Самка: самка сороки",
-          "audioText": "С+амка: с+амка сор+оки.",
-          "audioBase": "Самка: самка сороки."
+          "caption": "Самка сороки",
+          "audioText": "С+амка сор+оки.",
+          "audioBase": "Самка сороки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3615,7 +3873,8 @@
           "stress": "птен+ец сор+оки",
           "caption": "Детёныш: птенец сороки",
           "audioText": "Дет+ёныш: птен+ец сор+оки.",
-          "audioBase": "Детёныш: птенец сороки."
+          "audioBase": "Детёныш: птенец сороки.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3634,9 +3893,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец галки",
           "stress": "сам+ец г+алки",
-          "caption": "Самец: самец галки",
-          "audioText": "Сам+ец: сам+ец г+алки.",
-          "audioBase": "Самец: самец галки."
+          "caption": "Самец галки",
+          "audioText": "Сам+ец г+алки.",
+          "audioBase": "Самец галки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3644,9 +3904,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка галки",
           "stress": "с+амка г+алки",
-          "caption": "Самка: самка галки",
-          "audioText": "С+амка: с+амка г+алки.",
-          "audioBase": "Самка: самка галки."
+          "caption": "Самка галки",
+          "audioText": "С+амка г+алки.",
+          "audioBase": "Самка галки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3656,7 +3917,8 @@
           "stress": "галч+онок",
           "caption": "Детёныш: галчонок",
           "audioText": "Дет+ёныш: галч+онок.",
-          "audioBase": "Детёныш: галчонок."
+          "audioBase": "Детёныш: галчонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3677,7 +3939,8 @@
           "stress": "гр+ач",
           "caption": "Самец: грач",
           "audioText": "Сам+ец: гр+ач.",
-          "audioBase": "Самец: грач."
+          "audioBase": "Самец: грач.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3685,9 +3948,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка грача",
           "stress": "с+амка грач+а",
-          "caption": "Самка: самка грача",
-          "audioText": "С+амка: с+амка грач+а.",
-          "audioBase": "Самка: самка грача."
+          "caption": "Самка грача",
+          "audioText": "С+амка грач+а.",
+          "audioBase": "Самка грача.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3697,7 +3961,8 @@
           "stress": "грач+онок",
           "caption": "Детёныш: грачонок",
           "audioText": "Дет+ёныш: грач+онок.",
-          "audioBase": "Детёныш: грачонок."
+          "audioBase": "Детёныш: грачонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3718,7 +3983,8 @@
           "stress": "сквор+ец",
           "caption": "Самец: скворец",
           "audioText": "Сам+ец: сквор+ец.",
-          "audioBase": "Самец: скворец."
+          "audioBase": "Самец: скворец.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3726,9 +3992,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка скворца",
           "stress": "с+амка скворц+а",
-          "caption": "Самка: самка скворца",
-          "audioText": "С+амка: с+амка скворц+а.",
-          "audioBase": "Самка: самка скворца."
+          "caption": "Самка скворца",
+          "audioText": "С+амка скворц+а.",
+          "audioBase": "Самка скворца.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3738,7 +4005,8 @@
           "stress": "птен+ец скворц+а",
           "caption": "Детёныш: птенец скворца",
           "audioText": "Дет+ёныш: птен+ец скворц+а.",
-          "audioBase": "Детёныш: птенец скворца."
+          "audioBase": "Детёныш: птенец скворца.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3759,7 +4027,8 @@
           "stress": "вороб+ей",
           "caption": "Самец: воробей",
           "audioText": "Сам+ец: вороб+ей.",
-          "audioBase": "Самец: воробей."
+          "audioBase": "Самец: воробей.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3767,9 +4036,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка воробья",
           "stress": "с+амка воробь+я",
-          "caption": "Самка: самка воробья",
-          "audioText": "С+амка: с+амка воробь+я.",
-          "audioBase": "Самка: самка воробья."
+          "caption": "Самка воробья",
+          "audioText": "С+амка воробь+я.",
+          "audioBase": "Самка воробья.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3779,7 +4049,8 @@
           "stress": "воробь+ёнок",
           "caption": "Детёныш: воробьёнок",
           "audioText": "Дет+ёныш: воробь+ёнок.",
-          "audioBase": "Детёныш: воробьёнок."
+          "audioBase": "Детёныш: воробьёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -3803,9 +4074,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец синицы",
           "stress": "сам+ец син+ицы",
-          "caption": "Самец: самец синицы",
-          "audioText": "Сам+ец: сам+ец син+ицы.",
-          "audioBase": "Самец: самец синицы."
+          "caption": "Самец синицы",
+          "audioText": "Сам+ец син+ицы.",
+          "audioBase": "Самец синицы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3813,9 +4085,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка синицы",
           "stress": "с+амка син+ицы",
-          "caption": "Самка: самка синицы",
-          "audioText": "С+амка: с+амка син+ицы.",
-          "audioBase": "Самка: самка синицы."
+          "caption": "Самка синицы",
+          "audioText": "С+амка син+ицы.",
+          "audioBase": "Самка синицы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3825,7 +4098,8 @@
           "stress": "птен+ец син+ицы",
           "caption": "Детёныш: птенец синицы",
           "audioText": "Дет+ёныш: птен+ец син+ицы.",
-          "audioBase": "Детёныш: птенец синицы."
+          "audioBase": "Детёныш: птенец синицы.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -3851,7 +4125,8 @@
           "stress": "снег+ирь",
           "caption": "Самец: снегирь",
           "audioText": "Сам+ец: снег+ирь.",
-          "audioBase": "Самец: снегирь."
+          "audioBase": "Самец: снегирь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3859,9 +4134,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка снегиря",
           "stress": "с+амка снегир+я",
-          "caption": "Самка: самка снегиря",
-          "audioText": "С+амка: с+амка снегир+я.",
-          "audioBase": "Самка: самка снегиря."
+          "caption": "Самка снегиря",
+          "audioText": "С+амка снегир+я.",
+          "audioBase": "Самка снегиря.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3871,7 +4147,8 @@
           "stress": "птен+ец снегир+я",
           "caption": "Детёныш: птенец снегиря",
           "audioText": "Дет+ёныш: птен+ец снегир+я.",
-          "audioBase": "Детёныш: птенец снегиря."
+          "audioBase": "Детёныш: птенец снегиря.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3892,7 +4169,8 @@
           "stress": "д+ятел",
           "caption": "Самец: дятел",
           "audioText": "Сам+ец: д+ятел.",
-          "audioBase": "Самец: дятел."
+          "audioBase": "Самец: дятел.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3900,9 +4178,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка дятла",
           "stress": "с+амка д+ятла",
-          "caption": "Самка: самка дятла",
-          "audioText": "С+амка: с+амка д+ятла.",
-          "audioBase": "Самка: самка дятла."
+          "caption": "Самка дятла",
+          "audioText": "С+амка д+ятла.",
+          "audioBase": "Самка дятла.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3912,7 +4191,8 @@
           "stress": "птен+ец д+ятла",
           "caption": "Детёныш: птенец дятла",
           "audioText": "Дет+ёныш: птен+ец д+ятла.",
-          "audioBase": "Детёныш: птенец дятла."
+          "audioBase": "Детёныш: птенец дятла.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3931,9 +4211,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец кукушки",
           "stress": "сам+ец кук+ушки",
-          "caption": "Самец: самец кукушки",
-          "audioText": "Сам+ец: сам+ец кук+ушки.",
-          "audioBase": "Самец: самец кукушки."
+          "caption": "Самец кукушки",
+          "audioText": "Сам+ец кук+ушки.",
+          "audioBase": "Самец кукушки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -3941,9 +4222,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка кукушки",
           "stress": "с+амка кук+ушки",
-          "caption": "Самка: самка кукушки",
-          "audioText": "С+амка: с+амка кук+ушки.",
-          "audioBase": "Самка: самка кукушки."
+          "caption": "Самка кукушки",
+          "audioText": "С+амка кук+ушки.",
+          "audioBase": "Самка кукушки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3953,7 +4235,8 @@
           "stress": "кукуш+онок",
           "caption": "Детёныш: кукушонок",
           "audioText": "Дет+ёныш: кукуш+онок.",
-          "audioBase": "Детёныш: кукушонок."
+          "audioBase": "Детёныш: кукушонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -3974,7 +4257,8 @@
           "stress": "солов+ей",
           "caption": "Самец: соловей",
           "audioText": "Сам+ец: солов+ей.",
-          "audioBase": "Самец: соловей."
+          "audioBase": "Самец: соловей.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -3982,9 +4266,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка соловья",
           "stress": "с+амка соловь+я",
-          "caption": "Самка: самка соловья",
-          "audioText": "С+амка: с+амка соловь+я.",
-          "audioBase": "Самка: самка соловья."
+          "caption": "Самка соловья",
+          "audioText": "С+амка соловь+я.",
+          "audioBase": "Самка соловья.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -3994,7 +4279,8 @@
           "stress": "соловь+ёнок",
           "caption": "Детёныш: соловьёнок",
           "audioText": "Дет+ёныш: соловь+ёнок.",
-          "audioBase": "Детёныш: соловьёнок."
+          "audioBase": "Детёныш: соловьёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4015,7 +4301,8 @@
           "stress": "дрозд",
           "caption": "Самец: дрозд",
           "audioText": "Сам+ец: дрозд.",
-          "audioBase": "Самец: дрозд."
+          "audioBase": "Самец: дрозд.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4023,9 +4310,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка дрозда",
           "stress": "с+амка дрозд+а",
-          "caption": "Самка: самка дрозда",
-          "audioText": "С+амка: с+амка дрозд+а.",
-          "audioBase": "Самка: самка дрозда."
+          "caption": "Самка дрозда",
+          "audioText": "С+амка дрозд+а.",
+          "audioBase": "Самка дрозда.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4035,7 +4323,8 @@
           "stress": "птен+ец дрозд+а",
           "caption": "Детёныш: птенец дрозда",
           "audioText": "Дет+ёныш: птен+ец дрозд+а.",
-          "audioBase": "Детёныш: птенец дрозда."
+          "audioBase": "Детёныш: птенец дрозда.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4056,7 +4345,8 @@
           "stress": "чиж",
           "caption": "Самец: чиж",
           "audioText": "Сам+ец: чиж.",
-          "audioBase": "Самец: чиж."
+          "audioBase": "Самец: чиж.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4064,9 +4354,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка чижа",
           "stress": "с+амка чиж+а",
-          "caption": "Самка: самка чижа",
-          "audioText": "С+амка: с+амка чиж+а.",
-          "audioBase": "Самка: самка чижа."
+          "caption": "Самка чижа",
+          "audioText": "С+амка чиж+а.",
+          "audioBase": "Самка чижа.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4076,7 +4367,8 @@
           "stress": "чиж+онок",
           "caption": "Детёныш: чижонок",
           "audioText": "Дет+ёныш: чиж+онок.",
-          "audioBase": "Детёныш: чижонок."
+          "audioBase": "Детёныш: чижонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4097,7 +4389,8 @@
           "stress": "щег+ол",
           "caption": "Самец: щегол",
           "audioText": "Сам+ец: щег+ол.",
-          "audioBase": "Самец: щегол."
+          "audioBase": "Самец: щегол.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4105,9 +4398,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка щегла",
           "stress": "с+амка щегл+а",
-          "caption": "Самка: самка щегла",
-          "audioText": "С+амка: с+амка щегл+а.",
-          "audioBase": "Самка: самка щегла."
+          "caption": "Самка щегла",
+          "audioText": "С+амка щегл+а.",
+          "audioBase": "Самка щегла.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4117,7 +4411,8 @@
           "stress": "щегл+ёнок",
           "caption": "Детёныш: щеглёнок",
           "audioText": "Дет+ёныш: щегл+ёнок.",
-          "audioBase": "Детёныш: щеглёнок."
+          "audioBase": "Детёныш: щеглёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4138,7 +4433,8 @@
           "stress": "+аист",
           "caption": "Самец: аист",
           "audioText": "Сам+ец: +аист.",
-          "audioBase": "Самец: аист."
+          "audioBase": "Самец: аист.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4146,9 +4442,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка аиста",
           "stress": "с+амка +аиста",
-          "caption": "Самка: самка аиста",
-          "audioText": "С+амка: с+амка +аиста.",
-          "audioBase": "Самка: самка аиста."
+          "caption": "Самка аиста",
+          "audioText": "С+амка +аиста.",
+          "audioBase": "Самка аиста.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4158,7 +4455,8 @@
           "stress": "аист+ёнок",
           "caption": "Детёныш: аистёнок",
           "audioText": "Дет+ёныш: аист+ёнок.",
-          "audioBase": "Детёныш: аистёнок."
+          "audioBase": "Детёныш: аистёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4177,9 +4475,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец цапли",
           "stress": "сам+ец ц+апли",
-          "caption": "Самец: самец цапли",
-          "audioText": "Сам+ец: сам+ец ц+апли.",
-          "audioBase": "Самец: самец цапли."
+          "caption": "Самец цапли",
+          "audioText": "Сам+ец ц+апли.",
+          "audioBase": "Самец цапли.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4187,9 +4486,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка цапли",
           "stress": "с+амка ц+апли",
-          "caption": "Самка: самка цапли",
-          "audioText": "С+амка: с+амка ц+апли.",
-          "audioBase": "Самка: самка цапли."
+          "caption": "Самка цапли",
+          "audioText": "С+амка ц+апли.",
+          "audioBase": "Самка цапли.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4199,7 +4499,8 @@
           "stress": "птен+ец ц+апли",
           "caption": "Детёныш: птенец цапли",
           "audioText": "Дет+ёныш: птен+ец ц+апли.",
-          "audioBase": "Детёныш: птенец цапли."
+          "audioBase": "Детёныш: птенец цапли.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4220,7 +4521,8 @@
           "stress": "жур+авль",
           "caption": "Самец: журавль",
           "audioText": "Сам+ец: жур+авль.",
-          "audioBase": "Самец: журавль."
+          "audioBase": "Самец: журавль.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4228,9 +4530,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка журавля",
           "stress": "с+амка журавл+я",
-          "caption": "Самка: самка журавля",
-          "audioText": "С+амка: с+амка журавл+я.",
-          "audioBase": "Самка: самка журавля."
+          "caption": "Самка журавля",
+          "audioText": "С+амка журавл+я.",
+          "audioBase": "Самка журавля.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4240,7 +4543,8 @@
           "stress": "журавл+ёнок",
           "caption": "Детёныш: журавлёнок",
           "audioText": "Дет+ёныш: журавл+ёнок.",
-          "audioBase": "Детёныш: журавлёнок."
+          "audioBase": "Детёныш: журавлёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4261,7 +4565,8 @@
           "stress": "л+ебедь",
           "caption": "Самец: лебедь",
           "audioText": "Сам+ец: л+ебедь.",
-          "audioBase": "Самец: лебедь."
+          "audioBase": "Самец: лебедь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4271,7 +4576,8 @@
           "stress": "леб+ёдка",
           "caption": "Самка: лебёдка",
           "audioText": "С+амка: леб+ёдка.",
-          "audioBase": "Самка: лебёдка."
+          "audioBase": "Самка: лебёдка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -4281,7 +4587,8 @@
           "stress": "лебед+ёнок",
           "caption": "Детёныш: лебедёнок",
           "audioText": "Дет+ёныш: лебед+ёнок.",
-          "audioBase": "Детёныш: лебедёнок."
+          "audioBase": "Детёныш: лебедёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4302,7 +4609,8 @@
           "stress": "т+етерев",
           "caption": "Самец: тетерев",
           "audioText": "Сам+ец: т+етерев.",
-          "audioBase": "Самец: тетерев."
+          "audioBase": "Самец: тетерев.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4312,7 +4620,8 @@
           "stress": "тет+ёрка",
           "caption": "Самка: тетёрка",
           "audioText": "С+амка: тет+ёрка.",
-          "audioBase": "Самка: тетёрка."
+          "audioBase": "Самка: тетёрка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -4322,7 +4631,8 @@
           "stress": "птен+ец т+етерева",
           "caption": "Детёныш: птенец тетерева",
           "audioText": "Дет+ёныш: птен+ец т+етерева.",
-          "audioBase": "Детёныш: птенец тетерева."
+          "audioBase": "Детёныш: птенец тетерева.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4343,7 +4653,8 @@
           "stress": "глух+арь",
           "caption": "Самец: глухарь",
           "audioText": "Сам+ец: глух+арь.",
-          "audioBase": "Самец: глухарь."
+          "audioBase": "Самец: глухарь.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4353,7 +4664,8 @@
           "stress": "глух+арка",
           "caption": "Самка: глухарка",
           "audioText": "С+амка: глух+арка.",
-          "audioBase": "Самка: глухарка."
+          "audioBase": "Самка: глухарка.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -4363,7 +4675,8 @@
           "stress": "птен+ец глухар+я",
           "caption": "Детёныш: птенец глухаря",
           "audioText": "Дет+ёныш: птен+ец глухар+я.",
-          "audioBase": "Детёныш: птенец глухаря."
+          "audioBase": "Детёныш: птенец глухаря.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4384,7 +4697,8 @@
           "stress": "пингв+ин",
           "caption": "Самец: пингвин",
           "audioText": "Сам+ец: пингв+ин.",
-          "audioBase": "Самец: пингвин."
+          "audioBase": "Самец: пингвин.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4392,9 +4706,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка пингвина",
           "stress": "с+амка пингв+ина",
-          "caption": "Самка: самка пингвина",
-          "audioText": "С+амка: с+амка пингв+ина.",
-          "audioBase": "Самка: самка пингвина."
+          "caption": "Самка пингвина",
+          "audioText": "С+амка пингв+ина.",
+          "audioBase": "Самка пингвина.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4404,7 +4719,8 @@
           "stress": "пингвин+ёнок",
           "caption": "Детёныш: пингвинёнок",
           "audioText": "Дет+ёныш: пингвин+ёнок.",
-          "audioBase": "Детёныш: пингвинёнок."
+          "audioBase": "Детёныш: пингвинёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4423,9 +4739,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец фламинго",
           "stress": "сам+ец флам+инго",
-          "caption": "Самец: самец фламинго",
-          "audioText": "Сам+ец: сам+ец флам+инго.",
-          "audioBase": "Самец: самец фламинго."
+          "caption": "Самец фламинго",
+          "audioText": "Сам+ец флам+инго.",
+          "audioBase": "Самец фламинго.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4433,9 +4750,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка фламинго",
           "stress": "с+амка флам+инго",
-          "caption": "Самка: самка фламинго",
-          "audioText": "С+амка: с+амка флам+инго.",
-          "audioBase": "Самка: самка фламинго."
+          "caption": "Самка фламинго",
+          "audioText": "С+амка флам+инго.",
+          "audioBase": "Самка фламинго.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4445,7 +4763,8 @@
           "stress": "птен+ец флам+инго",
           "caption": "Детёныш: птенец фламинго",
           "audioText": "Дет+ёныш: птен+ец флам+инго.",
-          "audioBase": "Детёныш: птенец фламинго."
+          "audioBase": "Детёныш: птенец фламинго.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4466,7 +4785,8 @@
           "stress": "пелик+ан",
           "caption": "Самец: пеликан",
           "audioText": "Сам+ец: пелик+ан.",
-          "audioBase": "Самец: пеликан."
+          "audioBase": "Самец: пеликан.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4474,9 +4794,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка пеликана",
           "stress": "с+амка пелик+ана",
-          "caption": "Самка: самка пеликана",
-          "audioText": "С+амка: с+амка пелик+ана.",
-          "audioBase": "Самка: самка пеликана."
+          "caption": "Самка пеликана",
+          "audioText": "С+амка пелик+ана.",
+          "audioBase": "Самка пеликана.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4486,7 +4807,8 @@
           "stress": "птен+ец пелик+ана",
           "caption": "Детёныш: птенец пеликана",
           "audioText": "Дет+ёныш: птен+ец пелик+ана.",
-          "audioBase": "Детёныш: птенец пеликана."
+          "audioBase": "Детёныш: птенец пеликана.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4505,9 +4827,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец ласточки",
           "stress": "сам+ец л+асточки",
-          "caption": "Самец: самец ласточки",
-          "audioText": "Сам+ец: сам+ец л+асточки.",
-          "audioBase": "Самец: самец ласточки."
+          "caption": "Самец ласточки",
+          "audioText": "Сам+ец л+асточки.",
+          "audioBase": "Самец ласточки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4515,9 +4838,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка ласточки",
           "stress": "с+амка л+асточки",
-          "caption": "Самка: самка ласточки",
-          "audioText": "С+амка: с+амка л+асточки.",
-          "audioBase": "Самка: самка ласточки."
+          "caption": "Самка ласточки",
+          "audioText": "С+амка л+асточки.",
+          "audioBase": "Самка ласточки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4527,7 +4851,8 @@
           "stress": "птен+ец л+асточки",
           "caption": "Детёныш: птенец ласточки",
           "audioText": "Дет+ёныш: птен+ец л+асточки.",
-          "audioBase": "Детёныш: птенец ласточки."
+          "audioBase": "Детёныш: птенец ласточки.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4548,7 +4873,8 @@
           "stress": "з+яблик",
           "caption": "Самец: зяблик",
           "audioText": "Сам+ец: з+яблик.",
-          "audioBase": "Самец: зяблик."
+          "audioBase": "Самец: зяблик.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4556,9 +4882,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка зяблика",
           "stress": "с+амка з+яблика",
-          "caption": "Самка: самка зяблика",
-          "audioText": "С+амка: с+амка з+яблика.",
-          "audioBase": "Самка: самка зяблика."
+          "caption": "Самка зяблика",
+          "audioText": "С+амка з+яблика.",
+          "audioBase": "Самка зяблика.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4568,7 +4895,8 @@
           "stress": "птен+ец з+яблика",
           "caption": "Детёныш: птенец зяблика",
           "audioText": "Дет+ёныш: птен+ец з+яблика.",
-          "audioBase": "Детёныш: птенец зяблика."
+          "audioBase": "Детёныш: птенец зяблика.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4589,7 +4917,8 @@
           "stress": "ж+аворонок",
           "caption": "Самец: жаворонок",
           "audioText": "Сам+ец: ж+аворонок.",
-          "audioBase": "Самец: жаворонок."
+          "audioBase": "Самец: жаворонок.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4597,9 +4926,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка жаворонка",
           "stress": "с+амка ж+аворонка",
-          "caption": "Самка: самка жаворонка",
-          "audioText": "С+амка: с+амка ж+аворонка.",
-          "audioBase": "Самка: самка жаворонка."
+          "caption": "Самка жаворонка",
+          "audioText": "С+амка ж+аворонка.",
+          "audioBase": "Самка жаворонка.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4609,7 +4939,8 @@
           "stress": "птен+ец ж+аворонка",
           "caption": "Детёныш: птенец жаворонка",
           "audioText": "Дет+ёныш: птен+ец ж+аворонка.",
-          "audioBase": "Детёныш: птенец жаворонка."
+          "audioBase": "Детёныш: птенец жаворонка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4628,9 +4959,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец чайки",
           "stress": "сам+ец ч+айки",
-          "caption": "Самец: самец чайки",
-          "audioText": "Сам+ец: сам+ец ч+айки.",
-          "audioBase": "Самец: самец чайки."
+          "caption": "Самец чайки",
+          "audioText": "Сам+ец ч+айки.",
+          "audioBase": "Самец чайки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4638,9 +4970,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка чайки",
           "stress": "с+амка ч+айки",
-          "caption": "Самка: самка чайки",
-          "audioText": "С+амка: с+амка ч+айки.",
-          "audioBase": "Самка: самка чайки."
+          "caption": "Самка чайки",
+          "audioText": "С+амка ч+айки.",
+          "audioBase": "Самка чайки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4650,7 +4983,8 @@
           "stress": "птен+ец ч+айки",
           "caption": "Детёныш: птенец чайки",
           "audioText": "Дет+ёныш: птен+ец ч+айки.",
-          "audioBase": "Детёныш: птенец чайки."
+          "audioBase": "Детёныш: птенец чайки.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4671,7 +5005,8 @@
           "stress": "кит",
           "caption": "Самец: кит",
           "audioText": "Сам+ец: кит.",
-          "audioBase": "Самец: кит."
+          "audioBase": "Самец: кит.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4679,9 +5014,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка кита",
           "stress": "с+амка кит+а",
-          "caption": "Самка: самка кита",
-          "audioText": "С+амка: с+амка кит+а.",
-          "audioBase": "Самка: самка кита."
+          "caption": "Самка кита",
+          "audioText": "С+амка кит+а.",
+          "audioBase": "Самка кита.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4691,7 +5027,8 @@
           "stress": "кит+ёнок",
           "caption": "Детёныш: китёнок",
           "audioText": "Дет+ёныш: кит+ёнок.",
-          "audioBase": "Детёныш: китёнок."
+          "audioBase": "Детёныш: китёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4712,7 +5049,8 @@
           "stress": "дельф+ин",
           "caption": "Самец: дельфин",
           "audioText": "Сам+ец: дельф+ин.",
-          "audioBase": "Самец: дельфин."
+          "audioBase": "Самец: дельфин.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4720,9 +5058,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка дельфина",
           "stress": "с+амка дельф+ина",
-          "caption": "Самка: самка дельфина",
-          "audioText": "С+амка: с+амка дельф+ина.",
-          "audioBase": "Самка: самка дельфина."
+          "caption": "Самка дельфина",
+          "audioText": "С+амка дельф+ина.",
+          "audioBase": "Самка дельфина.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4732,7 +5071,8 @@
           "stress": "дельфин+ёнок",
           "caption": "Детёныш: дельфинёнок",
           "audioText": "Дет+ёныш: дельфин+ёнок.",
-          "audioBase": "Детёныш: дельфинёнок."
+          "audioBase": "Детёныш: дельфинёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4751,9 +5091,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец косатки",
           "stress": "сам+ец кос+атки",
-          "caption": "Самец: самец косатки",
-          "audioText": "Сам+ец: сам+ец кос+атки.",
-          "audioBase": "Самец: самец косатки."
+          "caption": "Самец косатки",
+          "audioText": "Сам+ец кос+атки.",
+          "audioBase": "Самец косатки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4761,9 +5102,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка косатки",
           "stress": "с+амка кос+атки",
-          "caption": "Самка: самка косатки",
-          "audioText": "С+амка: с+амка кос+атки.",
-          "audioBase": "Самка: самка косатки."
+          "caption": "Самка косатки",
+          "audioText": "С+амка кос+атки.",
+          "audioBase": "Самка косатки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4771,9 +5113,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш косатки",
           "stress": "дет+ёныш кос+атки",
-          "caption": "Детёныш: детёныш косатки",
-          "audioText": "Дет+ёныш: дет+ёныш кос+атки.",
-          "audioBase": "Детёныш: детёныш косатки."
+          "caption": "Детёныш косатки",
+          "audioText": "Дет+ёныш кос+атки.",
+          "audioBase": "Детёныш косатки.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -4794,7 +5137,8 @@
           "stress": "морж",
           "caption": "Самец: морж",
           "audioText": "Сам+ец: морж.",
-          "audioBase": "Самец: морж."
+          "audioBase": "Самец: морж.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4804,7 +5148,8 @@
           "stress": "морж+иха",
           "caption": "Самка: моржиха",
           "audioText": "С+амка: морж+иха.",
-          "audioBase": "Самка: моржиха."
+          "audioBase": "Самка: моржиха.",
+          "rolePrefixSuppressed": false
         },
         "young": {
           "role": "young",
@@ -4814,7 +5159,8 @@
           "stress": "морж+онок",
           "caption": "Детёныш: моржонок",
           "audioText": "Дет+ёныш: морж+онок.",
-          "audioBase": "Детёныш: моржонок."
+          "audioBase": "Детёныш: моржонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -4835,7 +5181,8 @@
           "stress": "тюл+ень",
           "caption": "Самец: тюлень",
           "audioText": "Сам+ец: тюл+ень.",
-          "audioBase": "Самец: тюлень."
+          "audioBase": "Самец: тюлень.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -4843,9 +5190,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка тюленя",
           "stress": "с+амка тюл+еня",
-          "caption": "Самка: самка тюленя",
-          "audioText": "С+амка: с+амка тюл+еня.",
-          "audioBase": "Самка: самка тюленя."
+          "caption": "Самка тюленя",
+          "audioText": "С+амка тюл+еня.",
+          "audioBase": "Самка тюленя.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4855,7 +5203,8 @@
           "stress": "тюлен+ёнок",
           "caption": "Детёныш: тюленёнок",
           "audioText": "Дет+ёныш: тюлен+ёнок.",
-          "audioBase": "Детёныш: тюленёнок."
+          "audioBase": "Детёныш: тюленёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -4879,9 +5228,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец морского котика",
           "stress": "сам+ец морск+ого к+отика",
-          "caption": "Самец: самец морского котика",
-          "audioText": "Сам+ец: сам+ец морск+ого к+отика.",
-          "audioBase": "Самец: самец морского котика."
+          "caption": "Самец морского котика",
+          "audioText": "Сам+ец морск+ого к+отика.",
+          "audioBase": "Самец морского котика.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4889,9 +5239,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка морского котика",
           "stress": "с+амка морск+ого к+отика",
-          "caption": "Самка: самка морского котика",
-          "audioText": "С+амка: с+амка морск+ого к+отика.",
-          "audioBase": "Самка: самка морского котика."
+          "caption": "Самка морского котика",
+          "audioText": "С+амка морск+ого к+отика.",
+          "audioBase": "Самка морского котика.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4899,9 +5250,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш морского котика",
           "stress": "дет+ёныш морск+ого к+отика",
-          "caption": "Детёныш: детёныш морского котика",
-          "audioText": "Дет+ёныш: дет+ёныш морск+ого к+отика.",
-          "audioBase": "Детёныш: детёныш морского котика."
+          "caption": "Детёныш морского котика",
+          "audioText": "Дет+ёныш морск+ого к+отика.",
+          "audioBase": "Детёныш морского котика.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": [
@@ -4925,9 +5277,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец калана",
           "stress": "сам+ец кал+ана",
-          "caption": "Самец: самец калана",
-          "audioText": "Сам+ец: сам+ец кал+ана.",
-          "audioBase": "Самец: самец калана."
+          "caption": "Самец калана",
+          "audioText": "Сам+ец кал+ана.",
+          "audioBase": "Самец калана.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4935,9 +5288,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка калана",
           "stress": "с+амка кал+ана",
-          "caption": "Самка: самка калана",
-          "audioText": "С+амка: с+амка кал+ана.",
-          "audioBase": "Самка: самка калана."
+          "caption": "Самка калана",
+          "audioText": "С+амка кал+ана.",
+          "audioBase": "Самка калана.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4945,9 +5299,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш калана",
           "stress": "дет+ёныш кал+ана",
-          "caption": "Детёныш: детёныш калана",
-          "audioText": "Дет+ёныш: дет+ёныш кал+ана.",
-          "audioBase": "Детёныш: детёныш калана."
+          "caption": "Детёныш калана",
+          "audioText": "Дет+ёныш кал+ана.",
+          "audioBase": "Детёныш калана.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": []
@@ -4966,9 +5321,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец щуки",
           "stress": "сам+ец щ+уки",
-          "caption": "Самец: самец щуки",
-          "audioText": "Сам+ец: сам+ец щ+уки.",
-          "audioBase": "Самец: самец щуки."
+          "caption": "Самец щуки",
+          "audioText": "Сам+ец щ+уки.",
+          "audioBase": "Самец щуки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -4976,9 +5332,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка щуки",
           "stress": "с+амка щ+уки",
-          "caption": "Самка: самка щуки",
-          "audioText": "С+амка: с+амка щ+уки.",
-          "audioBase": "Самка: самка щуки."
+          "caption": "Самка щуки",
+          "audioText": "С+амка щ+уки.",
+          "audioBase": "Самка щуки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -4988,7 +5345,8 @@
           "stress": "щур+ёнок",
           "caption": "Детёныш: щурёнок",
           "audioText": "Дет+ёныш: щур+ёнок.",
-          "audioBase": "Детёныш: щурёнок."
+          "audioBase": "Детёныш: щурёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5009,7 +5367,8 @@
           "stress": "сом",
           "caption": "Самец: сом",
           "audioText": "Сам+ец: сом.",
-          "audioBase": "Самец: сом."
+          "audioBase": "Самец: сом.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -5017,9 +5376,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка сома",
           "stress": "с+амка сом+а",
-          "caption": "Самка: самка сома",
-          "audioText": "С+амка: с+амка сом+а.",
-          "audioBase": "Самка: самка сома."
+          "caption": "Самка сома",
+          "audioText": "С+амка сом+а.",
+          "audioBase": "Самка сома.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5029,7 +5389,8 @@
           "stress": "мал+ёк",
           "caption": "Детёныш: малёк",
           "audioText": "Дет+ёныш: мал+ёк.",
-          "audioBase": "Детёныш: малёк."
+          "audioBase": "Детёныш: малёк.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5048,9 +5409,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец акулы",
           "stress": "сам+ец ак+улы",
-          "caption": "Самец: самец акулы",
-          "audioText": "Сам+ец: сам+ец ак+улы.",
-          "audioBase": "Самец: самец акулы."
+          "caption": "Самец акулы",
+          "audioText": "Сам+ец ак+улы.",
+          "audioBase": "Самец акулы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5058,9 +5420,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка акулы",
           "stress": "с+амка ак+улы",
-          "caption": "Самка: самка акулы",
-          "audioText": "С+амка: с+амка ак+улы.",
-          "audioBase": "Самка: самка акулы."
+          "caption": "Самка акулы",
+          "audioText": "С+амка ак+улы.",
+          "audioBase": "Самка акулы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5070,7 +5433,8 @@
           "stress": "акул+ёнок",
           "caption": "Детёныш: акулёнок",
           "audioText": "Дет+ёныш: акул+ёнок.",
-          "audioBase": "Детёныш: акулёнок."
+          "audioBase": "Детёныш: акулёнок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5089,9 +5453,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец морского конька",
           "stress": "сам+ец морск+ого коньк+а",
-          "caption": "Самец: самец морского конька",
-          "audioText": "Сам+ец: сам+ец морск+ого коньк+а.",
-          "audioBase": "Самец: самец морского конька."
+          "caption": "Самец морского конька",
+          "audioText": "Сам+ец морск+ого коньк+а.",
+          "audioBase": "Самец морского конька.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5099,9 +5464,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка морского конька",
           "stress": "с+амка морск+ого коньк+а",
-          "caption": "Самка: самка морского конька",
-          "audioText": "С+амка: с+амка морск+ого коньк+а.",
-          "audioBase": "Самка: самка морского конька."
+          "caption": "Самка морского конька",
+          "audioText": "С+амка морск+ого коньк+а.",
+          "audioBase": "Самка морского конька.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5111,7 +5477,8 @@
           "stress": "мал+ёк",
           "caption": "Детёныш: малёк",
           "audioText": "Дет+ёныш: мал+ёк.",
-          "audioBase": "Детёныш: малёк."
+          "audioBase": "Детёныш: малёк.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5130,9 +5497,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец краба",
           "stress": "сам+ец кр+аба",
-          "caption": "Самец: самец краба",
-          "audioText": "Сам+ец: сам+ец кр+аба.",
-          "audioBase": "Самец: самец краба."
+          "caption": "Самец краба",
+          "audioText": "Сам+ец кр+аба.",
+          "audioBase": "Самец краба.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5140,9 +5508,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка краба",
           "stress": "с+амка кр+аба",
-          "caption": "Самка: самка краба",
-          "audioText": "С+амка: с+амка кр+аба.",
-          "audioBase": "Самка: самка краба."
+          "caption": "Самка краба",
+          "audioText": "С+амка кр+аба.",
+          "audioBase": "Самка краба.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5152,7 +5521,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5171,9 +5541,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец рака",
           "stress": "сам+ец р+ака",
-          "caption": "Самец: самец рака",
-          "audioText": "Сам+ец: сам+ец р+ака.",
-          "audioBase": "Самец: самец рака."
+          "caption": "Самец рака",
+          "audioText": "Сам+ец р+ака.",
+          "audioBase": "Самец рака.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5181,9 +5552,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка рака",
           "stress": "с+амка р+ака",
-          "caption": "Самка: самка рака",
-          "audioText": "С+амка: с+амка р+ака.",
-          "audioBase": "Самка: самка рака."
+          "caption": "Самка рака",
+          "audioText": "С+амка р+ака.",
+          "audioBase": "Самка рака.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5193,7 +5565,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5212,9 +5585,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец креветки",
           "stress": "сам+ец крев+етки",
-          "caption": "Самец: самец креветки",
-          "audioText": "Сам+ец: сам+ец крев+етки.",
-          "audioBase": "Самец: самец креветки."
+          "caption": "Самец креветки",
+          "audioText": "Сам+ец крев+етки.",
+          "audioBase": "Самец креветки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5222,9 +5596,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка креветки",
           "stress": "с+амка крев+етки",
-          "caption": "Самка: самка креветки",
-          "audioText": "С+амка: с+амка крев+етки.",
-          "audioBase": "Самка: самка креветки."
+          "caption": "Самка креветки",
+          "audioText": "С+амка крев+етки.",
+          "audioBase": "Самка креветки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5234,7 +5609,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5253,9 +5629,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец омара",
           "stress": "сам+ец +омара",
-          "caption": "Самец: самец омара",
-          "audioText": "Сам+ец: сам+ец +омара.",
-          "audioBase": "Самец: самец омара."
+          "caption": "Самец омара",
+          "audioText": "Сам+ец +омара.",
+          "audioBase": "Самец омара.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5263,9 +5640,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка омара",
           "stress": "с+амка +омара",
-          "caption": "Самка: самка омара",
-          "audioText": "С+амка: с+амка +омара.",
-          "audioBase": "Самка: самка омара."
+          "caption": "Самка омара",
+          "audioText": "С+амка +омара.",
+          "audioBase": "Самка омара.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5275,7 +5653,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5296,7 +5675,8 @@
           "stress": "осьмин+ог",
           "caption": "Самец: осьминог",
           "audioText": "Сам+ец: осьмин+ог.",
-          "audioBase": "Самец: осьминог."
+          "audioBase": "Самец: осьминог.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -5304,9 +5684,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка осьминога",
           "stress": "с+амка осьмин+ога",
-          "caption": "Самка: самка осьминога",
-          "audioText": "С+амка: с+амка осьмин+ога.",
-          "audioBase": "Самка: самка осьминога."
+          "caption": "Самка осьминога",
+          "audioText": "С+амка осьмин+ога.",
+          "audioBase": "Самка осьминога.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5314,9 +5695,10 @@
           "roleTitleStress": "Дет+ёныш",
           "word": "детёныш осьминога",
           "stress": "дет+ёныш осьмин+ога",
-          "caption": "Детёныш: детёныш осьминога",
-          "audioText": "Дет+ёныш: дет+ёныш осьмин+ога.",
-          "audioBase": "Детёныш: детёныш осьминога."
+          "caption": "Детёныш осьминога",
+          "audioText": "Дет+ёныш осьмин+ога.",
+          "audioBase": "Детёныш осьминога.",
+          "rolePrefixSuppressed": true
         }
       },
       "aliases": [
@@ -5340,9 +5722,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец медузы",
           "stress": "сам+ец мед+узы",
-          "caption": "Самец: самец медузы",
-          "audioText": "Сам+ец: сам+ец мед+узы.",
-          "audioBase": "Самец: самец медузы."
+          "caption": "Самец медузы",
+          "audioText": "Сам+ец мед+узы.",
+          "audioBase": "Самец медузы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5350,9 +5733,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка медузы",
           "stress": "с+амка мед+узы",
-          "caption": "Самка: самка медузы",
-          "audioText": "С+амка: с+амка мед+узы.",
-          "audioBase": "Самка: самка медузы."
+          "caption": "Самка медузы",
+          "audioText": "С+амка мед+узы.",
+          "audioBase": "Самка медузы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5362,7 +5746,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5381,9 +5766,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец морской звезды",
           "stress": "сам+ец морск+ой звезд+ы",
-          "caption": "Самец: самец морской звезды",
-          "audioText": "Сам+ец: сам+ец морск+ой звезд+ы.",
-          "audioBase": "Самец: самец морской звезды."
+          "caption": "Самец морской звезды",
+          "audioText": "Сам+ец морск+ой звезд+ы.",
+          "audioBase": "Самец морской звезды.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5391,9 +5777,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка морской звезды",
           "stress": "с+амка морск+ой звезд+ы",
-          "caption": "Самка: самка морской звезды",
-          "audioText": "С+амка: с+амка морск+ой звезд+ы.",
-          "audioBase": "Самка: самка морской звезды."
+          "caption": "Самка морской звезды",
+          "audioText": "С+амка морск+ой звезд+ы.",
+          "audioBase": "Самка морской звезды.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5403,7 +5790,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5424,7 +5812,8 @@
           "stress": "крокод+ил",
           "caption": "Самец: крокодил",
           "audioText": "Сам+ец: крокод+ил.",
-          "audioBase": "Самец: крокодил."
+          "audioBase": "Самец: крокодил.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -5432,9 +5821,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка крокодила",
           "stress": "с+амка крокод+ила",
-          "caption": "Самка: самка крокодила",
-          "audioText": "С+амка: с+амка крокод+ила.",
-          "audioBase": "Самка: самка крокодила."
+          "caption": "Самка крокодила",
+          "audioText": "С+амка крокод+ила.",
+          "audioBase": "Самка крокодила.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5444,7 +5834,8 @@
           "stress": "крокод+ильчик",
           "caption": "Детёныш: крокодильчик",
           "audioText": "Дет+ёныш: крокод+ильчик.",
-          "audioBase": "Детёныш: крокодильчик."
+          "audioBase": "Детёныш: крокодильчик.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5463,9 +5854,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец черепахи",
           "stress": "сам+ец череп+ахи",
-          "caption": "Самец: самец черепахи",
-          "audioText": "Сам+ец: сам+ец череп+ахи.",
-          "audioBase": "Самец: самец черепахи."
+          "caption": "Самец черепахи",
+          "audioText": "Сам+ец череп+ахи.",
+          "audioBase": "Самец черепахи.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5473,9 +5865,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка черепахи",
           "stress": "с+амка череп+ахи",
-          "caption": "Самка: самка черепахи",
-          "audioText": "С+амка: с+амка череп+ахи.",
-          "audioBase": "Самка: самка черепахи."
+          "caption": "Самка черепахи",
+          "audioText": "С+амка череп+ахи.",
+          "audioBase": "Самка черепахи.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5485,7 +5878,8 @@
           "stress": "черепаш+онок",
           "caption": "Детёныш: черепашонок",
           "audioText": "Дет+ёныш: черепаш+онок.",
-          "audioBase": "Детёныш: черепашонок."
+          "audioBase": "Детёныш: черепашонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5506,7 +5900,8 @@
           "stress": "уж",
           "caption": "Самец: уж",
           "audioText": "Сам+ец: уж.",
-          "audioBase": "Самец: уж."
+          "audioBase": "Самец: уж.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -5514,9 +5909,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка ужа",
           "stress": "с+амка уж+а",
-          "caption": "Самка: самка ужа",
-          "audioText": "С+амка: с+амка уж+а.",
-          "audioBase": "Самка: самка ужа."
+          "caption": "Самка ужа",
+          "audioText": "С+амка уж+а.",
+          "audioBase": "Самка ужа.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5526,7 +5922,8 @@
           "stress": "уж+онок",
           "caption": "Детёныш: ужонок",
           "audioText": "Дет+ёныш: уж+онок.",
-          "audioBase": "Детёныш: ужонок."
+          "audioBase": "Детёныш: ужонок.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5545,9 +5942,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец змеи",
           "stress": "сам+ец зме+и",
-          "caption": "Самец: самец змеи",
-          "audioText": "Сам+ец: сам+ец зме+и.",
-          "audioBase": "Самец: самец змеи."
+          "caption": "Самец змеи",
+          "audioText": "Сам+ец зме+и.",
+          "audioBase": "Самец змеи.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5555,9 +5953,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка змеи",
           "stress": "с+амка зме+и",
-          "caption": "Самка: самка змеи",
-          "audioText": "С+амка: с+амка зме+и.",
-          "audioBase": "Самка: самка змеи."
+          "caption": "Самка змеи",
+          "audioText": "С+амка зме+и.",
+          "audioBase": "Самка змеи.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5567,7 +5966,8 @@
           "stress": "зме+ёныш",
           "caption": "Детёныш: змеёныш",
           "audioText": "Дет+ёныш: зме+ёныш.",
-          "audioBase": "Детёныш: змеёныш."
+          "audioBase": "Детёныш: змеёныш.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5586,9 +5986,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец лягушки",
           "stress": "сам+ец ляг+ушки",
-          "caption": "Самец: самец лягушки",
-          "audioText": "Сам+ец: сам+ец ляг+ушки.",
-          "audioBase": "Самец: самец лягушки."
+          "caption": "Самец лягушки",
+          "audioText": "Сам+ец ляг+ушки.",
+          "audioBase": "Самец лягушки.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5596,9 +5997,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка лягушки",
           "stress": "с+амка ляг+ушки",
-          "caption": "Самка: самка лягушки",
-          "audioText": "С+амка: с+амка ляг+ушки.",
-          "audioBase": "Самка: самка лягушки."
+          "caption": "Самка лягушки",
+          "audioText": "С+амка ляг+ушки.",
+          "audioBase": "Самка лягушки.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5608,7 +6010,8 @@
           "stress": "голов+астик",
           "caption": "Детёныш: головастик",
           "audioText": "Дет+ёныш: голов+астик.",
-          "audioBase": "Детёныш: головастик."
+          "audioBase": "Детёныш: головастик.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": [
@@ -5632,9 +6035,10 @@
           "roleTitleStress": "Сам+ец",
           "word": "самец жабы",
           "stress": "сам+ец ж+абы",
-          "caption": "Самец: самец жабы",
-          "audioText": "Сам+ец: сам+ец ж+абы.",
-          "audioBase": "Самец: самец жабы."
+          "caption": "Самец жабы",
+          "audioText": "Сам+ец ж+абы.",
+          "audioBase": "Самец жабы.",
+          "rolePrefixSuppressed": true
         },
         "female": {
           "role": "female",
@@ -5642,9 +6046,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка жабы",
           "stress": "с+амка ж+абы",
-          "caption": "Самка: самка жабы",
-          "audioText": "С+амка: с+амка ж+абы.",
-          "audioBase": "Самка: самка жабы."
+          "caption": "Самка жабы",
+          "audioText": "С+амка ж+абы.",
+          "audioBase": "Самка жабы.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5654,7 +6059,8 @@
           "stress": "голов+астик",
           "caption": "Детёныш: головастик",
           "audioText": "Дет+ёныш: голов+астик.",
-          "audioBase": "Детёныш: головастик."
+          "audioBase": "Детёныш: головастик.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []
@@ -5675,7 +6081,8 @@
           "stress": "трит+он",
           "caption": "Самец: тритон",
           "audioText": "Сам+ец: трит+он.",
-          "audioBase": "Самец: тритон."
+          "audioBase": "Самец: тритон.",
+          "rolePrefixSuppressed": false
         },
         "female": {
           "role": "female",
@@ -5683,9 +6090,10 @@
           "roleTitleStress": "С+амка",
           "word": "самка тритона",
           "stress": "с+амка трит+она",
-          "caption": "Самка: самка тритона",
-          "audioText": "С+амка: с+амка трит+она.",
-          "audioBase": "Самка: самка тритона."
+          "caption": "Самка тритона",
+          "audioText": "С+амка трит+она.",
+          "audioBase": "Самка тритона.",
+          "rolePrefixSuppressed": true
         },
         "young": {
           "role": "young",
@@ -5695,7 +6103,8 @@
           "stress": "лич+инка",
           "caption": "Детёныш: личинка",
           "audioText": "Дет+ёныш: лич+инка.",
-          "audioBase": "Детёныш: личинка."
+          "audioBase": "Детёныш: личинка.",
+          "rolePrefixSuppressed": false
         }
       },
       "aliases": []

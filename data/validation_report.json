@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "checkedAtUtc": "2026-12-20T03:18:29+00:00",
+  "checkedAtUtc": "2026-12-20T07:39:32+00:00",
   "cards": 136,
   "roles": 408,
   "expectedRoles": 408,
@@ -18,7 +18,7 @@
   },
   "audioClips": 544,
   "audioFilesPresent": 544,
-  "audioTotalBytes": 9470734,
+  "audioTotalBytes": 8467233,
   "aliases": 13,
   "questionTypes": 6,
   "questions": 816,

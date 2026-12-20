@@ -1,66 +1,167 @@
 {
   "meta": {
-    "voice": "kseniya",
+    "voice": "xenia",
+    "pack": 2,
+    "packId": "audio-pack-2-xenia",
     "engine": "silero v5.6 (v5_6_ru)",
-    "rate": "95%",
-    "clips": 7
+    "rate": "92%",
+    "clips": 7,
+    "synthesis": "tts-kit speak.synth_silero, SSML, ручные ударения и доп. гласные"
   },
   "clips": {
     "correct-1": {
       "id": "correct-1",
       "text": "Молодец! Правильно!",
-      "file": "assets/audio/feedback/correct-1.mp3",
-      "durationSec": 2.212,
-      "bytes": 18224,
-      "sha256": "db9213876aa0b4dec4413dcfd9ff39a73258c4bd29e308197894dd1c33399b16"
+      "spokenText": "Молод+ец! Пр+авильно!",
+      "ttsText": "Молод+еец! Пр+авильноо!",
+      "ssml": "<speak><prosody rate=\"92%\">Молод+еец! Пр+авильноо!</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 2.312,
+      "bytes": 19060,
+      "sha256": "bb015bbfc4e857291d9e1f07aca5bb42570e4e2a8e360542b8b92b4a35191aec",
+      "wavDurationSec": 2.312,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/correct-1.mp3"
     },
     "correct-2": {
       "id": "correct-2",
       "text": "Верно! Ты угадал!",
-      "file": "assets/audio/feedback/correct-2.mp3",
-      "durationSec": 2.087,
-      "bytes": 17179,
-      "sha256": "d8f17e38f9bfdf187fa3dc16333d57371000191bf425de7343bd73f58afda458"
+      "spokenText": "В+ерно! Ты угад+ал!",
+      "ttsText": "В+ерноо! Ты угад+аал!",
+      "ssml": "<speak><prosody rate=\"92%\">В+ерноо! Ты угад+аал!</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 2.2,
+      "bytes": 18224,
+      "sha256": "521aa41cef78617f4d1f56de084176adca660663d9316423a0418f2f8d0fa5ae",
+      "wavDurationSec": 2.2,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/correct-2.mp3"
     },
     "correct-3": {
       "id": "correct-3",
       "text": "Отлично! Всё правильно!",
-      "file": "assets/audio/feedback/correct-3.mp3",
-      "durationSec": 2.375,
-      "bytes": 19478,
-      "sha256": "9c4a9727a358f3a53de92befae65937273aa0b3b5d9fa2d9c4946d741e21ecba"
+      "spokenText": "Отл+ично! Всё пр+авильно!",
+      "ttsText": "Отл+ичноо! Всё пр+авильноо!",
+      "ssml": "<speak><prosody rate=\"92%\">Отл+ичноо! Всё пр+авильноо!</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 2.475,
+      "bytes": 20314,
+      "sha256": "632da6792dfdf07246048277f35c963d0a2ebc1ecde371e1a5d10ecde97d3d7f",
+      "wavDurationSec": 2.475,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/correct-3.mp3"
     },
     "wrong-1": {
       "id": "wrong-1",
       "text": "Почти! Давай посмотрим правильный ответ.",
-      "file": "assets/audio/feedback/wrong-1.mp3",
-      "durationSec": 3.288,
-      "bytes": 26792,
-      "sha256": "fc908f0858ce998aaa03aae2627d622bba36046c7cb7980ab333bdec33eb997f"
+      "spokenText": "Почт+и! Дав+ай посм+отрим пр+авильный отв+ет.",
+      "ttsText": "Почт+ии! Дав+аай посм+оотрим пр+аавильный отв+еет.",
+      "ssml": "<speak><prosody rate=\"92%\">Почт+ии! Дав+аай посм+оотрим пр+аавильный отв+еет.</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 3.575,
+      "bytes": 29091,
+      "sha256": "0617d271e73d0179dd0f1fb5cd6b9b6924e8f143a5cac3d72be3fbe0330abd14",
+      "wavDurationSec": 3.575,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/wrong-1.mp3"
     },
     "wrong-2": {
       "id": "wrong-2",
       "text": "Не угадал! Но ты молодец, что попробовал.",
-      "file": "assets/audio/feedback/wrong-2.mp3",
-      "durationSec": 3.35,
-      "bytes": 27419,
-      "sha256": "52226a49837611bff385a570eac9e8087a9aab100004c56978b58c787b465e21"
+      "spokenText": "Не угад+ал! Но ты молод+ец, что попробов+ал.",
+      "ttsText": "Не угад+аал! Но ты молод+еец, что попробов+аал.",
+      "ssml": "<speak><prosody rate=\"92%\">Не угад+аал! Но ты молод+еец, что попробов+аал.</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 3.675,
+      "bytes": 29927,
+      "sha256": "b4e1b5f3e4f512c22a34669381702f2111cbc0aeee8d50e1789daa0e6550fef3",
+      "wavDurationSec": 3.675,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/wrong-2.mp3"
     },
     "finish-1": {
       "id": "finish-1",
       "text": "Игра окончена! Ты отлично поиграл!",
-      "file": "assets/audio/feedback/finish-1.mp3",
-      "durationSec": 3.1,
-      "bytes": 25329,
-      "sha256": "b1db801b91446c2968f2b2b978c99038bd91498ae69ca2d67e09c39e74da3030"
+      "spokenText": "Игр+а ок+ончена! Ты отл+ично поигр+ал!",
+      "ttsText": "Игр+аа ок+онченаа! Ты отл+ичноо поигр+аал!",
+      "ssml": "<speak><prosody rate=\"92%\">Игр+аа ок+онченаа! Ты отл+ичноо поигр+аал!</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 3.275,
+      "bytes": 26792,
+      "sha256": "771f0ac7b0dc05bc64ec70f4c3c19761dd8a37722ba78596247895117f098523",
+      "wavDurationSec": 3.275,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/finish-1.mp3"
     },
     "finish-2": {
       "id": "finish-2",
       "text": "Здорово! Ты настоящий знаток животных!",
-      "file": "assets/audio/feedback/finish-2.mp3",
-      "durationSec": 3.5,
-      "bytes": 28464,
-      "sha256": "e8b01907d4e8c792bea83bb24430cb14de054ceaa5cdfcf3e338eb0f137ab565"
+      "spokenText": "Зд+орово! Ты насто+ящий знат+ок жив+отных!",
+      "ttsText": "Зд+оровоо! Ты насто+яящий знат+оок жив+оотных!",
+      "ssml": "<speak><prosody rate=\"92%\">Зд+оровоо! Ты насто+яящий знат+оок жив+оотных!</prosody></speak>",
+      "voice": "xenia",
+      "pack": 2,
+      "engine": "silero v5.6 (v5_6_ru), tts-kit speak.synth_silero (голос xenia, №1)",
+      "rate": "92%",
+      "sampleRate": 48000,
+      "padMs": {
+        "before": 60,
+        "after": 140
+      },
+      "durationSec": 3.538,
+      "bytes": 28882,
+      "sha256": "fe29e918a21b027d831b0f0cd2c060dc4bfc7fe30783692dc788e9d9a3366dda",
+      "wavDurationSec": 3.538,
+      "format": "mp3 64kbps 44.1kHz mono",
+      "file": "assets/audio/feedback/finish-2.mp3"
     }
   }
 }

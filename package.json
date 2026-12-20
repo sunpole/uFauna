@@ -3,7 +3,7 @@
   "version": "2.1.0",
   "private": false,
   "type": "module",
-  "description": "uFauna: животные «самец — самка — детёныш» — 136 карточек с 408 SVG-картинками ролей, 816 детских вопросов-квизов и озвучка голосом Kseniya; готовые SQLite/JSON/CSV и примеры интеграции для веба, Python, JS/TS, Java, C#, C++.",
+  "description": "uFauna: животные «самец — самка — детёныш» — 136 карточек с 408 SVG-картинками ролей, 816 детских вопросов-квизов и озвучка голосом Xenia (аудио-пак 2, Silero v5.6); готовые SQLite/JSON/CSV и примеры интеграции для веба, Python, JS/TS, Java, C#, C++.",
   "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "node server.mjs",

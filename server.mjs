@@ -216,7 +216,10 @@ function loadFromSqlite() {
       meta: {
         schemaVersion: meta.schema_version || '1.0.0',
         name: meta.name || 'Животные: самец, самка, детёныш',
-        voice: meta.voice || 'kseniya',
+        voice: meta.voice || 'xenia',
+        voiceTitle: meta.audio_voice_title || null,
+        audioPack: meta.audio_pack ? Number(meta.audio_pack) : null,
+        audioPackId: meta.audio_pack_id || null,
         engine: meta.engine || 'silero v5.6',
         audioFormat: meta.audio_format || 'mp3 64kbps 44.1kHz mono',
         counts,

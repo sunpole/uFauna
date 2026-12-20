@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-r"""Generate all audio with Silero v5.6, voice kseniya (voice #2), 408 role captions + 136 title clips.
-Uses explicit stress markers (+ before stressed vowel), slower SSML rate for clear articulation,
-full caption phrases (so TTS never swallows word endings in isolation) and small silence padding.
+r"""Generate card audio (136 titles + 408 roles = 544 clips) and 7 feedback clips — АУДИО-ПАК 2, голос xenia.
+
+Голос: Silero Models v5.6 (v5_6_ru), голос **xenia** (№1 в локальном tts-kit), синтез через
+tts-kit `speak.synth_silero` (как в uLetoslov scripts/voice_batch.py + build-voice.mjs).
+Текст: ручные ударения «+» + дополнительные гласные (tts_ru.py: растяжение окончания/ударной гласной)
++ SSML-замедление `<prosody rate="...">`. Дубли ролей «Самка: самка носорога» исправлены в build_lexicon.py.
 
 Run with the Python interpreter of your tts-kit environment:
     <tts-kit>/venv/Scripts/python.exe scripts/generate_audio.py
@@ -22,30 +25,40 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from tts_ru import (  # noqa: E402
+    VOICE, PACK, PACK_ID, ENGINE, ROLE_RATE, TITLE_RATE, FEEDBACK_RATE, FEEDBACK_CLIPS,
+    stress_text, make_tts_text, ssml, validate_stress_marked,
+)
+
 KIT = Path(os.environ.get("TTS_KIT_DIR", str(Path.home() / "Tools" / "tts-kit")))
-SILERO_DIR = KIT / "models" / "silero"
-VENV_SITE = KIT / "venv" / "Lib" / "site-packages"
 TMP_WAV = Path(os.environ.get("UFAUNA_TMP", str(Path(tempfile.gettempdir()) / "ufauna_card_wav")))
 OUT_DIR = ROOT / "assets" / "audio"
 MANIFEST = ROOT / "data" / "audio_manifest.json"
+FEEDBACK_MANIFEST = ROOT / "data" / "feedback_audio_manifest.json"
 LEXICON = ROOT / "data" / "lexicon.json"
 
-VOICE = "kseniya"
-ENGINE = "silero v5.6 (v5_6_ru)"
-SAMPLE_RATE = 48000
-ROLE_RATE = "90%"
-TITLE_RATE = "95%"
 PAD_BEFORE = 0.06
 PAD_AFTER = 0.14
-
-
-def ssml(text: str, rate: str) -> str:
-    return f'<speak><prosody rate="{rate}">{text}</prosody></speak>'
+SAMPLE_RATE = 48000
 
 
 def wav_duration(path: Path) -> float:
     with wave.open(str(path), "rb") as w:
         return w.getnframes() / float(w.getframerate())
+
+
+def pad_wav(path: Path, before_s: float, after_s: float) -> None:
+    with wave.open(str(path), "rb") as w:
+        params = w.getparams()
+        frames = w.readframes(w.getnframes())
+    if params.nchannels != 1 or params.sampwidth != 2:
+        raise RuntimeError(f"Неожиданный формат WAV {path}: {params}")
+    z0 = b"\x00\x00" * int(params.framerate * before_s)
+    z1 = b"\x00\x00" * int(params.framerate * after_s)
+    with wave.open(str(path), "wb") as w:
+        w.setparams(params)
+        w.writeframes(z0 + frames + z1)
 
 
 def convert_one(wav: Path, mp3: Path) -> None:
@@ -65,116 +78,169 @@ def main() -> int:
     lex = json.loads(LEXICON.read_text(encoding="utf-8"))
     cards = lex["cards"]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    # Промежуточные WAV сохраняются в Temp (не удаляем без протокола удаления OpenCode).
+    (OUT_DIR / "feedback").mkdir(parents=True, exist_ok=True)
     TMP_WAV.mkdir(parents=True, exist_ok=True)
 
-    os.chdir(str(SILERO_DIR))
-    sys.path.insert(0, str(VENV_SITE))
-    import warnings
-    warnings.filterwarnings("ignore")
-    import numpy as np
-    import torch
-    from silero import silero_tts
-
-    torch.set_num_threads(max(4, min(12, (os.cpu_count() or 8) - 2)))
-    t_load = time.time()
-    model, _ = silero_tts(language="ru", speaker="v5_6_ru")
-    common = dict(speaker=VOICE, sample_rate=SAMPLE_RATE, put_accent=True, put_stress_homo=True, put_yo=True, put_yo_homo=True)
-    print(f"model loaded in {time.time()-t_load:.1f}s; speakers={model.speakers}", flush=True)
-
-    jobs = []  # (key, text_ssml_plain, rate, relative_mp3, manifest dict)
+    # ---------- 1. Собираем и валидируем тексты (до загрузки модели) ----------
+    jobs = []  # dict: key, group ('card'|'feedback'), plain, stress, tts, ssml, rate, rel, wav, meta_extra
+    preflight_errors = []
     for card in cards:
         cid = card["id"]
         title = card["title"]
-        jobs.append({
-            "key": f"{cid}-title",
-            "plain": f"{title}.",
-            "ssml": ssml(f"{title}.", TITLE_RATE),
-            "rel": f"assets/audio/{cid}-title.mp3",
-        })
+        try:
+            t_stress = stress_text(f"{title}.")
+            t_tts = make_tts_text(t_stress)
+            jobs.append({
+                "key": f"{cid}-title", "group": "card",
+                "plain": f"{title}.", "stress": t_stress, "tts": t_tts,
+                "ssml": ssml(t_tts, TITLE_RATE), "rate": TITLE_RATE,
+                "rel": f"assets/audio/{cid}-title.mp3", "wav": TMP_WAV / f"{cid}-title.wav",
+            })
+        except Exception as exc:  # noqa: BLE001
+            preflight_errors.append(f"{cid}-title: {exc}")
         for role_id in ("male", "female", "young"):
             r = card["roles"][role_id]
-            jobs.append({
-                "key": f"{cid}-{role_id}",
-                "plain": r["audioBase"],
-                "stressText": r["audioText"],
-                "ssml": ssml(r["audioText"], ROLE_RATE),
-                "rel": f"assets/audio/{cid}-{role_id}.mp3",
-            })
+            plain, stress = r["audioBase"], r["audioText"]
+            try:
+                errs = validate_stress_marked(stress)
+                if errs:
+                    raise ValueError("; ".join(errs[:5]))
+                if stress.replace("+", "") != plain:
+                    raise ValueError(f"stress без + != plain: {stress!r} vs {plain!r}")
+                low = plain.lower()
+                if low.startswith(("самка: самка", "самец: самец", "детёныш: детёныш")):
+                    raise ValueError(f"дубль роли в фразе: {plain!r}")
+                t_tts = make_tts_text(stress)
+                jobs.append({
+                    "key": f"{cid}-{role_id}", "group": "card",
+                    "plain": plain, "stress": stress, "tts": t_tts,
+                    "ssml": ssml(t_tts, ROLE_RATE), "rate": ROLE_RATE,
+                    "rel": f"assets/audio/{cid}-{role_id}.mp3", "wav": TMP_WAV / f"{cid}-{role_id}.wav",
+                })
+            except Exception as exc:  # noqa: BLE001
+                preflight_errors.append(f"{cid}-{role_id}: {exc}")
 
-    print(f"jobs: {len(jobs)}", flush=True)
-    manifest = {}
-    pad0 = np.zeros(int(PAD_BEFORE * SAMPLE_RATE), dtype=np.float32)
-    pad1 = np.zeros(int(PAD_AFTER * SAMPLE_RATE), dtype=np.float32)
+    for fb in FEEDBACK_CLIPS:
+        try:
+            plain, stress = fb["text"], fb["stress"]
+            errs = validate_stress_marked(stress)
+            if errs:
+                raise ValueError("; ".join(errs[:5]))
+            if stress.replace("+", "") != plain:
+                raise ValueError(f"stress без + != plain: {stress!r} vs {plain!r}")
+            t_tts = make_tts_text(stress)
+            jobs.append({
+                "key": fb["id"], "group": "feedback",
+                "plain": plain, "stress": stress, "tts": t_tts,
+                "ssml": ssml(t_tts, FEEDBACK_RATE), "rate": FEEDBACK_RATE,
+                "rel": f"assets/audio/feedback/{fb['id']}.mp3", "wav": TMP_WAV / f"feedback-{fb['id']}.wav",
+            })
+        except Exception as exc:  # noqa: BLE001
+            preflight_errors.append(f"feedback/{fb['id']}: {exc}")
+
+    if preflight_errors:
+        print("Ошибки предпроверки текстов (исправьте до синтеза):", file=sys.stderr)
+        for e in preflight_errors:
+            print("  -", e, file=sys.stderr)
+        return 1
+    print(f"preflight OK: {len(jobs)} клипов (карточки+отклики), голос {VOICE}, pack {PACK}", flush=True)
+
+    # ---------- 2. Синтез через tts-kit speak.synth_silero (Silero v5.6, xenia) ----------
+    sys.path.insert(0, str(KIT))
+    import speak  # noqa: E402
+
     t0 = time.time()
     for idx, job in enumerate(jobs, 1):
-        wav_path = TMP_WAV / (job["key"] + ".wav")
-        audio = model.apply_tts(ssml_text=job["ssml"], **common)
-        if hasattr(audio, "numpy"):
-            audio = audio.numpy()
-        audio = np.concatenate([pad0, audio.astype(np.float32), pad1])
-        pcm = (np.clip(audio, -1.0, 1.0) * 32767).astype(np.int16)
-        with wave.open(str(wav_path), "wb") as w:
-            w.setnchannels(1)
-            w.setsampwidth(2)
-            w.setframerate(SAMPLE_RATE)
-            w.writeframes(pcm.tobytes())
-        manifest[job["key"]] = {
-            "key": job["key"],
-            "file": job["rel"],
-            "text": job["plain"],
-            "spokenText": job.get("stressText", job["plain"]),
-            "voice": VOICE,
-            "engine": ENGINE,
-            "rate": TITLE_RATE if job["key"].endswith("-title") else ROLE_RATE,
-            "sampleRate": SAMPLE_RATE,
-            "padMs": {"before": int(PAD_BEFORE * 1000), "after": int(PAD_AFTER * 1000)},
-            "durationSec": round(len(audio) / SAMPLE_RATE, 3),
-            "_wav": str(wav_path),
-        }
+        speak.synth_silero(job["ssml"], VOICE, job["wav"], ssml=True)
+        if not job["wav"].exists() or job["wav"].stat().st_size < 2000:
+            raise RuntimeError(f"пустой WAV после синтеза: {job['wav']}")
+        pad_wav(job["wav"], PAD_BEFORE, PAD_AFTER)
         if idx % 50 == 0 or idx == len(jobs):
             print(f"synth {idx}/{len(jobs)} in {time.time()-t0:.1f}s", flush=True)
 
-    # Convert WAV -> MP3 in parallel (ffmpeg), then verify and finalize manifest.
-    t_conv = time.time()
+    # ---------- 3. WAV → MP3 (ffmpeg) ----------
+    tc = time.time()
     with ThreadPoolExecutor(max_workers=4) as ex:
-        futs = {}
-        for job in jobs:
-            key = job["key"]
-            mp3_path = ROOT / manifest[key]["file"]
-            fut = ex.submit(convert_one, Path(manifest[key]["_wav"]), mp3_path)
-            futs[fut] = key
+        futs = {ex.submit(convert_one, job["wav"], ROOT / job["rel"]): job["key"] for job in jobs}
         for i, fut in enumerate(as_completed(futs), 1):
-            key = futs[fut]
             fut.result()
             if i % 100 == 0 or i == len(futs):
-                print(f"mp3 {i}/{len(futs)} in {time.time()-t_conv:.1f}s", flush=True)
+                print(f"mp3 {i}/{len(futs)} in {time.time()-tc:.1f}s", flush=True)
 
-    # Finalize manifest with file sizes/hashes and verify durations via ffprobe-less (use wave durations for sanity).
-    for key, m in manifest.items():
-        wav = Path(m.pop("_wav"))
-        mp3 = ROOT / m["file"]
-        if not mp3.exists() or mp3.stat().st_size < 2000:
+    # ---------- 4. Манифесты ----------
+    card_manifest = {}
+    feedback_manifest = {}
+    for job in jobs:
+        wav = job["wav"]
+        mp3 = ROOT / job["rel"]
+        if not mp3.exists() or mp3.stat().st_size < 800:
             raise RuntimeError(f"missing/empty mp3: {mp3}")
-        m["bytes"] = mp3.stat().st_size
-        m["sha256"] = hashlib.sha256(mp3.read_bytes()).hexdigest()
-        m["wavDurationSec"] = round(wav_duration(wav), 3)
-        m["format"] = "mp3 64kbps 44.1kHz mono"
+        wdur = round(wav_duration(wav), 3)
+        base = {
+            "text": job["plain"],
+            "spokenText": job["stress"],
+            "ttsText": job["tts"],
+            "ssml": job["ssml"],
+            "voice": VOICE,
+            "pack": PACK,
+            "engine": ENGINE,
+            "rate": job["rate"],
+            "sampleRate": SAMPLE_RATE,
+            "padMs": {"before": int(PAD_BEFORE * 1000), "after": int(PAD_AFTER * 1000)},
+            "durationSec": wdur,
+            "bytes": mp3.stat().st_size,
+            "sha256": hashlib.sha256(mp3.read_bytes()).hexdigest(),
+            "wavDurationSec": wdur,
+            "format": "mp3 64kbps 44.1kHz mono",
+            "file": job["rel"],
+        }
+        if job["group"] == "card":
+            card_manifest[job["key"]] = {"key": job["key"], **base}
+        else:
+            feedback_manifest[job["key"]] = {"id": job["key"], **base}
+
+    if len(card_manifest) != len(cards) * 4:
+        raise RuntimeError(f"card clips {len(card_manifest)} != {len(cards) * 4}")
+    if len(feedback_manifest) != len(FEEDBACK_CLIPS):
+        raise RuntimeError(f"feedback clips {len(feedback_manifest)} != {len(FEEDBACK_CLIPS)}")
+
     MANIFEST.write_text(json.dumps({
         "meta": {
             "voice": VOICE,
-            "engine": ENGINE,
+            "voiceTitle": "Xenia — голос №1 в tts-kit (Silero v5.6)",
+            "pack": PACK,
+            "packId": PACK_ID,
+            "engine": "silero v5.6 (v5_6_ru)",
+            "synthesis": "tts-kit speak.synth_silero, SSML <prosody rate>, ручные ударения «+» и дополнительные гласные (scripts/tts_ru.py)",
             "format": "mp3 64kbps 44.1kHz mono (source WAV 48kHz mono 16-bit)",
             "roleRate": ROLE_RATE,
             "titleRate": TITLE_RATE,
+            "validation": {
+                "schemaVersion": "2.0.0",
+                "padding": {"beforeMs": int(PAD_BEFORE * 1000), "afterMs": int(PAD_AFTER * 1000)},
+                "clips": len(card_manifest),
+                "feedbackClips": len(feedback_manifest),
+                "rolesWithoutPrefixDuplication": sum(1 for c in cards for r in c["roles"].values() if r.get("rolePrefixSuppressed")),
+            },
             "padding": {"beforeMs": int(PAD_BEFORE * 1000), "afterMs": int(PAD_AFTER * 1000)},
-            "clips": len(manifest),
-            "note": "Ударения расставлены вручную знаком + перед ударной гласной; озвучены полные подписи (роль + слово), чтобы модель не «проглатывала» окончания.",
+            "clips": len(card_manifest),
+            "note": "Аудио-пак 2, голос xenia: ударения вручную знаком + перед ударной гласной, окончания/ударные гласные дополнительно растянуты (доп. гласные), SSML-замедление; роли, начинающиеся со слова «самка/самец/детёныш», озвучены без повтора роли («Самка носорога.»).",
             "wavIntermediates": "временная папка ОС (в комплект не входит, скриптом не удаляется)",
         },
-        "clips": manifest,
+        "clips": card_manifest,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"DONE: {len(manifest)} clips, total {sum(m['bytes'] for m in manifest.values())/1024/1024:.2f} MB, elapsed {time.time()-t0:.1f}s; WAV intermediates kept at {TMP_WAV}", flush=True)
+
+    FEEDBACK_MANIFEST.write_text(json.dumps({
+        "meta": {
+            "voice": VOICE, "pack": PACK, "packId": PACK_ID, "engine": "silero v5.6 (v5_6_ru)",
+            "rate": FEEDBACK_RATE, "clips": len(feedback_manifest),
+            "synthesis": "tts-kit speak.synth_silero, SSML, ручные ударения и доп. гласные",
+        },
+        "clips": feedback_manifest,
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    total_mb = sum(m["bytes"] for m in card_manifest.values()) / 1024 / 1024
+    print(f"DONE: cards {len(card_manifest)} + feedback {len(feedback_manifest)} clips, {total_mb:.2f} MB, elapsed {time.time()-t0:.1f}s; WAV kept at {TMP_WAV}", flush=True)
     return 0
 
 

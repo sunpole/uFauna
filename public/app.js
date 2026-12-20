@@ -377,7 +377,7 @@
       const nRoles = counts.roles || state.all.length * 3;
       els.statCards.textContent = nCards;
       els.statRoles.textContent = nRoles;
-      state.baseSubtitle = `${nCards} ${plural(nCards, 'карточка', 'карточки', 'карточек')} · ${nRoles} ${plural(nRoles, 'слово', 'слова', 'слов')} с озвучкой голосом Ксении · нажми на слово, чтобы услышать`;
+      state.baseSubtitle = `${nCards} ${plural(nCards, 'карточка', 'карточки', 'карточек')} · ${nRoles} ${plural(nRoles, 'слово', 'слова', 'слов')} с озвучкой голосом Xenia · нажми на слово, чтобы услышать`;
       els.subtitle.textContent = state.baseSubtitle;
       document.title = `${nCards} ${plural(nCards, 'карточка', 'карточки', 'карточек')} · Животные: самец, самка, детёныш`;
       buildTabs();
@@ -650,7 +650,7 @@
     els.modeCards.setAttribute('aria-pressed', String(!isQuiz));
     els.modeQuiz.setAttribute('aria-pressed', String(isQuiz));
     if (isQuiz) {
-      els.subtitle.textContent = `Игра-квиз: ${state.quiz.meta.questionCount} вопросов для детей 4–10 лет · голос Ксении · выбери возраст и темы`;
+      els.subtitle.textContent = `Игра-квиз: ${state.quiz.meta.questionCount} вопросов для детей 4–10 лет · голос Xenia · выбери возраст и темы`;
       if (qz.initialized) { qz.session = null; showQuizPanel('start'); updateQuizStartControls(); }
     } else {
       els.subtitle.textContent = state.baseSubtitle;
@@ -863,29 +863,35 @@
       <button type="button" id="quizNextBtn" class="btn btn-primary">${last ? 'Показать результат' : 'Дальше →'}</button>`;
     qel.feedback.hidden = false;
 
-    // озвучка отклика: похвала или подсказка + правильное слово
+    // Озвучка ответа: выбранный ответ → отклик (похвала/подсказка) → если ответ неверный, правильный ответ.
     const pool = isCorrect ? FEEDBACK.correct : FEEDBACK.wrong;
     const clip = FEEDBACK_BASE + pool[Math.floor(Math.random() * pool.length)];
-    playFeedbackAudio(clip, isCorrect ? null : correctOpt.audio, q);
+    playAnswerSequence(chosen.audio, clip, isCorrect ? null : correctOpt.audio, chosen.word, correctOpt.word);
 
     const nextBtn = qel.feedback.querySelector('#quizNextBtn');
     if (nextBtn) nextBtn.focus({ preventScroll: true });
   }
 
-  function playFeedbackAudio(clipRel, thenWordRel, q) {
+  function playAnswerSequence(chosenRel, clipRel, correctRel, chosenWord, correctWord) {
     const s = qz.session;
-    setQuizAudioStatus('');
     const finish = () => { if (qz.session === s) setQuizAudioStatus(''); };
-    const afterClip = () => {
+    const afterFeedback = () => {
       if (qz.session !== s) return;
-      if (!thenWordRel) { finish(); return; }
-      setQuizAudioStatus(`Правильный ответ: ${q.answer.word}`);
-      playUrl(assetUrl(thenWordRel), { onEnded: finish, onError: finish });
+      if (!correctRel) { finish(); return; }
+      setQuizAudioStatus(`Правильный ответ: ${correctWord}`);
+      playUrl(assetUrl(correctRel), { onEnded: finish, onError: finish });
     };
-    playUrl(assetUrl(clipRel), {
-      onEnded: afterClip,
-      onError: afterClip,
-    });
+    const afterChosen = () => {
+      if (qz.session !== s) return;
+      setQuizAudioStatus('');
+      playUrl(assetUrl(clipRel), { onEnded: afterFeedback, onError: afterFeedback });
+    };
+    if (chosenRel) {
+      setQuizAudioStatus(`Твой ответ: ${chosenWord}`);
+      playUrl(assetUrl(chosenRel), { onEnded: afterChosen, onError: afterChosen });
+    } else {
+      afterChosen();
+    }
   }
 
   function nextQuestion() {
